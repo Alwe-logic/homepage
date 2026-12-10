@@ -1,3 +1,7 @@
 ---
-return Astro.redirect(`${import.meta.env.BASE_URL}about/`);
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Home from '../components/Home.astro';
 ---
+<BaseLayout title="" description="市川航士郎の研究者ホームページ。証明論、とくに順序数解析と反映原理。">
+  <Home />
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import { notesJa, notesEn } from '../data/notes.js';
+
+interface Props {
+  tag?: { slug: string; label: string };
+}
+
+const { tag } = Astro.props;
+const isEnglish = Astro.currentLocale === 'en';
+const base = import.meta.env.BASE_URL;
+const prefix = isEnglish ? '/en' : '';
+const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
+const published = (isEnglish ? notesEn : notesJa).filter((note) => note.published !== false);
+const notes = tag ? published.filter((note) => note.tags.some((t) => t.slug === tag.slug)) : published;
+const tags = [...new Map(published.flatMap((note) => note.tags.map((t) => [t.slug, t]))).values()];
+const categoryJa: Record<string, string> = { 'Research note': '研究ノート', 'Reading note': '読書ノート', 'Personal note': '雑記' };
+const category = (c: string) => (isEnglish ? c : categoryJa[c] ?? c);
+const tagHref = (slug: string) => withBase(`${prefix}/notes/tag/${slug}/`);
+---
+<h1 class="page-title">{tag ? `#${tag.label}` : isEnglish ? 'Notes' : 'ノート'}</h1>
+<p class="page-lead">{tag ? (isEnglish ? 'Notes with this tag.' : 'このタグが付いたノートです。') : isEnglish ? 'Notes on research and reading.' : '研究や読書について書いたノートです。'}</p>
+{tags.length > 0 && (
+  <nav class="tag-bar" aria-label={isEnglish ? 'Tags' : 'タグ'}>
+    <a class:list={{ active: !tag }} href={withBase(`${prefix}/notes/`)}>{isEnglish ? 'All' : 'すべて'}</a>
+    {tags.map((t) => <a class:list={{ active: tag?.slug === t.slug }} href={tagHref(t.slug)}>{t.label}</a>)}
+  </nav>
+)}
+{notes.length > 0 ? (
+  <div class="note-list">
+    {notes.map((note) => (
+      <article class="note-entry">
+        <p class="note-entry__meta"><time>{note.date}</time>　{category(note.category)}</p>
+        <h2 class="note-entry__title">{note.href ? <a href={withBase(note.href)}>{note.title}</a> : note.title}</h2>
+        <p class="note-entry__excerpt">{note.excerpt}</p>
+        <div class="note-tags">{note.tags.map((t) => <a href={tagHref(t.slug)}>#{t.label}</a>)}</div>
+      </article>
+    ))}
+  </div>
+) : (
+  <p class="empty">{isEnglish ? 'No notes are currently published.' : '現在公開中のノートはありません。'}</p>
+)}

@@ -14,16 +14,16 @@ const isEnglish = Astro.currentLocale === 'en';
 const base = import.meta.env.BASE_URL;
 const pathname = Astro.url.pathname.replace(base.replace(/\/$/, ''), '') || '/';
 const localePath = isEnglish ? pathname.replace(/^\/en(?=\/|$)/, '') || '/' : pathname;
-const japaneseHref = localePath;
-const englishHref = `/en${localePath}`;
+const prefix = isEnglish ? '/en' : '';
 const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
+const supervisorUrl = 'https://www.math.mi.i.nagoya-u.ac.jp/~kihara/index-j.html';
 const navItems = [
-  { href: isEnglish ? '/en/about/' : '/about/', label: isEnglish ? 'About' : 'About' },
-  { href: isEnglish ? '/en/research/' : '/research/', label: isEnglish ? 'Research' : '研究' },
-  { href: isEnglish ? '/en/notes/' : '/notes/', label: isEnglish ? 'Notes' : 'ノート' },
-  { href: isEnglish ? '/en/contact/' : '/contact/', label: isEnglish ? 'Contact' : '連絡先' },
+  { path: '/', label: isEnglish ? 'Home' : 'トップ' },
+  { path: '/research/', label: isEnglish ? 'Research' : '研究' },
+  { path: '/notes/', label: isEnglish ? 'Notes' : 'ノート' },
+  { path: '/contact/', label: isEnglish ? 'Contact' : '連絡先' },
 ];
-const currentPath = pathname;
+const isActive = (path: string) => (path === '/' ? localePath === '/' : localePath.startsWith(path));
 ---
 <!doctype html>
 <html lang={isEnglish ? 'en' : 'ja'}>
@@ -32,31 +32,38 @@ const currentPath = pathname;
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
     <link rel="icon" href={withBase('/favicon.svg')} />
-    <title>{title} · Ichikawa Koshiro</title>
+    <title>{title ? `${title} · ` : ''}{isEnglish ? 'Ichikawa Koshiro' : '市川航士郎'}</title>
   </head>
   <body>
-    <div class="site-shell">
-      <header class="site-header">
-        <a class="wordmark" href={withBase(isEnglish ? '/en/about/' : '/about/')} aria-label="Ichikawa Koshiro, about">Ichikawa Koshiro</a>
-        <div class="header-actions">
-          <nav aria-label="Main navigation">
+    <div class="site">
+      <aside class="site-aside">
+        <div class="site-aside__inner">
+          <span class="accent-rule" aria-hidden="true"></span>
+          <a class="site-name" href={withBase(`${prefix}/`)}>{isEnglish ? 'Ichikawa Koshiro' : '市川航士郎'}</a>
+          <p class="site-name-sub" lang={isEnglish ? 'ja' : 'en'}>{isEnglish ? '市川航士郎' : 'ICHIKAWA KOSHIRO'}</p>
+          {isEnglish ? (
+            <p class="site-affiliation">Graduate School of Informatics<br />Nagoya University, M2<br />Supervisor: <a href={supervisorUrl} target="_blank" rel="noreferrer">Takayuki Kihara</a></p>
+          ) : (
+            <p class="site-affiliation">名古屋大学大学院<br />情報学研究科 修士2年<br />指導教員　<a href={supervisorUrl} target="_blank" rel="noreferrer">木原貴行</a></p>
+          )}
+          <nav class="site-nav" aria-label={isEnglish ? 'Main navigation' : 'メインメニュー'}>
             {navItems.map((item) => (
-              <a class:list={{ active: currentPath === item.href }} href={withBase(item.href)}>{item.label}</a>
+              <a class:list={{ active: isActive(item.path) }} aria-current={isActive(item.path) ? 'page' : undefined} href={withBase(`${prefix}${item.path}`)}>{item.label}</a>
             ))}
           </nav>
           <div class="language-switch" aria-label="Language switcher">
-            <a class:list={{ active: !isEnglish }} href={withBase(japaneseHref)} lang="ja">日本語</a>
+            <a class:list={{ active: !isEnglish }} href={withBase(localePath)} lang="ja">日本語</a>
             <span aria-hidden="true">/</span>
-            <a class:list={{ active: isEnglish }} href={withBase(englishHref)} lang="en">EN</a>
+            <a class:list={{ active: isEnglish }} href={withBase(`/en${localePath}`)} lang="en">English</a>
           </div>
         </div>
-      </header>
-      <main>
+      </aside>
+      <main class="site-main">
         <slot />
       </main>
-      <footer class="site-footer">
-        <span>© {new Date().getFullYear()} Ichikawa Koshiro</span>
-      </footer>
     </div>
+    <footer class="site-footer">
+      <span>© {new Date().getFullYear()} Ichikawa Koshiro</span>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,31 @@
+---
+// 業績・講演の 1 行。dated を付けると左に月日を出す。
+import { monthDay } from '../data/research.js';
+
+interface Props {
+  item: { title?: string; titleHtml?: string; meta?: string; url?: string; linkLabel?: string; date?: string; day?: string; source?: string };
+  dated?: boolean;
+  showYear?: boolean;
+  primary?: boolean;
+}
+
+const { item, dated = false, showYear = false, primary = false } = Astro.props;
+const isEnglish = Astro.currentLocale === 'en';
+const external = item.url && /^https?:/.test(item.url);
+const yearMonth = item.date ? item.date.slice(0, 7).replace('-', '.') : '';
+---
+<li class:list={['entry', { 'entry--dated': dated }]}>
+  {dated && <span class="entry__date">{monthDay(item)}</span>}
+  <div>
+    <p class="entry__title">
+      {primary && item.url ? (
+        <a href={item.url} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>{item.title}</a>
+      ) : item.titleHtml ? <span set:html={item.titleHtml} /> : item.title}
+    </p>
+    <p class="entry__meta">
+      {item.meta}{showYear && yearMonth && `　${yearMonth}`}
+      {!primary && item.url && <a href={item.url} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>{item.linkLabel ?? (isEnglish ? 'Details' : '詳細')}{external && ' ↗'}</a>}
+      {item.source && <a href={item.source} target="_blank" rel="noreferrer">{isEnglish ? 'Source code' : 'ソースコード'} ↗</a>}
+    </p>
+  </div>
+</li>

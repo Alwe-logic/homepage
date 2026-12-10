@@ -1,0 +1,35 @@
+---
+import Entry from './Entry.astro';
+import { research, newestFirst, byYear } from '../data/research.js';
+
+const isEnglish = Astro.currentLocale === 'en';
+const data = research[isEnglish ? 'en' : 'ja'];
+const t = isEnglish
+  ? { title: 'Research', preprints: 'Preprints', papers: 'Papers', software: 'Software', talks: 'Talks' }
+  : { title: '研究', preprints: 'プレプリント', papers: '論文', software: 'ソフトウェア', talks: '講演' };
+---
+<h1 class="page-title">{t.title}</h1>
+<p class="page-lead" set:html={data.lead} />
+{data.papers.length > 0 && (
+  <section class="block">
+    <h2 class="block-title">{t.papers}</h2>
+    <ul class="entries">{newestFirst(data.papers).map((item) => <Entry item={item} />)}</ul>
+  </section>
+)}
+<section class="block">
+  <h2 class="block-title">{t.preprints}</h2>
+  <ul class="entries">{newestFirst(data.preprints).map((item) => <Entry item={item} />)}</ul>
+</section>
+<section class="block">
+  <h2 class="block-title">{t.software}</h2>
+  <ul class="entries">{data.software.map((item) => <Entry item={item} primary />)}</ul>
+</section>
+<section class="block" id="talks">
+  <h2 class="block-title">{t.talks}</h2>
+  {byYear(data.talks).map((group) => (
+    <div class="year-group">
+      <p class="year-label">{group.year}</p>
+      <ul class="entries">{group.items.map((item) => <Entry item={item} dated />)}</ul>
+    </div>
+  ))}
+</section>

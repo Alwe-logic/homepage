@@ -1,0 +1,38 @@
+---
+import Entry from './Entry.astro';
+import { research, newestFirst } from '../data/research.js';
+import { notesJa, notesEn } from '../data/notes.js';
+
+const isEnglish = Astro.currentLocale === 'en';
+const data = research[isEnglish ? 'en' : 'ja'];
+const base = import.meta.env.BASE_URL;
+const prefix = isEnglish ? '/en' : '';
+const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
+const works = [...newestFirst(data.papers), ...newestFirst(data.preprints)];
+const talks = newestFirst(data.talks).slice(0, 3);
+const notes = (isEnglish ? notesEn : notesJa).filter((note) => note.published !== false).slice(0, 3);
+const t = isEnglish
+  ? { about: 'More about me →', works: 'Papers and preprints', talks: 'Recent talks', all: `All talks (${data.talks.length})`, software: 'Software', notes: 'Notes' }
+  : { about: '経歴など、くわしい自己紹介 →', works: '論文', talks: '最近の講演', all: `すべての講演（${data.talks.length}）`, software: 'ソフトウェア', notes: 'ノート' };
+---
+<p class="intro">{data.intro}</p>
+<p class="intro-more"><a href={withBase(`${prefix}/about/`)}>{t.about}</a></p>
+<section class="block">
+  <h2 class="block-title">{t.works}</h2>
+  <ul class="entries">{works.map((item) => <Entry item={item} />)}</ul>
+</section>
+<section class="block">
+  <h2 class="block-title">{t.talks}</h2>
+  <ul class="entries">{talks.map((item) => <Entry item={{ ...item, url: undefined, source: undefined }} showYear />)}</ul>
+  <p class="more-link"><a href={withBase(`${prefix}/research/#talks`)}>{t.all}</a></p>
+</section>
+<section class="block">
+  <h2 class="block-title">{t.software}</h2>
+  <ul class="entries">{data.software.map((item) => <Entry item={{ ...item, meta: item.short, source: undefined }} primary />)}</ul>
+</section>
+{notes.length > 0 && (
+  <section class="block">
+    <h2 class="block-title">{t.notes}</h2>
+    <ul class="entries">{notes.map((note) => <Entry item={{ title: note.title, meta: note.date, url: note.href ? withBase(note.href) : undefined }} primary />)}</ul>
+  </section>
+)}

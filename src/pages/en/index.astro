@@ -1,3 +1,7 @@
 ---
-return Astro.redirect(`${import.meta.env.BASE_URL}en/about/`);
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Home from '../../components/Home.astro';
 ---
+<BaseLayout title="" description="Research homepage of Ichikawa Koshiro: proof theory, ordinal analysis and reflection principles.">
+  <Home />
+</BaseLayout>
