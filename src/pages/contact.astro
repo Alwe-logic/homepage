@@ -1,12 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Contact from '../components/Contact.astro';
 ---
 <BaseLayout title="連絡先">
-  <h1 class="page-title">連絡先</h1>
-  <p class="page-lead">研究に関するお問い合わせ、セミナーへのお声がけ、共同研究のご相談などは、メールでご連絡ください。</p>
-  <section class="block contact-box">
-    <h2 class="block-title">メール</h2>
-    <p>以下のどちらのアドレスでも受け付けています。</p>
-    <img class="email-image" src={`${import.meta.env.BASE_URL}contact-email.png`} alt="メールアドレスの画像" />
-  </section>
+  <Contact />
 </BaseLayout>

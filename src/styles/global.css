@@ -41,6 +41,9 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
 .site-nav a.active { color: var(--accent); }
 .language-switch { display: flex; gap: 8px; margin-top: 22px; color: var(--muted); font-size: 13px; }
 .language-switch a.active { color: var(--ink); }
+.site-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 14px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 13px; }
+.site-links a { color: var(--muted); }
+.site-links a:hover { color: var(--accent); }
 .site-footer { width: min(1120px, calc(100% - 80px)); margin: 0 auto; padding: 0 0 48px; color: var(--muted); font-size: 12px; letter-spacing: .08em; }
 
 @media (min-width: 960px) {
@@ -53,6 +56,7 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
   .site-affiliation { margin-bottom: 20px; }
   .site-nav { flex-direction: row; flex-wrap: wrap; gap: 4px 22px; }
   .language-switch { margin-top: 10px; }
+  .site-links { margin-top: 6px; }
   .site-footer { width: min(680px, calc(100% - 40px)); }
 }
 
@@ -77,6 +81,10 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
 .entry__title a:hover { border-bottom-color: currentColor; }
 .entry__meta { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
 .entry__meta a { margin-left: .9em; }
+.entry__more { margin-top: 8px; font-size: 14px; }
+.entry__more summary { width: fit-content; color: var(--accent); font-size: 13px; cursor: pointer; }
+.entry__more p { margin: 8px 0 4px; color: var(--ink); line-height: 1.9; }
+.entry__more pre { margin: 8px 0 4px; padding: 14px 16px; overflow-x: auto; background: var(--accent-tint); font-size: 12.5px; line-height: 1.6; letter-spacing: 0; }
 .entry--dated { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); column-gap: 20px; padding: 14px 0; }
 .entry__date { padding-top: 2px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 .year-group { display: flex; flex-wrap: wrap; column-gap: 32px; margin-bottom: 40px; }
@@ -105,6 +113,9 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
 .prose li { margin: 6px 0; }
 .contact-box { max-width: 560px; }
 .contact-box p { color: var(--muted); }
+.email-address { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; letter-spacing: 0; overflow-wrap: anywhere; }
+.email-at { color: var(--muted); }
+.email-note { color: var(--muted); text-align: left; }
 .email-image { display: block; width: 100%; max-width: 520px; height: auto; margin-top: 8px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
 /* ---------- ノート本文（MDX） ---------- */

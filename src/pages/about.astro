@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import katex from 'katex';
+import { profile, supervisorUrl } from '../data/profile.js';
 
 const pi12 = katex.renderToString('\\Pi^1_2', { throwOnError: false });
-const kihara = 'https://www.math.mi.i.nagoya-u.ac.jp/~kihara/index-j.html';
+const me = profile.ja;
 ---
 <BaseLayout title="自己紹介" description="市川航士郎の自己紹介。証明論と計算可能性理論を学ぶ大学院生です。">
   <h1 class="page-title">自己紹介</h1>
-  <p class="page-lead">市川航士郎（Ichikawa Koshiro）と申します。名古屋大学大学院情報学研究科の修士2年生として、<a class="accent-link" href={kihara} target="_blank" rel="noreferrer">木原貴行教授</a>の指導のもと、証明論と計算可能性理論を学んでいます。</p>
+  <p class="page-lead">市川航士郎（Ichikawa Koshiro）と申します。{me.affiliation}として、<a class="accent-link" href={supervisorUrl} target="_blank" rel="noreferrer">{me.supervisor}教授</a>の指導のもと、証明論と計算可能性理論を学んでいます。</p>
   <div class="prose">
     <h2>研究について</h2>
     <p>形式的な証明そのものや、理論の強さを順序数などの不変量を用いて理解する順序数解析に興味があります。現在は、反映原理の諸変種と、dilators・ptykes などの高次の証明論的不変量との関係を考えています。</p>

@@ -3,13 +3,14 @@
 import { monthDay } from '../data/research.js';
 
 interface Props {
-  item: { title?: string; titleHtml?: string; meta?: string; url?: string; linkLabel?: string; date?: string; day?: string; source?: string };
+  item: { title?: string; titleHtml?: string; meta?: string; url?: string; linkLabel?: string; date?: string; day?: string; source?: string; abstract?: string; bibtex?: string };
   dated?: boolean;
+  detailed?: boolean;
   showYear?: boolean;
   primary?: boolean;
 }
 
-const { item, dated = false, showYear = false, primary = false } = Astro.props;
+const { item, dated = false, showYear = false, primary = false, detailed = false } = Astro.props;
 const isEnglish = Astro.currentLocale === 'en';
 const external = item.url && /^https?:/.test(item.url);
 const yearMonth = item.date ? item.date.slice(0, 7).replace('-', '.') : '';
@@ -27,5 +28,17 @@ const yearMonth = item.date ? item.date.slice(0, 7).replace('-', '.') : '';
       {!primary && item.url && <a href={item.url} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>{item.linkLabel ?? (isEnglish ? 'Details' : '詳細')}{external && ' ↗'}</a>}
       {item.source && <a href={item.source} target="_blank" rel="noreferrer">{isEnglish ? 'Source code' : 'ソースコード'} ↗</a>}
     </p>
+    {detailed && item.abstract && (
+      <details class="entry__more">
+        <summary>{isEnglish ? 'Abstract' : '要旨'}</summary>
+        <p>{item.abstract}</p>
+      </details>
+    )}
+    {detailed && item.bibtex && (
+      <details class="entry__more">
+        <summary>BibTeX</summary>
+        <pre><code>{item.bibtex}</code></pre>
+      </details>
+    )}
   </div>
 </li>

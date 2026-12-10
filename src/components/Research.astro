@@ -13,12 +13,12 @@ const t = isEnglish
 {data.papers.length > 0 && (
   <section class="block">
     <h2 class="block-title">{t.papers}</h2>
-    <ul class="entries">{newestFirst(data.papers).map((item) => <Entry item={item} />)}</ul>
+    <ul class="entries">{newestFirst(data.papers).map((item) => <Entry item={item} detailed />)}</ul>
   </section>
 )}
 <section class="block">
   <h2 class="block-title">{t.preprints}</h2>
-  <ul class="entries">{newestFirst(data.preprints).map((item) => <Entry item={item} />)}</ul>
+  <ul class="entries">{newestFirst(data.preprints).map((item) => <Entry item={item} detailed />)}</ul>
 </section>
 <section class="block">
   <h2 class="block-title">{t.software}</h2>

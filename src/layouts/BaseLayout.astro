@@ -1,6 +1,7 @@
 ---
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
+import { profile as profiles, supervisorUrl, links } from '../data/profile.js';
 
 interface Props {
   title: string;
@@ -9,20 +10,23 @@ interface Props {
 
 const { title: directTitle, description: directDescription, frontmatter } = Astro.props;
 const title = directTitle ?? frontmatter?.title ?? '';
-const description = directDescription ?? frontmatter?.description ?? 'Research notes on proof theory and logical foundations.';
 const isEnglish = Astro.currentLocale === 'en';
+const profile = profiles[isEnglish ? 'en' : 'ja'];
+const description = directDescription ?? frontmatter?.description ?? profile.description;
 const base = import.meta.env.BASE_URL;
 const pathname = Astro.url.pathname.replace(base.replace(/\/$/, ''), '') || '/';
 const localePath = isEnglish ? pathname.replace(/^\/en(?=\/|$)/, '') || '/' : pathname;
 const prefix = isEnglish ? '/en' : '';
 const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
-const supervisorUrl = 'https://www.math.mi.i.nagoya-u.ac.jp/~kihara/index-j.html';
 const navItems = [
   { path: '/', label: isEnglish ? 'Home' : 'トップ' },
   { path: '/research/', label: isEnglish ? 'Research' : '研究' },
   { path: '/notes/', label: isEnglish ? 'Notes' : 'ノート' },
   { path: '/contact/', label: isEnglish ? 'Contact' : '連絡先' },
 ];
+const pageTitle = title ? `${title} · ${profile.name}` : profile.name;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(withBase('/og.png'), Astro.site);
 const isActive = (path: string) => (path === '/' ? localePath === '/' : localePath.startsWith(path));
 ---
 <!doctype html>
@@ -32,20 +36,30 @@ const isActive = (path: string) => (path === '/' ? localePath === '/' : localePa
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
     <link rel="icon" href={withBase('/favicon.svg')} />
-    <title>{title ? `${title} · ` : ''}{isEnglish ? 'Ichikawa Koshiro' : '市川航士郎'}</title>
+    <title>{pageTitle}</title>
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content={localePath === '/' ? 'website' : 'article'} />
+    <meta property="og:site_name" content={profile.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={isEnglish ? 'en_US' : 'ja_JP'} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div class="site">
       <aside class="site-aside">
         <div class="site-aside__inner">
           <span class="accent-rule" aria-hidden="true"></span>
-          <a class="site-name" href={withBase(`${prefix}/`)}>{isEnglish ? 'Ichikawa Koshiro' : '市川航士郎'}</a>
-          <p class="site-name-sub" lang={isEnglish ? 'ja' : 'en'}>{isEnglish ? '市川航士郎' : 'ICHIKAWA KOSHIRO'}</p>
-          {isEnglish ? (
-            <p class="site-affiliation">Graduate School of Informatics<br />Nagoya University, M2<br />Supervisor: <a href={supervisorUrl} target="_blank" rel="noreferrer">Takayuki Kihara</a></p>
-          ) : (
-            <p class="site-affiliation">名古屋大学大学院<br />情報学研究科 修士2年<br />指導教員　<a href={supervisorUrl} target="_blank" rel="noreferrer">木原貴行</a></p>
-          )}
+          <a class="site-name" href={withBase(`${prefix}/`)}>{profile.name}</a>
+          <p class="site-name-sub" lang={isEnglish ? 'ja' : 'en'}>{profile.nameSub}</p>
+          <p class="site-affiliation">
+            {profile.affiliationLines.map((line) => <>{line}<br /></>)}
+            {profile.supervisorLabel} <a href={supervisorUrl} target="_blank" rel="noreferrer">{profile.supervisor}</a>
+          </p>
           <nav class="site-nav" aria-label={isEnglish ? 'Main navigation' : 'メインメニュー'}>
             {navItems.map((item) => (
               <a class:list={{ active: isActive(item.path) }} aria-current={isActive(item.path) ? 'page' : undefined} href={withBase(`${prefix}${item.path}`)}>{item.label}</a>
@@ -56,6 +70,9 @@ const isActive = (path: string) => (path === '/' ? localePath === '/' : localePa
             <span aria-hidden="true">/</span>
             <a class:list={{ active: isEnglish }} href={withBase(`/en${localePath}`)} lang="en">English</a>
           </div>
+          <ul class="site-links" aria-label={isEnglish ? 'Elsewhere' : '外部のページ'}>
+            {links.map((link) => <li><a href={link.url} target="_blank" rel="noreferrer me">{link.label}</a></li>)}
+          </ul>
         </div>
       </aside>
       <main class="site-main">

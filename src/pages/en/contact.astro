@@ -1,12 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Contact from '../../components/Contact.astro';
 ---
 <BaseLayout title="Contact">
-  <h1 class="page-title">Contact</h1>
-  <p class="page-lead">For research questions, seminar invitations, or possible collaborations, please get in touch by email.</p>
-  <section class="block contact-box">
-    <h2 class="block-title">Email</h2>
-    <p>Either of the addresses below will reach me.</p>
-    <img class="email-image" src={`${import.meta.env.BASE_URL}contact-email.png`} alt="Image containing email addresses" />
-  </section>
+  <Contact />
 </BaseLayout>

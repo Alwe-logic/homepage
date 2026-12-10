@@ -1,0 +1,22 @@
+---
+import { emails } from '../data/profile.js';
+
+const isEnglish = Astro.currentLocale === 'en';
+const t = isEnglish
+  ? { title: 'Contact', lead: 'For research questions, seminar invitations, or possible collaborations, please get in touch by email.', email: 'Email', note: 'Replace [at] with @.' }
+  : { title: '連絡先', lead: '研究に関するお問い合わせ、セミナーへのお声がけ、共同研究のご相談などは、メールでご連絡ください。', email: 'メール', note: '[at] を @ に置き換えてください。' };
+---
+<h1 class="page-title">{t.title}</h1>
+<p class="page-lead">{t.lead}</p>
+<section class="block contact-box">
+  <h2 class="block-title">{t.email}</h2>
+  <ul class="entries">
+    {emails.map((mail) => (
+      <li class="entry">
+        <p class="entry__title email-address">{mail.user}<span class="email-at"> [at] </span>{mail.domain}</p>
+        <p class="entry__meta">{mail.note[isEnglish ? 'en' : 'ja']}</p>
+      </li>
+    ))}
+  </ul>
+  <p class="more-link email-note">{t.note}</p>
+</section>

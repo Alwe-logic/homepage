@@ -29,12 +29,26 @@ export const byYear = (items) => {
 /** '2026-06-30' → '06.30'。期間の表示（day）があればそちらを使う。 */
 export const monthDay = (item) => item.day ?? (item.date ? item.date.slice(5).replace('-', '.') : '');
 
+const actBibtex = `@misc{Ichikawa2026ACT,
+  author        = {Koshiro Ichikawa},
+  title         = {Normal Forms and Uniform Reflection under the Arithmetical {C}hurch Thesis},
+  year          = {2026},
+  eprint        = {2608.03238},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.LO}
+}`;
+
 export const research = {
   ja: {
     lead: `形式体系を証明論の観点から研究しています。とくに ${pi12}-logic、反映原理、順序数解析に関心があります。`,
     intro: '形式的な証明そのものや、理論の強さを順序数などの不変量で理解する順序数解析に興味があります。いまは反映原理の諸変種と、dilator・ptykes などの高次の証明論的不変量との関係を考えています。',
     preprints: [
-      { date: '2026-08-04', title: 'Normal Forms and Uniform Reflection under the Arithmetical Church Thesis', meta: '2026', url: 'https://arxiv.org/abs/2608.03238', linkLabel: 'arXiv:2608.03238' },
+      {
+        date: '2026-08-04', title: 'Normal Forms and Uniform Reflection under the Arithmetical Church Thesis',
+        meta: '単著 · 2026 · math.LO', url: 'https://arxiv.org/abs/2608.03238', linkLabel: 'arXiv:2608.03238',
+        abstract: 'すべての集合が算術的であるという仮定（算術的 Church の提唱、ACT）のもとで、二階算術の解析的階層をより細かく調べる。ACA₀* + ACT の上では二階の量化を算術的集合のコードについての量化に置き換えられ、一階と二階の量化子の交替を精密に区別する標準形が得られる。応用として一様反映に関する Frittaion の問いを扱い、Frittaion の分離定理にある選択の仮定は単純には外せないことを示す。',
+        bibtex: actBibtex,
+      },
       { title: 'Weihrauch Context of Well-Ordering Principles I: The Predicative Case', meta: '準備中' },
     ],
     papers: [],
@@ -62,7 +76,12 @@ export const research = {
     lead: `I study formal systems from the viewpoint of proof theory, with a particular interest in ${pi12}-logic, reflection principles and ordinal analysis.`,
     intro: 'I am interested in formal proofs themselves and in ordinal analysis, which measures the strength of theories by invariants such as ordinals. I am currently studying how variants of reflection principles relate to higher proof-theoretic invariants such as dilators and ptykes.',
     preprints: [
-      { date: '2026-08-04', title: 'Normal Forms and Uniform Reflection under the Arithmetical Church Thesis', meta: '2026', url: 'https://arxiv.org/abs/2608.03238', linkLabel: 'arXiv:2608.03238' },
+      {
+        date: '2026-08-04', title: 'Normal Forms and Uniform Reflection under the Arithmetical Church Thesis',
+        meta: 'Single-authored · 2026 · math.LO', url: 'https://arxiv.org/abs/2608.03238', linkLabel: 'arXiv:2608.03238',
+        abstract: 'Assuming that every set of natural numbers is arithmetical (the arithmetical Church thesis, ACT), we take a finer look at the analytic hierarchy of second-order arithmetic. Over ACA₀* + ACT, second-order quantifiers can be replaced by quantifiers over codes of arithmetical sets, which gives normal forms separating first- and second-order quantifier alternations more precisely. As an application we address a question of Frittaion on uniform reflection and show that the choice assumption in his separation theorem cannot simply be dropped.',
+        bibtex: actBibtex,
+      },
       { title: 'Weihrauch Context of Well-Ordering Principles I: The Predicative Case', meta: 'In preparation' },
     ],
     papers: [],

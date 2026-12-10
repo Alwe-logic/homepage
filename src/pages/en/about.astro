@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import katex from 'katex';
+import { profile, supervisorUrl } from '../../data/profile.js';
 
 const pi12 = katex.renderToString('\\Pi^1_2', { throwOnError: false });
-const kihara = 'https://www.math.mi.i.nagoya-u.ac.jp/~kihara/index-j.html';
+const me = profile.en;
 ---
 <BaseLayout title="About" description="About Ichikawa Koshiro, a graduate student in proof theory and computability theory.">
   <h1 class="page-title">About me</h1>
-  <p class="page-lead">I am 市川航士郎 (Ichikawa Koshiro), a second-year master's student in the Graduate School of Informatics at Nagoya University. Under the supervision of <a class="accent-link" href={kihara} target="_blank" rel="noreferrer">Takayuki Kihara</a>, I study proof theory and computability theory.</p>
+  <p class="page-lead">I am 市川航士郎 (Ichikawa Koshiro), {me.affiliation}. Under the supervision of <a class="accent-link" href={supervisorUrl} target="_blank" rel="noreferrer">{me.supervisor}</a>, I study proof theory and computability theory.</p>
   <div class="prose">
     <h2>Research</h2>
     <p>My interests include formal proofs themselves and ordinal analysis, which uses invariants such as ordinals to understand the strength of theories. I am currently studying the relationship between variations of reflection principles and higher proof-theoretic invariants, including dilators and ptykes.</p>
