@@ -3,7 +3,7 @@
 import { monthDay } from '../data/research.js';
 
 interface Props {
-  item: { title?: string; titleHtml?: string; meta?: string; url?: string; linkLabel?: string; date?: string; day?: string; source?: string; abstract?: string; bibtex?: string };
+  item: { title?: string; titleHtml?: string; meta?: string; url?: string; linkLabel?: string; date?: string; day?: string; source?: string; event?: string; abstract?: string; bibtex?: string };
   dated?: boolean;
   detailed?: boolean;
   showYear?: boolean;
@@ -26,6 +26,7 @@ const yearMonth = item.date ? item.date.slice(0, 7).replace('-', '.') : '';
     <p class="entry__meta">
       {item.meta}{showYear && yearMonth && `　${yearMonth}`}
       {!primary && item.url && <a href={item.url} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>{item.linkLabel ?? (isEnglish ? 'Details' : '詳細')}{external && ' ↗'}</a>}
+      {item.event && <a href={item.event} target="_blank" rel="noreferrer">{isEnglish ? 'Programme' : 'プログラム'} ↗</a>}
       {item.source && <a href={item.source} target="_blank" rel="noreferrer">{isEnglish ? 'Source code' : 'ソースコード'} ↗</a>}
     </p>
     {detailed && item.abstract && (
