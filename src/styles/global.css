@@ -63,6 +63,9 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
 /* ---------- ページの見出しと節 ---------- */
 .page-title { margin: 0 0 20px; font-size: 32px; letter-spacing: .14em; }
 .page-lead { margin: 0 0 72px; color: var(--muted); }
+.page-lead--tight { margin-bottom: 16px; }
+.cv-link { margin: 0 0 72px; font-size: 14px; }
+.cv-link a { color: var(--accent); }
 .intro { margin: 0 0 18px; font-family: var(--mincho); font-size: 19px; line-height: 2.1; }
 .intro-more { margin: 0 0 80px; font-size: 13px; }
 .intro-more a { color: var(--accent); }

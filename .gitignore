@@ -42,3 +42,9 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# CV build files
+/cv/*.aux
+/cv/*.log
+/cv/*.out
+/cv/*.pdf

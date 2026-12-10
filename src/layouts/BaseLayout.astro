@@ -71,6 +71,7 @@ const isActive = (path: string) => (path === '/' ? localePath === '/' : localePa
             <a class:list={{ active: isEnglish }} href={withBase(`/en${localePath}`)} lang="en">English</a>
           </div>
           <ul class="site-links" aria-label={isEnglish ? 'Elsewhere' : '外部のページ'}>
+            <li><a href={withBase(`/cv/cv-${isEnglish ? 'en' : 'ja'}.pdf`)}>CV</a></li>
             {links.map((link) => <li><a href={link.url} target="_blank" rel="noreferrer me">{link.label}</a></li>)}
           </ul>
         </div>
