@@ -38,5 +38,4 @@ export const emails = [
 export const links = [
   { label: 'arXiv', url: 'https://arxiv.org/search/?searchtype=author&query=Ichikawa%2C+Koshiro' },
   { label: 'GitHub', url: 'https://github.com/Alwe-logic' },
-  { label: 'X', url: 'https://x.com/Alwe_Logic' },
 ];
