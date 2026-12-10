@@ -39,3 +39,23 @@ export const links = [
   { label: 'arXiv', url: 'https://arxiv.org/search/?searchtype=author&query=Ichikawa%2C+Koshiro' },
   { label: 'GitHub', url: 'https://github.com/Alwe-logic' },
 ];
+
+// CV にだけ出る項目。数式は $...$ の TeX で書く。
+export const cv = {
+  ja: {
+    affiliation: '名古屋大学大学院 情報学研究科 修士課程2年',
+    interests: '証明論（とくに順序数解析），反映原理，$\\Pi^1_2$-logic（dilator と ptykes）．',
+    education: [
+      { when: '2025年4月 -- 現在', what: '名古屋大学大学院 情報学研究科 修士課程', detail: '指導教員：木原貴行 教授' },
+      { when: '2025年3月', what: '東京理科大学 理学部第二部 数学科 卒業' },
+    ],
+  },
+  en: {
+    affiliation: 'Graduate School of Informatics, Nagoya University',
+    interests: 'Proof theory, especially ordinal analysis; reflection principles; $\\Pi^1_2$-logic (dilators and ptykes).',
+    education: [
+      { when: '2025 -- present', what: "Master's program, Graduate School of Informatics, Nagoya University.", detail: 'Supervisor: Takayuki Kihara' },
+      { when: '2025', what: 'B.Sc. in Mathematics, Faculty of Science Division II, Tokyo University of Science.' },
+    ],
+  },
+};

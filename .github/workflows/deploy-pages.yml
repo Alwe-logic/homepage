@@ -30,6 +30,14 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
+      - name: Install LaTeX for the CV
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends texlive-luatex texlive-lang-japanese texlive-latex-recommended texlive-fonts-recommended fonts-texgyre
+      - name: Build CV from src/data
+        env:
+          CV_REQUIRED: '1'
+        run: pnpm cv
       - name: Build site
         env:
           BASE_PATH: /${{ github.event.repository.name }}/

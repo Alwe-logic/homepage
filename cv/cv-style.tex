@@ -1,21 +1,29 @@
-% CV の共通の見た目。cv-en.tex と cv-ja.tex から \input する。
+% CV の共通の見た目。scripts/build-cv.mjs が作る cv-ja.tex と cv-en.tex から \input される。
+% CI で入れる TeX を小さくするため、titlesec や enumitem は使わない。
 \usepackage[a4paper,top=20mm,bottom=22mm,left=22mm,right=22mm]{geometry}
 \usepackage{xcolor}
 \definecolor{accent}{HTML}{1F5F6B}
 \definecolor{muted}{HTML}{6B6862}
-\usepackage{titlesec}
-\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0pt}{}[\vspace{2pt}{\color{black!18}\titlerule[.4pt]}]
-\titlespacing*{\section}{0pt}{13pt}{6pt}
-\usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage[hidelinks]{hyperref}
 \setlength{\parindent}{0pt}
 \linespread{1.08}
+\newcommand{\cvsectionfont}{\bfseries}
+\renewcommand{\section}[1]{%
+  \par\vspace{12pt}{\normalsize\cvsectionfont\color{accent}#1}\par\vspace{3pt}%
+  {\color{black!18}\hrule height .4pt}\vspace{6pt}\nopagebreak}
 % 日付つきの行
 \newenvironment{cvlist}[1][5.4em]{%
   \begin{list}{}{\setlength{\leftmargin}{#1}\setlength{\labelwidth}{#1}\addtolength{\labelwidth}{-.8em}%
     \setlength{\labelsep}{.8em}\setlength{\itemsep}{3.5pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}%
     \renewcommand{\makelabel}[1]{\textcolor{muted}{##1}\hfil}}}%
+  {\end{list}}
+% 番号つき・記号つきの短い一覧
+\newenvironment{cvnumbered}{%
+  \begin{list}{[\arabic{enumi}]}{\usecounter{enumi}\setlength{\leftmargin}{2.2em}\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}}}%
+  {\end{list}}
+\newenvironment{cvbullets}{%
+  \begin{list}{--}{\setlength{\leftmargin}{2.2em}\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}}}%
   {\end{list}}
 \newcommand{\where}[1]{\\{\color{muted}\small #1}}
 \newcommand{\link}[2]{\href{#1}{\textcolor{accent}{#2}}}

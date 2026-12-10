@@ -43,8 +43,10 @@ next-env.d.ts
 /outputs/
 /work/
 
-# CV build files
+# CV（pnpm cv で作る。CI でも毎回作る）
+/cv/build/
 /cv/*.aux
 /cv/*.log
 /cv/*.out
 /cv/*.pdf
+/public/cv/

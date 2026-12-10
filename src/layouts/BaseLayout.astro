@@ -15,7 +15,9 @@ const profile = profiles[isEnglish ? 'en' : 'ja'];
 const description = directDescription ?? frontmatter?.description ?? profile.description;
 const base = import.meta.env.BASE_URL;
 const pathname = Astro.url.pathname.replace(base.replace(/\/$/, ''), '') || '/';
-const localePath = isEnglish ? pathname.replace(/^\/en(?=\/|$)/, '') || '/' : pathname;
+const isNotFound = /^\/404(\.html|\/)?$/.test(pathname);
+// 404 ページはどの URL でも表示されるので、言語の切り替えはトップへ向ける。
+const localePath = isNotFound ? '/' : isEnglish ? pathname.replace(/^\/en(?=\/|$)/, '') || '/' : pathname;
 const prefix = isEnglish ? '/en' : '';
 const withBase = (path: string) => `${base}${path.replace(/^\//, '')}`;
 const navItems = [
@@ -27,7 +29,7 @@ const navItems = [
 const pageTitle = title ? `${title} · ${profile.name}` : profile.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(withBase('/og.png'), Astro.site);
-const isActive = (path: string) => (path === '/' ? localePath === '/' : localePath.startsWith(path));
+const isActive = (path: string) => !isNotFound && (path === '/' ? localePath === '/' : localePath.startsWith(path));
 ---
 <!doctype html>
 <html lang={isEnglish ? 'en' : 'ja'}>
@@ -37,7 +39,8 @@ const isActive = (path: string) => (path === '/' ? localePath === '/' : localePa
     <meta name="description" content={description} />
     <link rel="icon" href={withBase('/favicon.svg')} />
     <title>{pageTitle}</title>
-    <link rel="canonical" href={canonical} />
+    {!isNotFound && <link rel="canonical" href={canonical} />}
+    {isNotFound && <meta name="robots" content="noindex" />}
     <meta property="og:type" content={localePath === '/' ? 'website' : 'article'} />
     <meta property="og:site_name" content={profile.name} />
     <meta property="og:title" content={pageTitle} />
