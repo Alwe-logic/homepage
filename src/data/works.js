@@ -21,7 +21,10 @@ export const works = {
         abstract: 'すべての集合が算術的であるという仮定（算術的 Church の提唱、ACT）のもとで、二階算術の解析的階層をより細かく調べる。ACA₀* + ACT の上では二階の量化を算術的集合のコードについての量化に置き換えられ、一階と二階の量化子の交替を精密に区別する標準形が得られる。応用として一様反映に関する Frittaion の問いを扱い、Frittaion の分離定理にある選択の仮定は単純には外せないことを示す。',
       },
       { title: 'Weihrauch Context of Well-Ordering Principles I: The Predicative Case' },
-      { title: 'Inverting $\\beta_n$-model reflection' },
+      {
+        date: '2026-12-16', title: 'Inverting $\\beta_n$-model reflection', arxiv: '2612.27656', authorship: '単著',
+        abstract: 'ACA₀ の有限公理化された拡大 T について、βₙ-モデル反映原理 βₙRFN(T)（どの集合も T の可算な符号化 βₙ-モデルに含まれる）を考え、どの Π¹ₙ₊₂ 文が ACA₀ 上で、ある文 ψ による βₙRFN(ACA₀ + ψ) と同値になるかを調べる。ω-モデル反映（n = 0 の場合）についての先行研究の一般化である。Friedman–Goldfarb–Harrington の定理の類似として、lightface Σ¹ₙ₊₁ 関係の第二分離性の形式版が成り立てば、ACA₀ の βₙ-モデル反映とこの性質を導く Π¹ₙ₊₂ 文はすべてこの形に書けることを示す。逆に n ≥ 1 では、無矛盾な Π¹ₙ₊₂ 文 χ が βₙ-モデル反映の上で lightface Σ¹ₙ₊₁ 関係の一意化性の形式版を導くなら、χ を導く Π¹ₙ₊₂ 文がすべてこの形になるわけではない。とくに n = 1 では、ACA₀ と無矛盾な Π¹₃ 文 χ で、χ を導く Π¹₃ 文がすべてこの形になるものは存在しない。n ≥ 2 では、そのような真の Π¹ₙ₊₂ 文があるかどうかは宇宙に依存する。L では存在せず、L の適当なジェネリック拡大では存在し、n が偶数なら射影的決定性（二階算術のある理論まで弱められる）のもとで存在する。',
+      },
       { title: 'Linearity and second separation in the analytical hierarchy' },
       { title: 'An autonomous Kripke semantics for the Bracket Calculus' },
     ],
@@ -63,7 +66,10 @@ export const works = {
         abstract: 'Assuming that every set of natural numbers is arithmetical (the arithmetical Church thesis, ACT), we take a finer look at the analytic hierarchy of second-order arithmetic. Over ACA₀* + ACT, second-order quantifiers can be replaced by quantifiers over codes of arithmetical sets, which gives normal forms separating first- and second-order quantifier alternations more precisely. As an application we address a question of Frittaion on uniform reflection and show that the choice assumption in his separation theorem cannot simply be dropped.',
       },
       { title: 'Weihrauch Context of Well-Ordering Principles I: The Predicative Case' },
-      { title: 'Inverting $\\beta_n$-model reflection' },
+      {
+        date: '2026-12-16', title: 'Inverting $\\beta_n$-model reflection', arxiv: '2612.27656', authorship: 'Single-authored',
+        abstract: 'For a finitely axiomatized extension T of ACA₀, the βₙ-model reflection principle βₙRFN(T) states that every set lies in a countable coded βₙ-model of T. Generalizing the earlier work on ω-model reflection (the case n = 0), we ask which Π¹ₙ₊₂-sentences are equivalent over ACA₀ to βₙRFN(ACA₀ + ψ) for some sentence ψ. As an analogue of the Friedman–Goldfarb–Harrington theorem, if a formal second separation property for lightface Σ¹ₙ₊₁-relations holds, then every Π¹ₙ₊₂-sentence implying βₙ-model reflection for ACA₀ together with this property has this form. In the other direction, for n ≥ 1, if a consistent Π¹ₙ₊₂-sentence χ implies a formal uniformization property for lightface Σ¹ₙ₊₁-relations over βₙ-model reflection for ACA₀, then some Π¹ₙ₊₂-sentence implying χ is not of this form. Hence for n = 1 no Π¹₃-sentence χ consistent with ACA₀ has the property that every Π¹₃-sentence implying it is of this form. For n ≥ 2 the existence of such a true Π¹ₙ₊₂-sentence depends on the set-theoretic universe: it fails in L, holds in suitable generic extensions of L, and for even n holds under projective determinacy, which can be weakened to a theory of second-order arithmetic.',
+      },
       { title: 'Linearity and second separation in the analytical hierarchy' },
       { title: 'An autonomous Kripke semantics for the Bracket Calculus' },
     ],
