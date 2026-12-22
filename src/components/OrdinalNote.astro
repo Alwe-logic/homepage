@@ -1,0 +1,10 @@
+---
+import '../content-parts/ordinal-note/ordinal-note.css';
+import body from '../content-parts/ordinal-note/body.html?raw';
+---
+<Fragment set:html={body} />
+<script>
+import katex from 'katex';
+import { initOrdinalNote } from '../content-parts/ordinal-note/ordinal-note.js';
+initOrdinalNote(katex);
+</script>

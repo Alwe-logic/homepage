@@ -60,6 +60,20 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
   .site-footer { width: min(680px, calc(100% - 40px)); }
 }
 
+/* 左側をたたむ。幅の広いノートだけで使う（BaseLayout の wide） */
+.aside-toggle { display: none; }
+@media (min-width: 960px) {
+  .aside-toggle { position: absolute; top: -9px; right: 0; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+  .aside-toggle:hover { color: var(--accent); }
+  .aside-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .aside-closed .site { width: min(1440px, calc(100% - 80px)); padding-top: 32px; row-gap: 40px; }
+  .aside-closed .site-aside { flex-basis: 100%; }
+  .aside-closed .site-aside__inner { position: static; display: flex; align-items: center; gap: 10px; }
+  .aside-closed .site-aside__inner > :not(.aside-toggle, .site-name) { display: none; }
+  .aside-closed .site-name { font-size: 20px; }
+  .aside-closed .aside-toggle { position: static; margin-left: -8px; }
+}
+
 /* ---------- ページの見出しと節 ---------- */
 .page-title { margin: 0 0 20px; font-size: 32px; letter-spacing: .14em; }
 .page-lead { margin: 0 0 72px; color: var(--muted); }
