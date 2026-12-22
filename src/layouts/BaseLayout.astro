@@ -1,14 +1,17 @@
 ---
 import 'katex/dist/katex.min.css';
 import '../styles/global.css';
+import asideToggle from '../scripts/aside-toggle.js?raw';
 import { profile as profiles, supervisorUrl, links } from '../data/profile.js';
 
 interface Props {
   title: string;
   description?: string;
+  /** 横幅の広いページで、左側をたためるようにする */
+  wide?: boolean;
 }
 
-const { title: directTitle, description: directDescription, frontmatter } = Astro.props;
+const { title: directTitle, description: directDescription, frontmatter, wide = false } = Astro.props;
 const title = directTitle ?? frontmatter?.title ?? '';
 const isEnglish = Astro.currentLocale === 'en';
 const profile = profiles[isEnglish ? 'en' : 'ja'];
@@ -56,6 +59,12 @@ const isActive = (path: string) => !isNotFound && (path === '/' ? localePath ===
     <div class="site">
       <aside class="site-aside">
         <div class="site-aside__inner">
+          {wide && (
+            <button class="aside-toggle" type="button" aria-expanded="true" aria-label={isEnglish ? 'Hide menu' : 'メニューを隠す'} data-close={isEnglish ? 'Hide menu' : 'メニューを隠す'} data-open={isEnglish ? 'Show menu' : 'メニューを表示'}>
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" /><path d="M7.5 3.5v13" /></svg>
+            </button>
+          )}
+          {wide && <script is:inline set:html={asideToggle}></script>}
           <span class="accent-rule" aria-hidden="true"></span>
           <a class="site-name" href={withBase(`${prefix}/`)}>{profile.name}</a>
           <p class="site-name-sub" lang={isEnglish ? 'ja' : 'en'}>{profile.nameSub}</p>
