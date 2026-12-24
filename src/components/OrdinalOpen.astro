@@ -1,0 +1,56 @@
+---
+import katex from 'katex';
+import data from '../content-parts/ordinal-open/data.json';
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-open/ordinal-open.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+// 「文 $TeX$ 文」を HTML にする
+const tx = (s = '') => s.split(/(\$[^$]*\$)/).map((p) => (p.startsWith('$') ? katex.renderToString(p.slice(1, -1), { throwOnError: true }) : escape(p))).join('');
+// 公開された本文のない文献は、リンクなしで書く
+const urls: Record<string, string> = data.references;
+const COLUMNS = [['lower', '下界'], ['upper', '上界'], ['value', '文献の主張や予想']] as const;
+type Row = { id: string; name: string; left: string; sources: string[]; lower?: string; upper?: string; value?: string };
+const sections = data.sections.map((s) => {
+  const rows = s.rows as Row[];
+  return { ...s, rows, columns: COLUMNS.filter(([key]) => rows.some((r) => r[key])) };
+});
+const [y, m, d] = data.updated.split('-').map(Number);
+---
+<div class="ordinal-search ordinal-open">
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>未解決と未確認の値</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>のうち、値、上界、下界のどれかが決まっていないか、証明や尺度を確かめられていないものです。この一覧で確認できていないという意味で、文献のどこにも証明がないという意味ではありません。</p>
+  <p class="m">最終更新 {y}年{m}月{d}日</p>
+  {sections.map((s) => (
+    <section>
+      <h2>{s.name}<span class="m">{s.rows.length} 件</span></h2>
+      {s.text && <p>{s.text}</p>}
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">理論</th>{s.columns.map(([, label]) => <th scope="col">{label}</th>)}<th scope="col">残っていること</th></tr></thead>
+        <tbody>{s.rows.map((r) => (
+          <tr>
+            <td><a class="th" href={`${list}#${r.id}`} set:html={tx(r.name)} /></td>
+            {s.columns.map(([key, label]) => <td data-label={label} set:html={r[key] ? tx(r[key]) : '—'} />)}
+            <td class="left"><span set:html={tx(r.left)} /><span class="m">{r.sources.map((k, i) => <>{i ? '、' : ''}{urls[k] ? <a href={urls[k]}>{k}</a> : k}</>)}</span></td>
+          </tr>
+        ))}</tbody>
+      </table></div>
+    </section>
+  ))}
+  <section>
+    <h2>記法の対応を確かめていないもの<span class="m">{data.notations.length} 件</span></h2>
+    <p>文献の記法で書かれた値と、一覧の <Fragment set:html={tx('$\\psi$')} /> の記法で書いた値との換算を確かめていません。</p>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">文献の記法</th><th scope="col">関係する理論</th><th scope="col">分かっていること</th></tr></thead>
+      <tbody>{data.notations.map((n) => (
+        <tr>
+          <td><span set:html={tx(n.symbol)} /><span class="m"><a href={urls[n.source]}>{n.source}</a></span></td>
+          <td data-label="関係する理論"><ul>{n.theories.map((t) => <li><a class="th" href={`${list}#${t.id}`} set:html={tx(t.name)} /></li>)}</ul></td>
+          <td class="left" set:html={n.left ? tx(n.left) : '—'} />
+        </tr>
+      ))}</tbody>
+    </table></div>
+  </section>
+</div>

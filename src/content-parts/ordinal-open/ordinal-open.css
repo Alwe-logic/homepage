@@ -1,0 +1,16 @@
+/* 検索のページの部品（ordinal-search.css）に、未解決の一覧の分だけを足す */
+.ordinal-open h2{margin-top:52px}
+.ordinal-open h2 .m{margin-inline-start:12px;font-family:var(--gothic);font-weight:400;letter-spacing:0}
+.ordinal-open table{table-layout:fixed;font-size:15px}
+.ordinal-open td{overflow-wrap:anywhere}
+.ordinal-open :is(th,td):last-child{width:38%}
+.ordinal-open td .m{display:block;margin-top:2px}
+.ordinal-open ul{margin:0;padding:0;list-style:none}.ordinal-open li{margin:0}
+@media (max-width:640px){
+  .ordinal-open thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ordinal-open :is(table,tbody){display:block}
+  .ordinal-open tbody tr{display:grid;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .ordinal-open tbody td,.ordinal-open td:last-child{width:auto;padding:0;border:0;overflow-x:auto;overflow-y:hidden}
+  .ordinal-open td[data-label]{display:grid;grid-template-columns:10em minmax(0,1fr)}
+  .ordinal-open td[data-label]::before{content:attr(data-label);color:var(--muted);font-size:13px}
+}
