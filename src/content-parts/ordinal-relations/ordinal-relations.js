@@ -1,5 +1,5 @@
 // 理論の関係と年表のページ。katex、データ、一覧のページの URL を渡して呼ぶ
-import { norm } from '../ordinal-search/ordinal-search.js';
+import { hit, norm, words } from '../ordinal-search/norm.js';
 
 const ROLE = { u: '上界の証明', l: '下界の証明', lu: '上界と下界の証明', '': '出典（上界と下界の別は書いていない）' };
 const LANDMARKS = { epsilon0: '$\\varepsilon_0$', 'phi-omega0': '$\\varphi_\\omega(0)$', gamma0: '$\\Gamma_0$', 'theta-omega-omega': '$\\vartheta(\\Omega^\\omega)$', bh: '$\\mathsf{BH}$', 'psi-omega1-omega-omega': '$\\psi_{\\Omega_1}(\\Omega_\\omega)$', 'psi-omega1-epsiloni-plus-1': '$\\psi_{\\Omega_1}(\\varepsilon_{I+1})$' };
@@ -95,8 +95,8 @@ export function initOrdinalRelations(katex, data, listUrl) {
   };
   const names = data.nodes.map((n) => { const b = button('', () => { location.hash = `t-${n.id}`; }, tx(n.tex)); b.dataset.id = n.id; return { b, text: norm(n.tex) }; });
   const filterNames = () => {
-    const q = norm($('tq').value); let k = 0;
-    for (const x of names) { x.b.hidden = !x.text.includes(q); k += !x.b.hidden; }
+    const ws = words($('tq').value); let k = 0;
+    for (const x of names) { x.b.hidden = !hit(x.text, ws); k += !x.b.hidden; }
     $('tn').textContent = `${k} 個`;
   };
   $('names').append(...names.map((x) => x.b));

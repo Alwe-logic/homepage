@@ -1,6 +1,7 @@
 ---
 import katex from 'katex';
 import data from '../content-parts/ordinal-open/data.json';
+import search from '../content-parts/ordinal-search/data.json';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-open/ordinal-open.css';
 
@@ -16,6 +17,18 @@ const sections = data.sections.map((s) => {
   const rows = s.rows as Row[];
   return { ...s, rows, columns: COLUMNS.filter(([key]) => rows.some((r) => r[key])) };
 });
+// 検索のデータの印と食い違うときは、ビルドを止める。一覧に値のない理論は、検索のデータにない
+const results = new Map(search.results.map((r) => [r.id, r]));
+const listed = (name: string) => sections.find((s) => s.name.startsWith(name))?.rows.map((r) => r.id).filter((id) => results.has(id)) ?? [];
+const check = (name: string, test: (r: (typeof search.results)[number]) => boolean) => {
+  const a = listed(name).sort().join(), b = search.results.filter(test).map((r) => r.id).sort().join();
+  if (a !== b) throw new Error(`ordinal-open: 「${name}」が検索のデータと違います（${a} / ${b}）`);
+};
+check('上界の証明', (r) => r.kind === 'lower');
+check('下界の証明', (r) => r.kind === 'upper');
+check('上界と下界', (r) => r.kind === 'bounds');
+check('値の主張', (r) => r.kind === 'conjecture' || (r.kind === 'exact' && r.ground === 'stated'));
+check('整列性で', (r) => r.wo === 'unknown');
 const [y, m, d] = data.updated.split('-').map(Number);
 ---
 <div class="ordinal-search ordinal-open">

@@ -1,4 +1,6 @@
 // 証明論的順序数の検索のページ。結果、順序数、文献の三つの画面を切り替える。katex、データ、一覧のページの URL を渡して呼ぶ
+import { SEP, hit, norm, words } from './norm.js';
+
 const KIND = { exact: '等号', lower: '下界だけ', upper: '上界だけ', bounds: '上界と下界', conjecture: '予想' };
 const GROUND = { theorem: '文献の定理', derived: '文献の結果からの導出', survey: '概説の記述か、証明の概略', stated: '値の記載だけ', conjecture: '予想', unsorted: '未整理' };
 const BASIS = { proof: '証明がある', sketch: '証明の概略', cited: '引用', derived: '他の結果から導出', stated: '記載だけ' };
@@ -6,19 +8,6 @@ const STATUS = { journal: '雑誌', chapter: '論文集・会議録', book: '書
 const SCALE = { same: '整列性（WO）', agrees: '別の尺度、WO と一致', judged: '別の尺度、WO と一致すると判断', unknown: 'WO との一致は未確認' };
 const BANDS = ['ε₀ 未満', 'ε₀ 以上 φ_ω(0) 未満', 'φ_ω(0) 以上 Γ₀ 未満', 'Γ₀ 以上、小 Veblen 順序数未満', '小 Veblen 順序数以上 BH 未満', 'BH 以上 ψ(Ω_ω) 未満', 'ψ(Ω_ω) 以上 ψ(ε_{I+1}) 未満', 'ψ(ε_{I+1}) 以上'];
 const VIEWS = ['results', 'ordinals', 'literature'];
-
-// 表記の揺れをそろえる。Pi11CA0、Π11CA0、\Pi^1_1-CA_0、Π¹₁-CA₀ は、どれも pi11ca0 になる
-const GREEK = { Π: 'pi', Σ: 'sigma', Δ: 'delta', Γ: 'gamma', Ω: 'omega', Φ: 'phi', Ψ: 'psi', ω: 'omega', ε: 'epsilon', ϑ: 'theta', θ: 'theta', φ: 'phi', ϕ: 'phi', ψ: 'psi', α: 'alpha', β: 'beta', μ: 'mu', ν: 'nu' };
-const TEX = { varepsilon: 'epsilon', vartheta: 'theta', varphi: 'phi', widehat: 'hat' };
-export const norm = (s) => String(s).normalize('NFKC')
-  .replace(/\\(mathsf|mathrm|text|operatorname|mathbf|mathcal|mathbb)(?![a-zA-Z])/g, '')
-  .replace(/\\([a-zA-Z]+)/g, (_, x) => TEX[x] || x)
-  .replace(/[Α-Ωα-ωϑϕε]/g, (c) => GREEK[c] || c)
-  .replace(/[\s\\{}$^_\-–‐−(),、。.:;/*「」『』[\]!|]/g, '')
-  .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-const words = (s) => s.trim().split(/\s+/).map(norm).filter(Boolean);
-const hit = (text, ws) => ws.every((w) => text.includes(w));
-const SEP = '\u0001';
 
 export function initOrdinalSearch(katex, data, listUrl) {
   const root = document.querySelector('.ordinal-search');
@@ -96,8 +85,8 @@ export function initOrdinalSearch(katex, data, listUrl) {
       el('div', 'rs', button('', () => { for (const k of Object.keys(chosen)) delete chosen[k]; for (const e of $('fs').querySelectorAll('select,input')) e.value = ''; drawResults(); }, '条件を外す')),
     );
     resultRows = data.results.map((r) => {
-      const exact = [...theoryNames(r), ...ordinalText(O[r.ordinal])];
-      return { r, exact, row: row(r), text: [...exact, norm(r.field), ...r.sources.map((k) => norm(F[k].label + F[k].author))].join(SEP) };
+      const exact = [...theoryNames(r), ...ordinalText(O[r.ordinal])], main = [...exact, norm(r.name)].join(SEP);
+      return { r, exact, main, row: row(r), text: [main, norm(r.field), norm(r.note || ''), ...r.sources.map((k) => norm([F[k].label, F[k].author, F[k].title].join(' ')))].join(SEP) };
     });
   };
   const drawResults = () => {
@@ -105,7 +94,9 @@ export function initOrdinalSearch(katex, data, listUrl) {
     const ws = words($('rq').value), q = ws.join(''), from = +chosen.from || 0, to = +chosen.to || 9999;
     const xs = resultRows.filter(({ r, text }) => hit(text, ws) && FILTERS.every(([k, , , f]) => !chosen[k] || f(r, chosen[k]))
       && (!(chosen.from || chosen.to) || r.sources.some((k) => F[k].year >= from && F[k].year <= to)));
-    if (q) xs.sort((a, b) => b.exact.includes(q) - a.exact.includes(q)); // 名前か値がちょうど一致するものを先に
+    // 名前か値がちょうど一致するもの、名前か値に含むもの、注や文献だけに含むものの順に並べる
+    const rank = (x) => (x.exact.includes(q) ? 0 : hit(x.main, ws) ? 1 : 2);
+    if (q) xs.sort((a, b) => rank(a) - rank(b));
     $('rt').tBodies[0].replaceChildren(...xs.map((x) => x.row));
     $('rn').textContent = `${xs.length} 件`;
     const n = Object.values(chosen).filter(Boolean).length;
