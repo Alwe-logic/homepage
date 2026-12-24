@@ -1,0 +1,40 @@
+---
+import '../content-parts/ordinal-search/ordinal-search.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+---
+<div class="ordinal-search" data-list={list}>
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>証明論的順序数の検索</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>に載せた結果を、理論、順序数、文献から探すページです。値は文献に書かれているもので、証明は検証していません。</p>
+  <noscript><p>このページの表示には JavaScript が必要です。</p></noscript>
+  <nav class="tabs" aria-label="表示"><a href="#results">結果</a><a href="#ordinals">順序数</a><a href="#literature">文献</a></nav>
+  <section id="v-results" hidden>
+    <h2>結果</h2>
+    <div class="tool"><label for="rq">検索</label><input id="rq" type="search" autocomplete="off" placeholder="理論、順序数、著者" /><output id="rn"></output></div>
+    <details id="flt"><summary>絞り込み<span id="fn"></span></summary><div class="flt" id="fs"></div></details>
+    <div class="scroll"><table id="rt"><thead><tr><th>理論</th><th>順序数</th><th>種類</th><th>出典</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section id="v-ordinals" hidden>
+    <div id="ol">
+      <h2>順序数</h2>
+      <div class="tool"><label for="oq">検索</label><input id="oq" type="search" autocomplete="off" placeholder="ε₀、BH" /><output id="on"></output></div>
+      <div class="scroll"><table id="ot"></table></div>
+    </div>
+    <div id="op" hidden></div>
+  </section>
+  <section id="v-literature" hidden>
+    <h2>文献</h2>
+    <div class="tool"><label for="lq">検索</label><input id="lq" type="search" autocomplete="off" placeholder="著者、題名、理論" /><output id="ln"></output></div>
+    <div id="lf" class="chips"></div>
+    <ul id="lit"></ul>
+  </section>
+  <dialog id="dlg" aria-labelledby="dt"><div class="bar"><button id="dx" type="button" aria-label="閉じる">×</button></div><div id="db"></div></dialog>
+</div>
+<script>
+import katex from 'katex';
+import data from '../content-parts/ordinal-search/data.json';
+import { initOrdinalSearch } from '../content-parts/ordinal-search/ordinal-search.js';
+
+initOrdinalSearch(katex, data, document.querySelector<HTMLElement>('.ordinal-search')?.dataset.list);
+</script>
