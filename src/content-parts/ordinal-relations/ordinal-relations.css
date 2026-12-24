@@ -1,0 +1,51 @@
+/* 検索のページの部品（ordinal-search.css）に、関係の図と年表の分だけを足す */
+.ordinal-relations{--c:var(--accent)}
+.ordinal-relations #names{max-height:150px;padding:2px;overflow-y:auto}
+.ordinal-relations .check{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px}
+.ordinal-relations .check input{width:18px;height:18px;accent-color:var(--accent)}
+.ordinal-relations .kinds{margin-bottom:4px}
+.ordinal-relations .kinds button[aria-pressed=false]{border-color:var(--line);background:none;color:var(--muted);text-decoration:line-through}
+.ordinal-relations .e{padding:1px 9px;border:1px solid var(--accent);background:var(--paper);color:var(--ink);font-size:12.5px;line-height:1.7;text-align:start}
+.ordinal-relations .e:hover{background:var(--accent-tint)}
+.ordinal-relations .e.eq{border-width:2px}.ordinal-relations .e.same{border-style:dashed}.ordinal-relations .e.interp{border-style:dotted;border-width:2px}
+.ordinal-relations .e.incl{border-color:var(--muted)}.ordinal-relations .e.str{border-color:var(--muted);border-style:dashed}
+.ordinal-relations #tree{padding:16px 0 8px;overflow-x:auto}
+.ordinal-relations .tree,.ordinal-relations .tree ul{margin:0;padding:0;max-width:none;list-style:none}
+.ordinal-relations .tree li{position:relative;display:flex;align-items:center;margin:0;padding:5px 0}
+.ordinal-relations .tree ul{position:relative;margin-left:28px}
+.ordinal-relations .tree ul::before{content:"";position:absolute;left:-28px;top:50%;width:14px;border-top:1px solid var(--muted)}
+.ordinal-relations .tree ul>li{padding-left:14px}
+.ordinal-relations .tree ul>li::before{content:"";position:absolute;left:-14px;top:0;bottom:0;border-left:1px solid var(--muted)}
+.ordinal-relations .tree ul>li:first-child::before{top:50%}.ordinal-relations .tree ul>li:last-child::before{bottom:50%}
+.ordinal-relations .tree ul>li:only-child::before{display:none}
+.ordinal-relations .tree ul>li::after{content:"";position:absolute;left:-14px;top:50%;width:28px;border-top:1px solid var(--muted)}
+.ordinal-relations .es{display:flex;flex-direction:column;align-items:flex-start;gap:3px;flex:none;max-width:230px}
+.ordinal-relations .es::after{content:none}
+.ordinal-relations .node{flex:none;max-width:280px;margin-left:10px;padding:5px 12px;border:1px solid var(--line);background:#fff;line-height:1.6}
+.ordinal-relations .node.on{margin-left:0;border-color:var(--accent);background:var(--accent-tint)}
+.ordinal-relations .node .th{display:block}.ordinal-relations .node .val{display:block;font-size:13px}
+.ordinal-relations .rest{max-width:none;margin:0;padding:0;border-top:1px solid var(--ink);list-style:none}
+.ordinal-relations .rest li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.ordinal-relations .legend{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0 0 10px;font-size:13px}
+.ordinal-relations .legend span{display:inline-flex;align-items:center;gap:6px}
+.ordinal-relations #plot{overflow-x:auto;overflow-y:hidden}
+.ordinal-relations .canvas{position:relative}
+.ordinal-relations svg{display:block}.ordinal-relations svg text{fill:var(--muted);font:12px var(--gothic)}
+.ordinal-relations .grid{stroke:var(--line);stroke-width:1}.ordinal-relations .land{stroke:var(--muted);stroke-width:1;stroke-dasharray:1 5}
+.ordinal-relations .mk .o{fill:var(--paper);stroke:var(--muted);stroke-width:1.5}.ordinal-relations .mk .f{fill:var(--accent);stroke:var(--paper);stroke-width:1.5}
+.ordinal-relations .mk.hot :is(.o,.f){stroke:var(--ink);stroke-width:2}
+.ordinal-relations .lm{position:absolute;left:0;font-size:13px;line-height:1;transform:translateY(-50%);white-space:nowrap}
+.ordinal-relations .tip{position:absolute;z-index:2;width:250px;padding:8px 12px;border:1px solid var(--muted);background:#fff;font-size:12.5px;line-height:1.7;pointer-events:none}
+.ordinal-relations .tip>*{display:block}.ordinal-relations .tip b{font-weight:400;font-size:15px}
+.ordinal-relations .item{padding:10px 0 0;border-top:1px solid var(--line)}.ordinal-relations .item p{margin:0 0 6px}.ordinal-relations .item dl{margin-bottom:10px}
+@media (max-width:640px){
+  .ordinal-relations .tree li{display:block;padding:6px 0}
+  .ordinal-relations .tree ul{margin-left:12px}
+  .ordinal-relations .tree ul::before{display:none}
+  .ordinal-relations .tree ul>li{padding-left:16px}
+  .ordinal-relations .tree ul>li::before,.ordinal-relations .tree ul>li:first-child::before{left:0;top:0;bottom:0;display:block}
+  .ordinal-relations .tree ul>li:last-child::before,.ordinal-relations .tree ul>li:only-child::before{bottom:auto;height:19px;display:block}
+  .ordinal-relations .tree ul>li::after{left:0;top:19px;width:16px}
+  .ordinal-relations .es{flex-flow:row wrap;max-width:none}
+  .ordinal-relations .node{width:fit-content;max-width:100%;margin:3px 0 0;overflow-x:auto}
+}

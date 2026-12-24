@@ -1,0 +1,37 @@
+---
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-relations/ordinal-relations.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+---
+<div class="ordinal-search ordinal-relations" data-list={list}>
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>理論の関係と年表</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>の注と定義に書いた、同値、保存拡大、解釈などの関係を理論ごとに図にし、文献を年の順に並べたページです。関係は文献に書かれているもので、証明は検証していません。図にない関係がないという意味ではありません。</p>
+  <noscript><p>このページの表示には JavaScript が必要です。</p></noscript>
+  <nav class="tabs" aria-label="表示"><a href="#graph">理論の関係</a><a href="#timeline">年表</a></nav>
+  <section id="v-graph" hidden>
+    <h2>理論の関係</h2>
+    <div class="tool"><label for="tq">理論</label><input id="tq" type="search" autocomplete="off" placeholder="ATR0、KPi" /><output id="tn"></output></div>
+    <div id="names" class="chips"></div>
+    <div id="kinds" class="chips kinds" role="group" aria-label="関係の種類"></div>
+    <label class="check"><input id="far" type="checkbox" />二つ先まで</label>
+    <div id="tree"></div>
+    <div id="more"></div>
+  </section>
+  <section id="v-timeline" hidden>
+    <h2>年表</h2>
+    <p class="m">横は文献の年、縦は順序数で、上ほど大きいものです。公開稿や学位論文が先に出ているものは、早いほうの年に置きました。</p>
+    <div id="legend" class="legend"></div>
+    <div id="plot"></div>
+    <details class="about"><summary>表で見る</summary><div class="scroll"><table id="pt"><thead><tr><th>年</th><th>文献</th><th>順序数</th><th>出典としての役割</th></tr></thead><tbody></tbody></table></div></details>
+  </section>
+  <dialog id="dlg" aria-labelledby="dt"><div class="bar"><button id="dx" type="button" aria-label="閉じる">×</button></div><div id="db"></div></dialog>
+</div>
+<script>
+import katex from 'katex';
+import data from '../content-parts/ordinal-relations/data.json';
+import { initOrdinalRelations } from '../content-parts/ordinal-relations/ordinal-relations.js';
+
+initOrdinalRelations(katex, data, document.querySelector<HTMLElement>('.ordinal-relations')?.dataset.list);
+</script>
