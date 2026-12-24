@@ -1,0 +1,65 @@
+---
+import fs from 'node:fs';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const dir = 'public/notes/proof-theoretic-ordinals/data/', name = 'proof-theoretic-ordinals';
+const data = JSON.parse(fs.readFileSync(`${dir}${name}.json`, 'utf8'));
+const size = (file: string) => {
+  const kb = fs.statSync(dir + file).size / 1000;
+  return kb >= 1000 ? `${(kb / 1000).toFixed(1)} MB` : `${Math.round(kb)} KB`;
+};
+const [year, month, day] = data.version.split('-').map(Number);
+const files = [
+  ['JSON', `${name}.json`, `全ての内容。${data.results.length}件の結果、${data.ordinals.length}の順序数、理論の定義と共通の公理${data.definitions.length}項目、文献${data.references.length}点`],
+  ['CSV', `${name}.csv`, `${data.results.length}件の結果の表。文字コードは UTF-8`],
+  ['BibTeX', `${name}.bib`, `文献${data.references.length}点の書誌`],
+  ['LaTeX（表）', `${name}-table.tex`, '理論、順序数、確かさ、出典の表'],
+  ['LaTeX（定義）', `${name}-definitions.tex`, '理論の定義と、公理の論理式'],
+];
+---
+<div class="ordinal-data">
+  <div class="post-meta"><span>Research note</span><span>{year}年{month}月{day}日の版</span></div>
+  <h1>証明論的順序数のデータ</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>の内容を、五つのファイルにまとめました。{data.notice}</p>
+  <table>
+    <thead><tr><th>形式</th><th>内容</th><th>大きさ</th></tr></thead>
+    <tbody>{files.map(([label, file, text]) => (
+      <tr><td><a href={`${list}data/${file}`} download>{label}</a></td><td>{text}</td><td class="n">{size(file)}</td></tr>
+    ))}</tbody>
+  </table>
+  <p>数式は TeX の書き方で、<code>&#36;</code> で囲んであります。LaTeX の二つのファイルは LuaLaTeX で組めます。文献の番号を出すには、BibTeX のファイルを同じ場所に置いてください。</p>
+
+  <h2>利用条件</h2>
+  <p><a href={data.license.url} rel="license">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a>で公開しています。出典を示し、変更した場合はそのことを書けば、複製、改変、再配布ができます。</p>
+  <p>{data.license.scope}</p>
+  <p>出典の書き方の例</p>
+  <p class="credit" set:text={data.attribution} />
+
+  <h2>項目の意味</h2>
+  <dl>
+    <dt>id</dt><dd>結果の番号。一覧の URL の末尾と同じで、今後も変わらない</dd>
+    <dt>theory、value</dt><dd>理論名と、証明論的順序数</dd>
+    <dt>kind</dt><dd>exact は等号、lower は下界だけ、upper は上界だけ、bounds は上界と下界、conjecture は予想</dd>
+    <dt>basis</dt><dd>一覧の「確かさ」の印</dd>
+    <dt>wo</dt><dd>値の尺度。same は整列性（WO）、agrees は別の尺度で WO と一致、judged は一致すると判断したもの、unknown は一致が未確認のもの</dd>
+    <dt>measure</dt><dd>WO でない場合の尺度</dd>
+    <dt>upper、lower</dt><dd>上界と下界の根拠（JSON だけ）。proof は証明があるもの、sketch は証明の概略、cited は引用、derived は他の結果からの導出、stated は記載だけ。整理が済んだ結果だけにある</dd>
+    <dt>sources</dt><dd>出典。BibTeX のキーで書いてある</dd>
+    <dt>definitions</dt><dd>理論の定義の番号。JSON の definitions の id に当たる</dd>
+  </dl>
+</div>
+<style>
+.ordinal-data h1{margin:0 0 28px;font-size:32px;letter-spacing:.08em;line-height:1.6}
+.ordinal-data h2{margin:44px 0 16px;font-size:22px;font-weight:600;letter-spacing:.06em}
+.ordinal-data :is(p,dl){max-width:680px}
+.ordinal-data a{color:var(--accent)}
+.ordinal-data table{width:100%;max-width:780px;margin:28px 0;border-top:1px solid var(--ink);border-collapse:collapse;line-height:1.7}
+.ordinal-data :is(th,td){padding:11px 14px 11px 0;border-bottom:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}
+.ordinal-data th{color:var(--muted);font-size:13.5px}
+.ordinal-data td:first-child{width:8.5em}
+.ordinal-data .n{width:5em;color:var(--muted);font-size:13.5px;white-space:nowrap}
+.ordinal-data .credit{padding:14px 18px;background:var(--accent-tint);font-size:14px;overflow-wrap:anywhere}
+.ordinal-data dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 24px;font-size:14.5px}
+.ordinal-data dt{color:var(--muted)}.ordinal-data dd{margin:0}
+@media(max-width:520px){.ordinal-data h1{font-size:26px}.ordinal-data td:first-child{width:6em}.ordinal-data dl{display:block}.ordinal-data dd{margin:0 0 12px}}
+</style>
