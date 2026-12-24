@@ -1,0 +1,552 @@
+{
+ "updated": "2026-12-25",
+ "sections": [
+  {
+   "name": "上界の証明を確認できないもの",
+   "text": "文献にあるのは、下界の証明か、その概略だけです。",
+   "rows": [
+    {
+     "id": "r-B39-1",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{TR}_0$ [Rathjen]",
+     "lower": "$\\psi_0(\\Phi_1(0))$",
+     "value": "$\\psi_0(\\Phi_1(0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B41-1",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{TR}$",
+     "lower": "$\\psi_0(\\Phi_1(0)\\cdot\\varepsilon_0)$",
+     "value": "$\\psi_0(\\Phi_1(0)\\cdot\\varepsilon_0)$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B40-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}(\\mathrm{impl}\\text{-}\\Sigma^1_2)$",
+     "lower": "$\\psi_0(\\Phi_1(0))$",
+     "value": "$\\psi_0(\\Phi_1(0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B43-1",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{TR}+\\Delta^1_2\\text{-}\\mathsf{CA}$",
+     "lower": "$\\psi_0(\\Phi_1(\\varepsilon_0))$",
+     "value": "$\\psi_0(\\Phi_1(\\varepsilon_0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B44-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{TR}_0$",
+     "lower": "$\\psi_0(\\Phi_\\omega(0))$",
+     "value": "$\\psi_0(\\Phi_\\omega(0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B45-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{TR}$",
+     "lower": "$\\psi_0(\\Phi_{\\varepsilon_0}(0))$",
+     "value": "$\\psi_0(\\Phi_{\\varepsilon_0}(0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B46-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{TR}+\\mathsf{BR}$",
+     "lower": "$\\psi_0(\\Phi_{\\Omega_1}(0))$",
+     "value": "$\\psi_0(\\Phi_{\\Omega_1}(0))$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B47-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{TR}+\\mathsf{BR}(\\mathrm{impl}\\text{-}\\Sigma^1_2)$",
+     "lower": "$\\psi_0(\\Gamma^\\Phi_0)$",
+     "value": "$\\psi_0(\\Gamma^\\Phi_0)$",
+     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
+     "sources": [
+      "Rathjen 2010（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C12-2",
+     "name": "$\\mathsf{TID}_1+$ 全ての式の数学的帰納法",
+     "lower": "$\\vartheta(\\Omega^{\\varepsilon_{0}})$",
+     "left": "上界。",
+     "sources": [
+      "Ranzi 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-G51-1",
+     "name": "$\\mathsf{MLW}_{\\mathrm{atom}}$ [Setzer]",
+     "lower": "$\\psi_{\\Omega_{1}}(\\Omega_{\\omega})$",
+     "left": "上界の証明。$\\mathsf{KPl}$ の中にモデルを作る方針だけが書かれている。",
+     "sources": [
+      "Setzer 2004"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-D07-1",
+     "name": "$W\\text{-}\\mathsf{KPl}$ [Aguilera 他 2025]",
+     "lower": "各 $n$ について $\\psi_{0}(\\Omega_{\\omega}\\cdot t_{n})$",
+     "left": "この形の理論での等号。$\\Pi^1_1\\text{-}\\mathsf{CA}_{\\lambda-}$ で $\\lambda=\\omega$ とした場合には、等号が示されている（Fujimoto 2015）。",
+     "sources": [
+      "Aguilera 他 2025",
+      "Fujimoto 2015"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "下界の証明を確認できないもの",
+   "text": "上界だけが示されています。",
+   "rows": [
+    {
+     "id": "r-D17-1",
+     "name": "$\\mathsf{KPl}^{*}$、$\\mathsf{ID}_{\\prec^{*}}$",
+     "upper": "$\\psi_{\\Omega}(\\varepsilon_{\\Omega_{\\Omega}+1})$",
+     "value": "$\\psi_{\\Omega}(\\varepsilon_{\\Omega_{\\Omega}+1})$",
+     "left": "下界の証明。文献の表では、ちょうどこの値とされている。",
+     "sources": [
+      "Pohlers 1998",
+      "Pohlers 1982"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C15-1",
+     "name": "$\\mathsf{TID}_{n}$、$n\\geq 3$",
+     "upper": "$\\vartheta(H_{n}(\\omega))$",
+     "left": "下界。",
+     "sources": [
+      "Ranzi 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C16-1",
+     "name": "$\\mathsf{TID}_{n}^{+}$、$n\\geq 2$",
+     "upper": "$\\vartheta(H_{n}(\\Omega))$",
+     "left": "下界。上界の証明も略述で、当時準備中だった結果を使う。",
+     "sources": [
+      "Ranzi 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C17-1",
+     "name": "$\\mathsf{TID}_{<\\omega}$",
+     "upper": "$\\mathsf{BH}$",
+     "left": "下界。文献の表では、下界の欄が疑問符になっている。",
+     "sources": [
+      "Ranzi 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E37-1",
+     "name": "$\\mathsf{KP}^{0}_{n}$",
+     "upper": "$a_{n}$",
+     "left": "下界。",
+     "sources": [
+      "Pohlers 2009"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "上界と下界が一致していないもの",
+   "text": "グラフについての二つの定理の上界と下界は、文献に書かれているだけで、証明を確認していません。",
+   "rows": [
+    {
+     "id": "r-C14-1",
+     "name": "$\\mathsf{TID}_{2}$",
+     "lower": "$\\vartheta(\\Omega^\\Omega)$",
+     "upper": "$\\vartheta(H_2(\\omega))$",
+     "value": "$\\vartheta(H_2(\\omega))$",
+     "left": "正確な値。上端で一致すると予想され、下端の不等号が真に成り立つことも予想されている。",
+     "sources": [
+      "Ranzi 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B51-1",
+     "name": "グラフマイナー定理、グラフの immersion 定理",
+     "lower": "$\\psi_0(\\Omega_\\omega)$ より大きい",
+     "upper": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
+     "left": "正確な値。グラフマイナー定理が $\\Pi^1_1\\text{-}\\mathsf{CA}$ では証明できないことは、Friedman の予想である。整列性で測った値と一致するかも確かめていない。",
+     "sources": [
+      "Krombholz–Rathjen 2020",
+      "Friedman 他 1987"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "値の主張や予想だけがあるもの",
+   "text": "文献に値は書かれていますが、その文献に証明はありません。",
+   "rows": [
+    {
+     "id": "r-B50-1",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{IND}$",
+     "value": "$\\psi_0(\\Omega_\\omega\\cdot\\omega^\\omega)$",
+     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B50-2",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}$",
+     "value": "$\\psi_0({\\Omega_\\omega}^{\\omega})$",
+     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B50-3",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}+\\Pi^1_3\\text{-}\\mathsf{IND}$",
+     "value": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
+     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B52-1",
+     "name": "$\\mathsf{RCA}_0+\\Pi^1_2\\text{-}\\omega\\mathsf{RFN}(\\mathsf{BI})$",
+     "value": "$\\vartheta(\\varphi_2(\\Omega+1))$",
+     "left": "値の証明。この引数での $\\vartheta$ の定義も、文献に書かれていない。",
+     "sources": [
+      "Rathjen–Valencia Vizcaíno 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C36-1",
+     "name": "$\\mathsf{PA}^{+}_{\\Omega}$",
+     "value": "$\\varphi_{\\varphi_{\\varepsilon_{0}}(0)}(0)$",
+     "left": "証明。",
+     "sources": [
+      "Strahm 2000b"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-K14-1",
+     "name": "$\\mathsf{KPl}_{0}+\\Sigma_{1}\\text{-}I_{\\omega}$ [Strahm]",
+     "value": "$\\Gamma_{\\omega^{\\omega}}$",
+     "left": "証明。",
+     "sources": [
+      "Strahm 2000a"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-G56-3",
+     "name": "$\\mathsf{LTT}_W$",
+     "left": "証明。準備中の論文にあるとされている。",
+     "sources": [
+      "Adams–Luo 2010"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-K12-3",
+     "name": "$\\mathsf{EU}+(2\\text{-}\\mathrm{Uni})+(\\mathsf L\\text{-}\\mathsf I_N)$",
+     "left": "証明。未公刊のノートが引かれている。",
+     "sources": [
+      "Jäger–Strahm 2005"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "値を書いた文献を確認していないもの",
+   "text": "",
+   "rows": [
+    {
+     "id": "r-I04-2",
+     "name": "$\\mathsf T_0^w$、$\\mathsf T_0^r$",
+     "left": "値。",
+     "sources": [
+      "Jäger–Studer 2002"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-C39-3",
+     "name": "$\\mathsf{Ind}(\\Sigma^0_n)$（$n\\ge3$）、$\\mathsf{Ind}(r)$（一般の $r$）",
+     "left": "値。$n=2$ と $r=2$ の場合は分かっている。",
+     "sources": [
+      "Möllerfeld 2002"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "整列性で測った値と一致するか分からないもの",
+   "text": "値は示されていますが、文献の尺度が書かれていないか、整列性で測った値との関係を確かめていません。",
+   "rows": [
+    {
+     "id": "r-J17-2",
+     "name": "$\\mathsf{BS}^{0}+(\\Sigma\\text{-}\\mathsf{Red})$",
+     "left": "還元は $\\Sigma$ 文について示されている。整列性で測っても $\\mathsf{PA}$ の値になるか。",
+     "sources": [
+      "Bärtschi–Jäger 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E42-2",
+     "name": "$\\mathsf{CZF}^{0}_{R}$",
+     "value": "$\\mathsf{BH}$",
+     "left": "文献に尺度の定義がない。",
+     "sources": [
+      "Rathjen 2005"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B53-4",
+     "name": "$\\mathsf{RCA}_0+\\Pi^0_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
+     "value": "$\\omega_n(\\alpha^\\omega)$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B53-5",
+     "name": "$\\mathsf{RCA}_0+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
+     "value": "$\\min\\{\\varepsilon_\\gamma\\mid\\alpha^\\omega\\le\\varepsilon_\\gamma\\}$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B54-1",
+     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})$",
+     "value": "$\\varphi_{1+\\rho}(\\omega)$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B54-2",
+     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})+\\mathsf{WO}(\\alpha)$",
+     "value": "$\\varphi_{1+\\rho}(\\omega\\cdot(\\beta+1))$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B54-3",
+     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
+     "value": "$\\varphi_{1+\\rho}(\\omega_n(\\alpha^\\omega))$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B55-2",
+     "name": "$\\Pi^{0}_{\\omega^{\\rho}}\\text{-}\\mathsf{CA}_{0}+\\mathsf{WO}(\\alpha)$",
+     "value": "$\\min\\{\\varphi_{\\rho+1}(\\gamma)\\mid\\alpha<\\varphi_{\\rho+1}(\\gamma)\\}$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B55-3",
+     "name": "$\\Pi^{0}_{\\omega^{\\rho}}\\text{-}\\mathsf{CA}_{0}+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
+     "value": "$\\varphi_{\\rho+1}(\\omega_n(\\alpha^\\omega))$",
+     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
+     "sources": [
+      "Sato 2019"
+     ],
+     "updated": "2026-12-25"
+    }
+   ]
+  }
+ ],
+ "notations": [
+  {
+   "symbol": "$\\bar\\Theta$",
+   "source": "Buchholz–Schütte 1981",
+   "theories": [
+    {
+     "id": "r-B25-1",
+     "name": "$\\Pi^{1}_{1}\\text{-}\\mathsf{CA}$"
+    },
+    {
+     "id": "r-B26-1",
+     "name": "$\\Pi^{1}_{1}\\text{-}\\mathsf{CA}+\\mathsf{BI}$"
+    },
+    {
+     "id": "r-B27-1",
+     "name": "$\\Delta^{1}_{2}\\text{-}\\mathsf{CR}$"
+    },
+    {
+     "id": "r-B28-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{CA}$"
+    }
+   ],
+   "left": "一覧の値は、$\\psi$ の記法で証明した Buchholz–Schütte 1988 でも確かめられる。",
+   "sources": [
+    "Buchholz–Schütte 1981",
+    "Buchholz–Schütte 1988"
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "symbol": "$\\bar D$",
+   "source": "Jäger–Pohlers 1983",
+   "theories": [
+    {
+     "id": "r-B29-1",
+     "name": "$\\Delta^{1}_{2}\\text{-}\\mathsf{CA}+\\mathsf{BI}$"
+    },
+    {
+     "id": "r-D04-1",
+     "name": "$\\mathsf{KPi}$"
+    }
+   ],
+   "left": "",
+   "sources": [
+    "Jäger–Pohlers 1983"
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "symbol": "$\\bar\\theta$",
+   "source": "Feferman–Jäger 1983",
+   "theories": [
+    {
+     "id": "r-B60-1",
+     "name": "$\\Sigma^1_2\\text{-}\\mathsf{DC}+\\mathsf{BR}$、$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BR}$、$\\operatorname{Aut}(\\Pi^1_1)$"
+    }
+   ],
+   "left": "$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BR}$ の値は、Buchholz–Schütte 1988 で $\\psi$ の記法のまま証明されている。",
+   "sources": [
+    "Feferman–Jäger 1983",
+    "Buchholz–Schütte 1988"
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "symbol": "$\\Theta$",
+   "source": "Fujimoto 2011",
+   "theories": [
+    {
+     "id": "r-T27-1",
+     "name": "$\\mathsf{VF}_\\alpha$、$\\alpha$ は極限"
+    },
+    {
+     "id": "r-T27-2",
+     "name": "$\\operatorname{Aut}(\\mathsf{VF})$"
+    }
+   ],
+   "left": "一覧では、同じ強さの理論の値に合わせて書いた。",
+   "sources": [
+    "Fujimoto 2011"
+   ],
+   "updated": "2026-12-25"
+  },
+  {
+   "symbol": "順序図 $O(\\alpha,\\beta)$",
+   "source": "Takeuti–Yasugi 1973",
+   "theories": [
+    {
+     "id": "r-B27-1",
+     "name": "$\\Delta^{1}_{2}\\text{-}\\mathsf{CR}$"
+    },
+    {
+     "id": "r-B28-1",
+     "name": "$\\Delta^1_2\\text{-}\\mathsf{CA}$"
+    }
+   ],
+   "left": "",
+   "sources": [
+    "Takeuti–Yasugi 1973"
+   ],
+   "updated": "2026-12-25"
+  }
+ ],
+ "references": {
+  "Adams–Luo 2010": "https://doi.org/10.1016/j.apal.2010.04.005",
+  "Aguilera 他 2025": "https://arxiv.org/pdf/2510.14399",
+  "Buchholz–Schütte 1981": "https://publikationen.badw.de/de/003413160/003413160.pdf",
+  "Buchholz–Schütte 1988": "https://bibliopolis.it/shop/proof-theory-of-impredicative-subsystem-of-analysis/",
+  "Bärtschi–Jäger 2020": "https://home.inf.unibe.ch/gerhard.jaeger/20-Legacy.pdf",
+  "Feferman–Jäger 1983": "https://doi.org/10.2307/2273321",
+  "Friedman 他 1987": "https://doi.org/10.1090/conm/065/891251",
+  "Fujimoto 2011": "https://doi.org/10.2178/jsl/1309952527",
+  "Fujimoto 2015": "https://doi.org/10.1016/j.apal.2014.11.001",
+  "Jäger–Pohlers 1983": "https://publikationen.badw.de/en/001077193/001077193.pdf",
+  "Jäger–Strahm 2005": "https://home.inf.unibe.ch/thomas.strahm/download/pdf/ror.pdf",
+  "Jäger–Studer 2002": "https://home.inf.unibe.ch/ltg/publications/2002/js02b.pdf",
+  "Krombholz–Rathjen 2020": "https://arxiv.org/pdf/1907.00412",
+  "Möllerfeld 2002": "",
+  "Pohlers 1982": "",
+  "Pohlers 1998": "https://doi.org/10.1016/S0049-237X(98)80019-0",
+  "Pohlers 2009": "https://doi.org/10.1007/978-3-540-69319-2",
+  "Ranzi 2015": "https://home.inf.unibe.ch/ltg/publications/2015/ran15.pdf",
+  "Rathjen 2005": "https://doi.org/10.1016/j.apal.2005.05.010",
+  "Rathjen 2010（公開稿）": "https://eprints.whiterose.ac.uk/76751/1/Diss.pdf",
+  "Rathjen–Valencia Vizcaíno 2015": "https://arxiv.org/pdf/1405.4485",
+  "Sato 2019": "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/note-on-predicative-ordinal-analysis-i-iterated-comprehension-and-transfinite-induction/D79BAAB82CBD72C37BA2F0A179DD9575",
+  "Setzer 2004": "https://csetzer.github.io/articles/overviewProofTheoryTypeTheory2004.pdf",
+  "Strahm 2000a": "https://home.inf.unibe.ch/thomas.strahm/download/pdf/prag.pdf",
+  "Strahm 2000b": "https://home.inf.unibe.ch/ltg/publications/2000/str00b.ps",
+  "Takeuti–Yasugi 1973": "https://www.jstage.jst.go.jp/article/jjm1924/41/0/41_0_1/_article/-char/en"
+ }
+}
