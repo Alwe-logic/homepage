@@ -1,8 +1,9 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 
-const { title, description } = Astro.props;
-const redirectPath = `${import.meta.env.BASE_URL}${Astro.currentLocale === 'en' ? 'en/notes/' : 'notes/'}`;
+// to は、公開したサイトで代わりに開くページ（言語の部分より後の番地）
+const { title, description, to = 'notes/' } = Astro.props;
+const redirectPath = `${import.meta.env.BASE_URL}${Astro.currentLocale === 'en' ? 'en/' : ''}${to}`;
 const isProduction = import.meta.env.PROD;
 ---
 
