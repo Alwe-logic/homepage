@@ -5,6 +5,10 @@
 .ordinal-verification article h3{margin:0 0 4px;font-size:17px;line-height:1.7}
 .ordinal-verification article p{margin:0 0 10px;overflow-x:auto;overflow-y:hidden}
 .ordinal-verification article .place{color:var(--muted);font-size:14px}
+.ordinal-verification details{margin:0 0 10px;padding-inline-start:14px;border-inline-start:2px solid var(--line)}
+.ordinal-verification summary{cursor:pointer;color:var(--accent,inherit);font-size:15px}
+.ordinal-verification details[open] summary{margin-bottom:8px}
+.ordinal-verification article details p{font-size:15px}
 .ordinal-verification dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;margin:12px 0 0;font-size:15px}
 .ordinal-verification dt{color:var(--muted);font-weight:400}.ordinal-verification dd{margin:0}
 @media (max-width:640px){.ordinal-verification dl{display:block}.ordinal-verification dd{margin:0 0 8px}}
