@@ -124,11 +124,13 @@ export function initOrdinalSearch(katex, data, listUrl) {
       return el('tbody', '', el('tr', 'g', h), ...xs.filter((x) => x.o.class === c).map((x) => x.row));
     }));
   };
+  // 前後を比べる年。公開稿や学位論文が先に出ているものは、「著者 年」の年が公刊年より早い
+  const yearOf = (r) => Math.min(...[r.year, r.label.match(/\b\d{4}/)?.[0]].filter(Boolean).map(Number));
   const paragraphs = (s) => s.split('\n').filter(Boolean).map((t) => el('p', '', tx(t)));
   const about = (title, items) => { const d = el('details', 'about', el('summary', '', title)); d.append(...items); return d; };
   const oldest = (id) => {
-    const xs = [...new Set(having[id].flatMap((r) => r.sources))].map((k) => F[k]).filter((r) => r.year), y = Math.min(...xs.map((r) => r.year));
-    const s = el('span'); xs.filter((r) => r.year === y).forEach((r, i) => s.append(i ? '、' : '', link(`#l-${r.id}`, r.label))); return xs.length ? s : '';
+    const xs = [...new Set(having[id].flatMap((r) => r.sources))].map((k) => F[k]).filter((r) => Number.isFinite(yearOf(r))), y = Math.min(...xs.map(yearOf));
+    const s = el('span'); xs.filter((r) => yearOf(r) === y).forEach((r, i) => s.append(i ? '、' : '', link(`#l-${r.id}`, r.label))); return xs.length ? s : '';
   };
   const drawOrdinal = (id) => {
     const o = O[id], parts = [['exact', 'この順序数を持つ理論'], ['lower', '下界として持つ理論'], ['upper', '上界として持つ理論'], ['bounds', '上界と下界に現れる理論'], ['conjecture', '予想']];
@@ -149,11 +151,11 @@ export function initOrdinalSearch(katex, data, listUrl) {
   };
 
   // 文献
-  // 同じ結果の出典になっている文献を、公刊年の前後に分ける
+  // 同じ結果の出典になっている文献を、年の前後に分ける
   const related = (r) => {
-    const xs = [...new Set((r.results || []).flatMap((id) => R[id].sources))].map((k) => F[k]).filter((x) => x.id !== r.id && x.year).sort((a, b) => a.year - b.year);
+    const xs = [...new Set((r.results || []).flatMap((id) => R[id].sources))].map((k) => F[k]).filter((x) => x.id !== r.id && Number.isFinite(yearOf(x))).sort((a, b) => yearOf(a) - yearOf(b)), y = yearOf(r);
     const names = (ys) => { const s = el('span'); ys.forEach((x, i) => s.append(i ? '、' : '', link(`#l-${x.id}`, x.label))); return ys.length ? s : ''; };
-    return [['同じ結果の出典、前の年', names(xs.filter((x) => x.year < r.year))], ['同じ結果の出典、同じ年', names(xs.filter((x) => x.year === r.year))], ['同じ結果の出典、後の年', names(xs.filter((x) => x.year > r.year))]];
+    return [['同じ結果の出典、前の年', names(xs.filter((x) => yearOf(x) < y))], ['同じ結果の出典、同じ年', names(xs.filter((x) => yearOf(x) === y))], ['同じ結果の出典、後の年', names(xs.filter((x) => yearOf(x) > y))]];
   };
   const referenceBody = (r) => {
     const used = el('ul'), defs = el('ul');
