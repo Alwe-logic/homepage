@@ -30,19 +30,27 @@ spot()});
 const dg=$('dg'),db=$('db'),bk=$('bk'),defs=$('defs').content;let st=[];
 const src=d=>d?.previousElementSibling?.textContent==='出典';
 const full=c=>{for(const l of c.querySelectorAll('dd>a[href^="#ref-"]')){const r=document.getElementById(l.hash.slice(1));if(r&&src(l.closest('dd'))){const s=document.createElement('div');s.append(...r.cloneNode(true).childNodes);l.replaceWith(s)}}};
-const show=()=>{const [id,row]=st.at(-1),a=defs.getElementById(id),c=a.cloneNode(true);c.removeAttribute('id');
-if(row){const i=row.querySelector('.info').cloneNode(true);i.hidden=false;const h=document.createElement('h3');h.textContent='公理と規則';for(const l of c.querySelectorAll('a[href^="#ref-"]'))if(i.querySelector('a[href="'+l.getAttribute('href')+'"]')){const d=l.closest('dd');if(!src(d))continue;l.remove();if(!d.textContent.trim()){d.previousElementSibling.remove();d.remove()}}
+// 番地は、結果（#r-定義-番号）か定義（#def-定義）。[定義, 一覧の理論名]。一つの結果だけで使う定義は、その結果を出す
+const names2=[...root.querySelectorAll('.nl')],uses=d=>names2.filter(x=>[x.dataset.d,...(x.dataset.more||'').split(' ')].includes(d.slice(4)));
+const find=id=>{if(!id)return null;const x=$(id);if(x?.matches('.nl'))return ['def-'+x.dataset.d,x];if(!id.startsWith('def-')||!defs.getElementById(id))return null;const u=uses(id);return [id,u.length===1&&'def-'+u[0].dataset.d===id?u[0]:null]};
+const show=()=>{const [id,name]=find(st.at(-1)),row=name?.closest('.th'),a=defs.getElementById(id),c=a.cloneNode(true);c.removeAttribute('id');
+const same=uses(id).filter(x=>x!==name);
+if(row){const i=row.querySelector('.info').cloneNode(true);i.hidden=false;const nt=document.createElement('dt'),nd=document.createElement('dd');nt.textContent='理論';nd.append(...name.cloneNode(true).childNodes);i.prepend(nt,nd);const h=document.createElement('h3');h.textContent='公理と規則';for(const l of c.querySelectorAll('a[href^="#ref-"]'))if(i.querySelector('a[href="'+l.getAttribute('href')+'"]')){const d=l.closest('dd');if(!src(d))continue;l.remove();if(!d.textContent.trim()){d.previousElementSibling.remove();d.remove()}}
 c.querySelector('.k').after(i,h)}
+// 同じ定義を使う結果を、値と一緒に並べる
+if(same.length){const h=document.createElement('h3'),u=document.createElement('ul');h.textContent=name?'同じ定義を使う他の理論':'この定義を使う理論';u.className='rl';
+for(const x of same){const l=document.createElement('li'),y=x.cloneNode(true),s=document.createElement('span');y.removeAttribute('id');y.className='';const v=x.closest('.th').querySelector('.info dd'),o=x.closest('.oth');s.append(...(o?[document.createTextNode('一覧に値を載せていない')]:v.cloneNode(true).childNodes));l.append(y,s);u.append(l)}
+if(name)c.append(h,u);else{const g=document.createElement('h3');g.textContent='公理と規則';c.querySelector('.k').after(h,u,g)}}
 full(c);
 if(a.dataset.g){const h=document.createElement('h3'),p=document.createElement('p'),x=c.querySelector('.ng');h.textContent='名前で書いた公理の論理式';p.className='k';p.textContent='上の式に名前で現れる公理、体系、記法の中身です。';c.insertBefore(h,x);c.insertBefore(p,x);
 for(const i of a.dataset.g.split(' ')){const g=defs.getElementById('g'+i).cloneNode(true);g.removeAttribute('id');c.insertBefore(g,x)}}
 for(const t of c.querySelectorAll('.t'))katex.render(t.textContent.replace(/\\q?quad(?![A-Za-z])/g,'$&\\allowbreak '),t,{throwOnError:false});
 db.replaceChildren(c);bk.style.visibility=st.length>1?'':'hidden';if(!dg.open)dg.showModal();dg.scrollTop=0;db.focus({preventScroll:true})};
-const has=id=>id.startsWith('def-')&&defs.getElementById(id);
+const has=id=>!!find(id);
 const back=()=>{if(history.state?.def===st.length)history.back();else{st.pop();show()}};
-root.addEventListener('click',e=>{const l=e.target.closest('a[href^="#def-"]');if(e.target===dg)return dg.close();
+root.addEventListener('click',e=>{const l=e.target.closest('a[href^="#def-"],a[href^="#r-"]');if(e.target===dg)return dg.close();
 if(!l||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();const id=l.hash.slice(1);if(!has(id))return;
-if(!dg.open)st=[];st.push([id,l.closest('.th')]);
+if(!dg.open)st=[];st.push(id);
 try{history.pushState({def:st.length,direct:!!history.state?.direct&&st.length>1},'',l.hash)}catch{}
 show()});
 bk.addEventListener('click',back);$('cl').addEventListener('click',()=>dg.close());
@@ -50,9 +58,9 @@ dg.addEventListener('close',()=>{const s=history.state;if(!has(location.hash.sli
 if(!s?.def||s.direct)try{history.replaceState(null,'',location.pathname+location.search)}catch{}else history.go(-s.def)});
 addEventListener('popstate',()=>{const id=location.hash.slice(1),d=history.state?.def;
 if(!has(id)){if(dg.open)dg.close();return}
-if(d&&st[d-1]?.[0]===id)st.length=d;else if(d===st.length+1)st.push([id,null]);else st=[[id,null]];
+if(d&&st[d-1]===id)st.length=d;else if(d===st.length+1)st.push(id);else st=[id];
 show()});
-// 定義の URL で直接開いたとき。一覧の行があれば、値と出典も出す
+// 結果か定義の URL で直接開いたとき
 const first=location.hash.slice(1);
-if(has(first)){st=[[first,root.querySelector('.nl[href="#'+first+'"]')?.closest('.th')]];try{history.replaceState({def:1,direct:true},'')}catch{}show()}
+if(has(first)){st=[first];try{history.replaceState({def:1,direct:true},'')}catch{}show()}
 }
