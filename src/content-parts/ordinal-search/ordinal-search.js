@@ -124,11 +124,23 @@ export function initOrdinalSearch(katex, data, listUrl) {
       return el('tbody', '', el('tr', 'g', h), ...xs.filter((x) => x.o.class === c).map((x) => x.row));
     }));
   };
+  const paragraphs = (s) => s.split('\n').filter(Boolean).map((t) => el('p', '', tx(t)));
+  const about = (title, items) => { const d = el('details', 'about', el('summary', '', title)); d.append(...items); return d; };
+  const oldest = (id) => {
+    const xs = [...new Set(having[id].flatMap((r) => r.sources))].map((k) => F[k]).filter((r) => r.year), y = Math.min(...xs.map((r) => r.year));
+    const s = el('span'); xs.filter((r) => r.year === y).forEach((r, i) => s.append(i ? '、' : '', link(`#l-${r.id}`, r.label))); return xs.length ? s : '';
+  };
   const drawOrdinal = (id) => {
     const o = O[id], parts = [['exact', 'この順序数を持つ理論'], ['lower', '下界として持つ理論'], ['upper', '上界として持つ理論'], ['bounds', '上界と下界に現れる理論'], ['conjecture', '予想']];
+    const comb = data.comb.filter(([r]) => R[r].ordinal === id), terms = el('dl', 'terms');
+    for (const k of o.symbols || []) { const [t, d] = data.symbols[k]; terms.append(el('dt', '', tx(t)), el('dd', '', ...paragraphs(d))); }
     $('op').replaceChildren(
       el('p', 'back', link('#ordinals', '順序数の一覧')), el('h2', 'big', tx(o.tex)),
-      dl([['名前', (o.names || []).join('、')], ['別の表し方', (o.aliases || []).some((x) => x !== o.tex) ? list(o.aliases.filter((x) => x !== o.tex)) : ''], ['区分', o.class]]),
+      dl([['名前', (o.names || []).join('、')], ['別の表し方', (o.aliases || []).some((x) => x !== o.tex) ? list(o.aliases.filter((x) => x !== o.tex)) : ''], ['基本列の例', o.seq ? tx(o.seq) : ''], ['区分', o.class], ['出典で最も古い文献', oldest(id)]]),
+      ...(o.seq ? [el('p', 'm', '基本列と、ϑ を使った表し方は、記号の定義から求めたものです。')] : []),
+      ...(o.symbols ? [about('記号の定義', [terms])] : []),
+      ...(o.rules ? [about('大小の比べ方', o.rules.flatMap((k) => paragraphs(data.rules[k])))] : []),
+      ...(comb.length ? [el('h3', '', '関係する組合せ論の定理'), el('ul', 'comb', ...comb.map(([r, t]) => el('li', '', link(`#${r}`, tx(t)))))] : []),
       ...parts.flatMap(([k, t]) => {
         const xs = having[id].filter((r) => r.kind === k);
         return xs.length ? [el('h3', '', `${t}　${xs.length} 件`), el('div', 'scroll', el('table', 'ro', el('tbody', '', ...xs.map((r) => row(r, true)))))] : [];
@@ -137,13 +149,20 @@ export function initOrdinalSearch(katex, data, listUrl) {
   };
 
   // 文献
+  // 同じ結果の出典になっている文献を、公刊年の前後に分ける
+  const related = (r) => {
+    const xs = [...new Set((r.results || []).flatMap((id) => R[id].sources))].map((k) => F[k]).filter((x) => x.id !== r.id && x.year).sort((a, b) => a.year - b.year);
+    const names = (ys) => { const s = el('span'); ys.forEach((x, i) => s.append(i ? '、' : '', link(`#l-${x.id}`, x.label))); return ys.length ? s : ''; };
+    return [['同じ結果の出典、前の年', names(xs.filter((x) => x.year < r.year))], ['同じ結果の出典、同じ年', names(xs.filter((x) => x.year === r.year))], ['同じ結果の出典、後の年', names(xs.filter((x) => x.year > r.year))]];
+  };
   const referenceBody = (r) => {
     const used = el('ul'), defs = el('ul');
     for (const id of r.results || []) used.append(el('li', '', link(`#${id}`, tx(R[id].name)), el('span', '', tx(R[id].value)), el('span', 'm', R[id].kind === 'exact' ? '' : KIND[R[id].kind])));
     for (const id of r.definitions || []) defs.append(el('li', '', link(`${listUrl}#def-${id}`, tx(data.definitions[id]))));
+    const fixes = el('ul'); for (const [t, d] of r.fixes || []) fixes.append(el('li', '', tx(t), ' ', link(`${listUrl}#def-${d}`, '注のある理論')));
     const copy = button('copy', async () => { try { await navigator.clipboard.writeText(r.bib); copy.textContent = 'コピーしました'; } catch { copy.replaceWith(el('pre', '', r.bib)); } }, 'BibTeX をコピー');
     return dl([['掲載', [r.container, r.year].filter(Boolean).join('、')], ['DOI', r.doi ? link(`https://doi.org/${r.doi}`, r.doi) : ''], ['リンク先', r.url ? link(r.url, r.linked ? '公開稿' : new URL(r.url).hostname) : ''],
-      ['出典にしている結果', used.children.length ? used : ''], ['定義や注で引く理論', defs.children.length ? defs : ''], ['', copy]]);
+      ['出典にしている結果', used.children.length ? used : ''], ['定義や注で引く理論', defs.children.length ? defs : ''], ...related(r), ['訂正、書き方のずれ', fixes.children.length ? fixes : ''], ['', copy]]);
   };
   let references, status = '';
   const drawLiterature = () => {
@@ -152,7 +171,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
         const n = (r.results || []).length, d = el('details');
         d.append(el('summary', '', el('span', '', el('b', '', r.label), el('span', 'ti', `${r.author}、`, tx(r.title))), el('span', 'k', STATUS[r.status] || ''), el('span', 'c', n ? `${n} 件の結果` : '')));
         d.addEventListener('toggle', () => { if (d.open && d.children.length === 1) d.append(referenceBody(r)); });
-        return { r, item: el('li', '', d), text: [norm([r.label, r.author, r.title, r.container].join(' ')), ...(r.results || []).map((id) => norm(R[id].name))].join(SEP) };
+        return { r, d, item: el('li', '', d), text: [norm([r.label, r.author, r.title, r.container].join(' ')), ...(r.results || []).map((id) => norm(R[id].name))].join(SEP) };
       });
       $('lit').append(...references.map((x) => x.item));
     }
@@ -165,21 +184,23 @@ export function initOrdinalSearch(katex, data, listUrl) {
     }));
   };
 
-  // 番地: #results、#ordinals、#literature、#o-<順序数>、#r-<結果>（一覧のページと同じ番号）
+  // 番地: #results、#ordinals、#literature、#o-<順序数>、#l-<文献>、#r-<結果>（一覧のページと同じ番号）
   let view = '', behind = 'results';
   const route = () => {
     let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch { /* 読めない番地は初めの画面にする */ }
-    const result = Object.hasOwn(R, h), ordinal = h.startsWith('o-') && Object.hasOwn(O, h.slice(2));
+    const result = Object.hasOwn(R, h), ordinal = h.startsWith('o-') && Object.hasOwn(O, h.slice(2)), literature = h.startsWith('l-') && Object.hasOwn(F, h.slice(2));
     if (result && view) { showResult(h); return; }
     if (dialog.open) dialog.close();
-    view = ordinal ? 'ordinals' : VIEWS.includes(h) ? h : 'results';
-    if (!result) behind = VIEWS.includes(h) || ordinal ? h : 'results';
+    view = ordinal ? 'ordinals' : literature ? 'literature' : VIEWS.includes(h) ? h : 'results';
+    if (!result) behind = VIEWS.includes(h) || ordinal || literature ? h : 'results';
     if (view === 'results') drawResults();
+    if (literature) { $('lq').value = ''; status = ''; }
     if (view === 'literature') drawLiterature();
     if (view === 'ordinals') { if (ordinal) drawOrdinal(h.slice(2)); else drawOrdinals(); $('ol').hidden = ordinal; $('op').hidden = !ordinal; }
     for (const v of VIEWS) $(`v-${v}`).hidden = v !== view;
     for (const a of root.querySelectorAll('.tabs a')) { if (a.hash === `#${view}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
     if (ordinal) root.scrollIntoView({ behavior: 'instant' });
+    if (literature) { const x = references.find((y) => y.r.id === h.slice(2)); x.d.open = true; x.item.scrollIntoView({ behavior: 'instant' }); }
     if (result) showResult(h);
   };
   $('rq').addEventListener('input', drawResults);

@@ -36,6 +36,8 @@
 .ordinal-search a.th{color:var(--ink)}.ordinal-search a:is(.th,.val):hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .ordinal-search #ot{table-layout:fixed}.ordinal-search #ot td:first-child{width:58%;overflow-x:auto}.ordinal-search #ot td:last-child{width:4.5em;text-align:end}
 .ordinal-search #ot .g th{padding-top:28px;font-family:var(--mincho);font-size:16px;font-weight:600}
+.ordinal-search h2.big{overflow-x:auto;overflow-y:hidden}
+.ordinal-search #lit dd li>*{max-width:100%;overflow-x:auto;overflow-y:hidden}
 .ordinal-search .back{margin:24px 0 0;font-size:14px}
 .ordinal-search .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .ordinal-search .chips button{min-height:36px;padding:2px 11px;border:1px solid var(--line);font-size:13.5px;line-height:1.6}
@@ -58,6 +60,11 @@
 .ordinal-search .bar{position:sticky;top:0;z-index:1;display:flex;justify-content:flex-end;padding:8px 24px;border-bottom:1px solid var(--line);background:var(--paper)}
 .ordinal-search .bar button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--muted);font-size:20px}
 .ordinal-search #db{padding:20px 24px 28px}.ordinal-search #db h2{margin:0 0 14px;font-weight:400}.ordinal-search .more{margin:0;font-size:14px}
+.ordinal-search .about{border-bottom:1px solid var(--line);font-size:14px;line-height:1.9}
+.ordinal-search .about>summary{padding:9px 0;color:var(--accent);cursor:pointer}
+.ordinal-search .about p{max-width:760px;margin:0 0 12px;overflow-wrap:anywhere}
+.ordinal-search .terms{display:block;margin:0}.ordinal-search .terms dt{color:var(--ink)}
+.ordinal-search .comb{margin:0;padding:0;border-top:1px solid var(--ink);list-style:none}.ordinal-search .comb li{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
 @media (max-width:640px){
   .ordinal-search h1{font-size:27px}
   .ordinal-search #rt thead{display:none}
