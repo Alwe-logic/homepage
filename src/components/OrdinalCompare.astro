@@ -1,0 +1,36 @@
+---
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-compare/ordinal-compare.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+---
+<div class="ordinal-search ordinal-compare" data-search={`${list}search/`}>
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>理論と公理の比較</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>に載せた理論のうち、公理を整理したものを並べ、公理の違いと順序数の違いを見るページです。値は文献に書かれているもので、証明は検証していません。</p>
+  <noscript><p>このページの表示には JavaScript が必要です。</p></noscript>
+  <nav class="tabs" aria-label="表示"><a href="#compare">理論の比較</a><a href="#strength">公理と強さ</a></nav>
+  <section id="v-compare" hidden>
+    <h2>理論の比較</h2>
+    <div class="chips" data-groups></div>
+    <div class="tool"><label for="tq">理論</label><input id="tq" type="search" autocomplete="off" placeholder="Pi11CA0、KPi" /></div>
+    <div id="chips" class="chips"></div>
+    <label class="check"><input id="only" type="checkbox" />違うところだけ</label>
+    <div class="scroll" id="cmpbox"><table id="cmp"></table></div>
+    <div id="rel"></div>
+  </section>
+  <section id="v-strength" hidden>
+    <h2>公理と強さ</h2>
+    <div class="chips" data-groups></div>
+    <div id="grids"></div>
+    <div id="pairs"></div>
+  </section>
+  <dialog id="dlg" aria-labelledby="dt"><div class="bar"><button id="dx" type="button" aria-label="閉じる">×</button></div><div id="db"></div></dialog>
+</div>
+<script>
+import katex from 'katex';
+import data from '../content-parts/ordinal-compare/data.json';
+import { initOrdinalCompare } from '../content-parts/ordinal-compare/ordinal-compare.js';
+
+initOrdinalCompare(katex, data, document.querySelector<HTMLElement>('.ordinal-compare')?.dataset.search);
+</script>

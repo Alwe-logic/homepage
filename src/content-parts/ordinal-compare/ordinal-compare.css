@@ -1,0 +1,36 @@
+/* 検索のページの部品（ordinal-search.css）に、比較の表の分だけを足す */
+.ordinal-compare h3 .katex{font-size:1.05em}
+.ordinal-compare #chips{max-height:196px;padding:2px;overflow-y:auto}
+.ordinal-compare .chips button:disabled{color:var(--muted);cursor:default}
+.ordinal-compare .check{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px}
+.ordinal-compare .check input{width:18px;height:18px;accent-color:var(--accent)}
+.ordinal-compare button{text-align:start}
+.ordinal-compare tbody th{color:var(--muted);font-size:13.5px}
+.ordinal-compare .none{color:var(--muted)}
+.ordinal-compare button.th:hover{color:var(--accent)}
+.ordinal-compare .ax{display:block;width:fit-content;max-width:100%;margin:0 0 4px -9px;padding:2px 9px;border:1px solid transparent;font-size:14px}
+.ordinal-compare .ax:hover{border-color:var(--accent)}
+.ordinal-compare .ax.d{background:#f6ead4}
+.ordinal-compare .minus{color:var(--muted);text-decoration:line-through}
+.ordinal-compare #cmp{min-width:560px;table-layout:fixed}
+.ordinal-compare #cmp thead td{width:9.5em}
+.ordinal-compare #cmp thead th{color:var(--ink);font-size:16px;white-space:normal}
+.ordinal-compare .rel{max-width:none;margin:0;padding:0;list-style:none;font-size:14px}
+.ordinal-compare .rel li{display:flex;flex-wrap:wrap;gap:0 14px;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.ordinal-compare .grid{min-width:700px;table-layout:fixed}
+.ordinal-compare .grid thead td{width:12em}
+.ordinal-compare .grid thead th{white-space:normal;vertical-align:bottom}
+.ordinal-compare .grid tbody th{color:var(--ink);font-size:14px}
+.ordinal-compare .n{display:block;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.ordinal-compare .cell .val{display:block}.ordinal-compare .cell:hover .val{color:var(--accent)}
+.ordinal-compare .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr) auto;gap:4px 20px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.ordinal-compare .pair .n{color:var(--ink);font-size:14px}.ordinal-compare .pair .val{display:block}.ordinal-compare .pair .ax{margin-left:0}
+.ordinal-compare .pair>a{font-size:14px}
+.ordinal-compare .f{padding:8px 0;overflow-x:auto}
+.ordinal-compare .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:640px){
+  .ordinal-compare .grid{min-width:560px}
+  .ordinal-compare .grid thead td,.ordinal-compare #cmp thead td{width:7em}
+  .ordinal-compare .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .ordinal-compare .pair .chg{grid-column:1/-1;grid-row:1}
+}
