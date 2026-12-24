@@ -28,10 +28,12 @@
 .ordinal-note .q output{min-width:6em;color:var(--muted);white-space:nowrap}
 .ordinal-note .q input{flex:1 1 200px;max-width:420px;height:42px;padding:0 12px;border:1px solid var(--muted);border-radius:0;background:#fff;color:var(--ink);font:16px var(--gothic)}
 .ordinal-note nav{display:flex;gap:4px 20px;padding:6px 0;overflow-x:auto;scrollbar-width:none;font-size:13.5px;white-space:nowrap}
-.ordinal-note nav a{flex:none;padding:3px 0}
+.ordinal-note nav a{flex:none;padding:3px 0;border-bottom:2px solid transparent}
+.ordinal-note nav a[aria-current]{border-bottom-color:var(--accent);color:var(--ink)}
 .ordinal-note h2,.ordinal-note .refs li{scroll-margin-top:112px}
 .ordinal-note .ords{container-type:inline-size;margin-top:20px;border-top:1px solid var(--ink)}
 .ordinal-note .ord{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);column-gap:24px;border-bottom:1px solid var(--line)}
+.ordinal-note .hd{display:none}
 .ordinal-note .val{position:sticky;top:108px;align-self:start;padding:14px 0;font-size:16.5px;line-height:1.7;overflow-wrap:anywhere}
 .ordinal-note .val small{display:block;color:var(--muted);font-size:12.5px}
 .ordinal-note .ord ul{margin:0;padding:6px 0;list-style:none}
@@ -39,22 +41,19 @@
 .ordinal-note .th+.th{border-top:1px dotted var(--line)}
 .ordinal-note .nm{font-size:16px;line-height:1.75}
 .ordinal-note .nl{border-bottom-color:var(--accent-line)}
-.ordinal-note .id{display:inline-block;margin-left:10px;color:var(--muted);font-size:12px;letter-spacing:.04em}
-.ordinal-note a.id{color:var(--accent)}
 .ordinal-note .mk{padding-top:2px}
 .ordinal-note :is(.nt,.src){color:var(--muted);font-size:13px;line-height:1.7}
 .ordinal-note .nt{grid-column:1}
 .ordinal-note .src{grid-area:1/2/span 2;padding-top:4px}.ordinal-note .mk{grid-area:1/3;width:44px;text-align:right}
 .ordinal-note .src a{color:var(--muted)}.ordinal-note .src a:hover{color:var(--accent)}
-.ordinal-note .src :is(em,i){font-style:normal}.ordinal-note .src em{display:block;color:var(--ink)}.ordinal-note .src i{font-size:11.5px}
 .ordinal-note .refs{max-width:none;margin:16px 0 0;padding:0;list-style:none;font-size:13.5px;line-height:1.7}
-.ordinal-note .refs li{margin:0 0 8px;padding-left:3.6em;text-indent:-3.6em;overflow-wrap:anywhere}
-.ordinal-note .refs li>*{text-indent:0}.ordinal-note .refs b{display:inline-block;min-width:3.4em}
+.ordinal-note .refs li{margin:0 0 8px;padding-left:1.6em;text-indent:-1.6em;overflow-wrap:anywhere}
+.ordinal-note .refs li>*{text-indent:0}.ordinal-note .refs b{margin-right:.7em}
 .ordinal-note .refs li:target{background:var(--note-warn)}
 .ordinal-note dialog{width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 32px);padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--muted);background:var(--paper);color:var(--ink)}
 .ordinal-note dialog::backdrop{background:rgb(0 0 0 / .45)}
 .ordinal-note .bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;padding:8px 24px;border-bottom:1px solid var(--line);background:var(--paper)}
-.ordinal-note .bar button{min-height:40px;padding:0 14px;border:1px solid var(--muted);border-radius:0;background:#fff;color:var(--ink);font:14px var(--gothic);cursor:pointer}
+.ordinal-note .bar button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--muted);border-radius:0;background:#fff;color:var(--ink);cursor:pointer}
 .ordinal-note :is(button,input,#db a):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ordinal-note #db{padding:4px 24px 28px;outline:0}
 .ordinal-note #db h2{margin:18px 0 4px;overflow:auto hidden}
@@ -64,6 +63,8 @@
 .ordinal-note #db dl.v{max-width:none;font-size:14.5px;line-height:1.8}
 .ordinal-note #db dt{padding-top:1px;font-size:13px}
 .ordinal-note #db dd{overflow:auto hidden;overflow-wrap:anywhere}
+.ordinal-note #db dd>p{max-width:none;margin:0 0 .7em}.ordinal-note #db dd>p:last-child{margin-bottom:0}
+.ordinal-note #db dd>div+div{margin-top:.4em}.ordinal-note #db dd>div>b{margin-right:.7em}
 .ordinal-note #db section{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 .ordinal-note .sup{display:block;color:var(--muted);font-size:12.5px}
 .ordinal-note .sup b{margin-right:4px;padding:1px 6px;background:var(--note-warn);color:var(--ink)}
@@ -72,7 +73,16 @@
 @container (min-width:1000px){
 .ordinal-note .ord{grid-template-columns:minmax(0,1fr) minmax(0,4fr)}
 .ordinal-note .th{grid-template-columns:minmax(0,1fr) 340px 44px;column-gap:24px}
-.ordinal-note .src em{display:inline;margin-right:10px}
+}
+@container (min-width:640px){
+.ordinal-note .hd,.ordinal-note .hd>div{display:grid;column-gap:24px;color:var(--muted);font-size:12.5px}
+.ordinal-note .hd{grid-template-columns:minmax(0,1fr) minmax(0,3fr);padding:6px 0;border-bottom:1px solid var(--line)}
+.ordinal-note .hd>div{grid-template-columns:minmax(0,1fr) 170px 44px;column-gap:14px}
+.ordinal-note .hd span:last-child{text-align:right;white-space:nowrap}.ordinal-note .hd>span{text-align:left!important}
+}
+@container (min-width:1000px){
+.ordinal-note .hd{grid-template-columns:minmax(0,1fr) minmax(0,4fr)}
+.ordinal-note .hd>div{grid-template-columns:minmax(0,1fr) 340px 44px;column-gap:24px}
 }
 @media(max-width:760px){
 .ordinal-note h1{font-size:26px}
@@ -82,7 +92,8 @@
 .ordinal-note .ord{grid-template-columns:minmax(0,1fr);padding:4px 0}
 .ordinal-note .val{position:static;padding:12px 0 2px;font-size:17px}.ordinal-note .val small{display:inline-block;margin-left:12px}
 .ordinal-note .ord ul{padding:0 0 6px 14px;border-left:2px solid var(--accent-line)}
+.ordinal-note nav{gap:4px 11px;letter-spacing:0}.ordinal-note nav .w{display:none}
 .ordinal-note .q output{min-width:0}.ordinal-note .q span{display:none}
 .ordinal-note .th{grid-template-columns:minmax(0,1fr) auto}.ordinal-note .mk{grid-area:1/2}
-.ordinal-note .src{grid-area:auto/1/auto/-1;order:2;padding:0}.ordinal-note .src em{display:inline;margin-right:10px}.ordinal-note .nt{grid-column:1/-1}.ordinal-note .th{grid-template-rows:none}
+.ordinal-note .src{grid-area:auto/1/auto/-1;order:2;padding:0}.ordinal-note .nt{grid-column:1/-1}.ordinal-note .th{grid-template-rows:none}
 }
