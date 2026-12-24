@@ -8,7 +8,7 @@
 .ordinal-relations .e{padding:1px 9px;border:1px solid var(--accent);background:var(--paper);color:var(--ink);font-size:12.5px;line-height:1.7;text-align:start}
 .ordinal-relations .e:hover{background:var(--accent-tint)}
 .ordinal-relations .e.eq{border-width:2px}.ordinal-relations .e.same{border-style:dashed}.ordinal-relations .e.interp{border-style:dotted;border-width:2px}
-.ordinal-relations .e.incl{border-color:var(--muted)}.ordinal-relations .e.str{border-color:var(--muted);border-style:dashed}
+.ordinal-relations .e.incl{border-color:var(--muted)}.ordinal-relations .e:is(.str,.ord){border-color:var(--muted);border-style:dashed}
 .ordinal-relations #tree{padding:16px 0 8px;overflow-x:auto}
 .ordinal-relations .tree,.ordinal-relations .tree ul{margin:0;padding:0;max-width:none;list-style:none}
 .ordinal-relations .tree li{position:relative;display:flex;align-items:center;margin:0;padding:5px 0}

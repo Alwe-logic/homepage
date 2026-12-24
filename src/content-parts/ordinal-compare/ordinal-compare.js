@@ -61,7 +61,9 @@ export function initOrdinalCompare(katex, data, searchUrl) {
   // 理論の比較
   let group = data.groups[0].id;
   const selected = Object.fromEntries(data.groups.map((g) => [g.id, g.first]));
-  const setSelected = (ids) => { selected[group] = ids; history.replaceState(null, '', ids.length ? `#c-${ids.join(',')}` : '#compare'); drawCompare(); };
+  // 選んだ理論と「違うところだけ」を番地に残し、同じ比較を URL で開けるようにする
+  const keep = () => { const ids = selected[group]; history.replaceState(null, '', `#c-${ids.length ? ids.join(',') : group}${$('only').checked ? '&diff' : ''}`); };
+  const setSelected = (ids) => { selected[group] = ids; keep(); drawCompare(); };
   const names = data.theories.map((t) => ({ t, text: norm(t.name) }));
   const drawChoices = () => {
     const ws = words($('tq').value), ids = selected[group];
@@ -112,13 +114,13 @@ export function initOrdinalCompare(katex, data, searchUrl) {
     })]));
   };
 
-  // 番地: #compare、#strength、#c-<理論>,<理論>（選んだ理論）、#s-<分野>
+  // 番地: #compare、#strength、#c-<理論>,<理論>（選んだ理論。何も選んでいないときは分野）、&diff（違うところだけ）、#s-<分野>
   const VIEWS = { compare: drawCompare, strength: drawStrength };
   let view = '';
   const draw = () => {
     for (const box of root.querySelectorAll('[data-groups]')) {
       box.replaceChildren(...data.groups.map((g) => {
-        const b = button('', () => { group = g.id; $('tq').value = ''; history.replaceState(null, '', view === 'strength' ? `#s-${g.id}` : '#compare'); draw(); }, g.name);
+        const b = button('', () => { group = g.id; $('tq').value = ''; if (view === 'strength') history.replaceState(null, '', `#s-${g.id}`); else keep(); draw(); }, g.name);
         b.setAttribute('aria-pressed', g.id === group); return b;
       }));
     }
@@ -128,17 +130,20 @@ export function initOrdinalCompare(katex, data, searchUrl) {
   };
   const route = () => {
     let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch { /* 読めない番地は初めの画面にする */ }
-    const ids = h.startsWith('c-') ? [...new Set(h.slice(2).split(','))].filter((id) => Object.hasOwn(T, id)) : [];
+    const [key, ...options] = h.split('&'), names = key.startsWith('c-') ? key.slice(2) : '';
+    const ids = names ? [...new Set(names.split(','))].filter((id) => Object.hasOwn(T, id)) : [];
     const moved = view && ids.length;
     if (dialog.open) dialog.close();
     view = h === 'strength' || h.startsWith('s-') ? 'strength' : 'compare';
     if (h.startsWith('s-') && Object.hasOwn(G, h.slice(2))) group = h.slice(2);
     if (ids.length) { group = T[ids[0]].group; selected[group] = ids.filter((id) => T[id].group === group).slice(0, MAX); }
+    if (names && Object.hasOwn(G, names)) { group = names; selected[group] = []; }
+    if (names) $('only').checked = options.includes('diff');
     draw();
     if (moved) root.scrollIntoView({ behavior: 'instant' });
   };
   $('tq').addEventListener('input', drawChoices);
-  $('only').addEventListener('change', drawCompare);
+  $('only').addEventListener('change', () => { keep(); drawCompare(); });
   $('dx').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
   addEventListener('hashchange', route);

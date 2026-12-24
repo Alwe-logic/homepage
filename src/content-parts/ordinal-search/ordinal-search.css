@@ -29,7 +29,7 @@
 .ordinal-search table{width:100%;border-collapse:collapse;line-height:1.7}
 .ordinal-search :is(th,td){padding:11px 14px 11px 0;border-bottom:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}
 .ordinal-search thead th{color:var(--muted);font-size:13.5px;white-space:nowrap}
-.ordinal-search #rt td:first-child{width:36%}.ordinal-search #rt td.s{width:32%}.ordinal-search .ro td:first-child{width:52%}
+.ordinal-search #rt td:first-child{width:36%}.ordinal-search #rt td.s{width:32%}.ordinal-search .ro td:first-child{width:38%}.ordinal-search .ro td.s{min-width:12em}
 .ordinal-search td.k{white-space:nowrap;font-size:13.5px}
 .ordinal-search td.s{color:var(--muted);font-size:13.5px}
 .ordinal-search a:is(.th,.val){display:inline-block;max-width:100%;border-bottom:0;overflow-wrap:anywhere}
@@ -71,6 +71,8 @@
   .ordinal-search #rt tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:10px 0;border-bottom:1px solid var(--line)}
   .ordinal-search #rt td{padding:0;border:0;overflow-x:auto}
   .ordinal-search #rt td:is(:first-child,.s){grid-column:1/-1;width:auto}
+  .ordinal-search .ro thead{display:none}.ordinal-search .ro tr{display:flex;flex-wrap:wrap;gap:0 14px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .ordinal-search .ro td{padding:0;border:0}.ordinal-search .ro td:is(:first-child,.s){flex-basis:100%}
   .ordinal-search #ot td:first-child{width:50%}
   .ordinal-search #lit summary{grid-template-columns:minmax(0,1fr) auto}.ordinal-search #lit summary>span:first-child{grid-column:1/-1}
   .ordinal-search #db{padding:16px}.ordinal-search dl{gap:4px 14px}

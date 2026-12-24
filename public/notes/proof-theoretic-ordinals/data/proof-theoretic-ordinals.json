@@ -5211,7 +5211,7 @@
     "Jager2022",
     "Arai2023a"
    ],
-   "note": "Jäger の $\\mathsf{KP}$（無限公理付き）と同じ理論"
+   "note": "相対化しない $\\Pi_2$ 文で測った値。Jäger の $\\mathsf{KP}$（無限公理付き）と同じ理論"
   },
   {
    "id": "r-E02-1",
@@ -5232,7 +5232,7 @@
     "Arai2012",
     "Takaki2002"
    ],
-   "note": "$\\psi_{\\Omega}(\\varepsilon_{\\Omega+1})$ = $\\mathsf{BH}$"
+   "note": "$\\Pi_2$ 文を $L_{\\omega_1^{\\mathrm{CK}}}$ に相対化して測った値。$\\psi_{\\Omega}(\\varepsilon_{\\Omega+1})$ = $\\mathsf{BH}$"
   },
   {
    "id": "r-E03-1",
@@ -5259,7 +5259,7 @@
     "Pohlers1998",
     "Pohlers2009"
    ],
-   "note": "値の証明は Pohlers 2009 の定理11.12.10 にある"
+   "note": "WO の値。値の証明は Pohlers 2009 の定理11.12.10 にある"
   },
   {
    "id": "r-L05-1",
@@ -7544,7 +7544,7 @@
     "BartschiJager2020",
     "Jager1983"
    ],
-   "note": "$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BI}$ と証明できる算術文が一致する（Bärtschi–Jäger 2020 定理16）。$I$ は最小の弱到達不能基数である"
+   "note": "WO の値。$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BI}$ と証明できる算術文が一致する（Bärtschi–Jäger 2020 定理16）。$I$ は最小の弱到達不能基数である"
   },
   {
    "id": "r-D24-2",
@@ -7622,7 +7622,7 @@
     "Arai2012",
     "Feferman2010"
    ],
-   "note": "$I$ は到達不能基数に対応する記号"
+   "note": "$\\Pi_2$ 文を $L_{\\omega_1^{\\mathrm{CK}}}$ に相対化して測った値。$I$ は到達不能基数に対応する記号"
   },
   {
    "id": "r-G10-1",

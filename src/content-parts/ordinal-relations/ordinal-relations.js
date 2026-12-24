@@ -41,7 +41,7 @@ export function initOrdinalRelations(katex, data, listUrl) {
   const role = (e, parent) => {
     const P = N[parent].tex, child = e.a !== parent; // 子が左側（保存拡大する側、含む側、解釈する側）
     if (e.type === 'eq') return '同値';
-    if (e.type === 'str') return '強さか順序数が同じ';
+    if (e.type === 'str' || e.type === 'ord') return data.types[e.type];
     if (e.type === 'same') return `同じ${e.scope[0] === '$' ? ' ' : ''}${e.scope}`;
     if (e.type === 'incl') return child ? `${P} を含む` : `${P} に含まれる`;
     if (e.type === 'interp') return e.scope === '互いに' ? '互いに解釈できる' : child ? `${P} を解釈できる` : `${P} の中で解釈できる`;

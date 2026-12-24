@@ -1,9 +1,11 @@
 ---
+import OrdinalNav from './OrdinalNav.astro';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-compare/ordinal-compare.css';
 
 const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
 ---
+<OrdinalNav current="compare/" />
 <div class="ordinal-search ordinal-compare" data-search={`${list}search/`}>
   <div class="post-meta"><span>Research note</span></div>
   <h1>理論と公理の比較</h1>
