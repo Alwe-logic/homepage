@@ -137,17 +137,11 @@ export function initOrdinalSearch(katex, data, listUrl) {
   };
 
   // 文献
-  const bibtex = (r) => {
-    const type = { journal: 'article', chapter: 'incollection', book: 'book', thesis: 'phdthesis' }[r.status] || 'misc';
-    const host = { journal: 'journal', chapter: 'booktitle', book: 'publisher', thesis: 'school' }[r.status] || 'howpublished';
-    const fields = [['author', r.author.replace(/ & |、/g, ' and ')], ['title', `{${r.title.replace(/（.*?）/g, '').trim()}}`], [host, r.container], ['year', r.year], ['doi', r.doi], ['url', r.url]];
-    return `@${type}{${r.id},\n${fields.filter((x) => x[1]).map(([k, v]) => `  ${k} = {${v}}`).join(',\n')}\n}`;
-  };
   const referenceBody = (r) => {
     const used = el('ul'), defs = el('ul');
     for (const id of r.results || []) used.append(el('li', '', link(`#${id}`, tx(R[id].name)), el('span', '', tx(R[id].value)), el('span', 'm', R[id].kind === 'exact' ? '' : KIND[R[id].kind])));
     for (const id of r.definitions || []) defs.append(el('li', '', link(`${listUrl}#def-${id}`, tx(data.definitions[id]))));
-    const copy = button('copy', async () => { try { await navigator.clipboard.writeText(bibtex(r)); copy.textContent = 'コピーしました'; } catch { copy.replaceWith(el('pre', '', bibtex(r))); } }, 'BibTeX をコピー');
+    const copy = button('copy', async () => { try { await navigator.clipboard.writeText(r.bib); copy.textContent = 'コピーしました'; } catch { copy.replaceWith(el('pre', '', r.bib)); } }, 'BibTeX をコピー');
     return dl([['掲載', [r.container, r.year].filter(Boolean).join('、')], ['DOI', r.doi ? link(`https://doi.org/${r.doi}`, r.doi) : ''], ['リンク先', r.url ? link(r.url, r.linked ? '公開稿' : new URL(r.url).hostname) : ''],
       ['出典にしている結果', used.children.length ? used : ''], ['定義や注で引く理論', defs.children.length ? defs : ''], ['', copy]]);
   };
