@@ -1,0 +1,14 @@
+/* 検索のページの部品（ordinal-search.css）に、記法と尺度の分だけを足す */
+.ordinal-notations .card{padding:20px 0 14px;border-top:1px solid var(--ink)}
+.ordinal-notations .card h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:0 0 10px;font-size:19px}
+.ordinal-notations .card h3 .m{font-size:13px;font-weight:400}
+.ordinal-notations .card>p{margin:0 0 10px}
+.ordinal-notations .fm,.ordinal-notations .card>p,.ordinal-notations .terms dd{overflow-x:auto;overflow-y:hidden}
+.ordinal-notations .many{display:flex;flex-wrap:wrap;gap:4px 20px;padding:4px 0 10px}
+.ordinal-notations .many>*{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.ordinal-notations .item{padding:10px 0 4px;border-top:1px solid var(--line)}
+.ordinal-notations .item p{margin:0 0 4px}.ordinal-notations .item b{font-weight:500}
+.ordinal-notations #ct td .ti{display:block}
+.ordinal-notations .card details:last-child{border-bottom:0}
+.ordinal-notations .pairs dt{color:var(--ink)}
+@media (max-width:640px){.ordinal-notations .pairs{display:block}.ordinal-notations .pairs dd{margin:0 0 14px}}

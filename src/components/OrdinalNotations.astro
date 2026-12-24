@@ -1,0 +1,37 @@
+---
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-notations/ordinal-notations.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+---
+<div class="ordinal-search ordinal-notations" data-list={list}>
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>順序数の記法と尺度</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>の値に使う記法の定義、記法の間の対応、順序数を測る尺度をまとめたページです。同じ記号でも、文献によって定義が違うことがあります。</p>
+  <noscript><p>このページの表示には JavaScript が必要です。</p></noscript>
+  <nav class="tabs" aria-label="表示"><a href="#notations">記法</a><a href="#correspondence">対応</a><a href="#scales">尺度</a></nav>
+  <section id="v-notations" hidden>
+    <h2>記法</h2>
+    <p>順序数を潰す関数は、始めに含む順序数と操作から作れる順序数の集合を使って定めます。</p>
+    <div id="nl"></div>
+  </section>
+  <section id="v-correspondence" hidden>
+    <h2>対応</h2>
+    <h3>記号の間の関係</h3><div id="rel"></div>
+    <h3>同じ記号で定義が違うもの</h3><div id="dif"></div>
+    <h3>値の対応</h3>
+    <p class="m">右端は、Arai 2018a の関数を <span id="plus"></span> と書いたときの表し方です。<span id="vth"></span> での表し方は、記号の定義から求めたものです。</p>
+    <div class="scroll"><table id="ct"><thead><tr><th>順序数</th><th></th><th></th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section id="v-scales" hidden>
+    <h2>尺度</h2>
+    <div id="sl"></div>
+  </section>
+</div>
+<script>
+import katex from 'katex';
+import data from '../content-parts/ordinal-notations/data.json';
+import { initOrdinalNotations } from '../content-parts/ordinal-notations/ordinal-notations.js';
+
+initOrdinalNotations(katex, data, document.querySelector<HTMLElement>('.ordinal-notations')?.dataset.list);
+</script>

@@ -2,11 +2,11 @@
 import '../content-parts/ordinal-note/ordinal-note.css';
 import source from '../content-parts/ordinal-note/body.html?raw';
 
-// 検索、比較、関係、未解決、データのページへのリンクは、絞り込みの欄の前に置く
+// 検索、比較、関係、記法と尺度、未解決、データのページへのリンクは、絞り込みの欄の前に置く
 const tools = '<div class="tools">';
 if (source.split(tools).length !== 2) throw new Error('ordinal-note: 絞り込みの欄が一つに決まりません');
 const base = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
-const body = source.replace(tools, `<p><a href="${base}search/">順序数や文献から探す</a>　<a href="${base}compare/">理論の比較</a>　<a href="${base}relations/">理論の関係と年表</a>　<a href="${base}open/">未解決と未確認</a>　<a href="${base}data/">データ</a></p>\n${tools}`);
+const body = source.replace(tools, `<p><a href="${base}search/">順序数や文献から探す</a>　<a href="${base}compare/">理論の比較</a>　<a href="${base}relations/">理論の関係と年表</a>　<a href="${base}notations/">記法と尺度</a>　<a href="${base}open/">未解決と未確認</a>　<a href="${base}data/">データ</a></p>\n${tools}`);
 ---
 <Fragment set:html={body} />
 <script>
