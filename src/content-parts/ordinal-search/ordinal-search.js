@@ -1,5 +1,6 @@
 // 証明論的順序数の検索のページ。結果、順序数、文献の三つの画面を切り替える。katex、データ、一覧のページの URL を渡して呼ぶ
 const KIND = { exact: '等号', lower: '下界だけ', upper: '上界だけ', bounds: '上界と下界', conjecture: '予想' };
+const GROUND = { theorem: '文献の定理', derived: '文献の結果からの導出', survey: '概説の記述か、証明の概略', stated: '値の記載だけ', conjecture: '予想', unsorted: '未整理' };
 const BASIS = { proof: '証明がある', sketch: '証明の概略', cited: '引用', derived: '他の結果から導出', stated: '記載だけ' };
 const STATUS = { journal: '雑誌', chapter: '論文集・会議録', book: '書籍', thesis: '学位論文', preprint: 'プレプリント', other: '講究録、要旨など' };
 const SCALE = { same: '整列性（WO）', agrees: '別の尺度、WO と一致', judged: '別の尺度、WO と一致すると判断', unknown: 'WO との一致は未確認' };
@@ -50,7 +51,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
     for (const k of r.sources) src.append(el('li', '', source(k), el('span', 'm', STATUS[F[k].status] || '')));
     const h = el('h2', '', tx(r.name)); h.id = 'dt';
     $('db').replaceChildren(h, dl([
-      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['上界', bound(r.upper)], ['下界', bound(r.lower)], ['確かさ', r.basis],
+      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['根拠', GROUND[r.ground]], ['上界の根拠', bound(r.upper)], ['下界の根拠', bound(r.lower)],
       ['尺度', r.measure ? tx(r.measure) : ''], ['WO との関係', r.woReason ? tx(r.woReason) : ''], ['分野', r.field], ['出典', src], ['注', r.note ? tx(r.note) : ''],
     ]), el('p', 'more', link(`${listUrl}#${id}`, '公理と定義')));
     if (!dialog.open) dialog.showModal();
@@ -73,6 +74,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
     ['class', '区分', some(data.ordinals, (o) => o.class), (r, v) => O[r.ordinal].class === v],
     ['band', '順序数の範囲', [...BANDS.map((t, i) => [String(i), t]), ['x', '範囲が定まらない']], (r, v) => String(O[r.ordinal].band ?? 'x') === v],
     ['kind', '結果の種類', Object.entries(KIND), (r, v) => r.kind === v],
+    ['ground', '根拠', Object.entries(GROUND), (r, v) => r.ground === v],
     ['wo', '尺度', Object.entries(SCALE), (r, v) => r.wo === v],
     ['status', '公刊状況', Object.entries(STATUS), (r, v) => r.sources.some((k) => F[k].status === v)],
   ];
