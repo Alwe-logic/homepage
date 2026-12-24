@@ -1,5 +1,5 @@
 // 証明論的順序数の比較のページ。理論の比較と、公理と強さの二つの画面を切り替える。katex、データ、検索のページの URL を渡して呼ぶ
-import { norm } from '../ordinal-search/ordinal-search.js';
+import { hit, norm, words } from '../ordinal-search/norm.js';
 
 const KIND = { exact: '等号', lower: '下界だけ', upper: '上界だけ', bounds: '上界と下界', conjecture: '予想' };
 const BASIS = { proof: '証明がある', sketch: '証明の概略', cited: '引用', derived: '他の結果から導出', stated: '記載だけ' };
@@ -64,8 +64,8 @@ export function initOrdinalCompare(katex, data, searchUrl) {
   const setSelected = (ids) => { selected[group] = ids; history.replaceState(null, '', ids.length ? `#c-${ids.join(',')}` : '#compare'); drawCompare(); };
   const names = data.theories.map((t) => ({ t, text: norm(t.name) }));
   const drawChoices = () => {
-    const q = norm($('tq').value), ids = selected[group];
-    $('chips').replaceChildren(...names.filter(({ t, text }) => t.group === group && text.includes(q)).map(({ t }) => {
+    const ws = words($('tq').value), ids = selected[group];
+    $('chips').replaceChildren(...names.filter(({ t, text }) => t.group === group && hit(text, ws)).map(({ t }) => {
       const on = ids.includes(t.id), b = button('', () => setSelected(on ? ids.filter((x) => x !== t.id) : [...ids, t.id]), tx(t.name));
       b.setAttribute('aria-pressed', on); b.disabled = !on && ids.length >= MAX; return b;
     }));

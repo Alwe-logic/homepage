@@ -1,3 +1,5 @@
+import { SEP, hit, norm, words } from '../ordinal-search/norm.js';
+
 // 絞り込み、目次の現在地、定義の画面。katex を渡して呼ぶ
 export function initOrdinalNote(katex){
 const root=document.querySelector('.ordinal-note');if(!root)return;
@@ -12,15 +14,16 @@ if(c===cur)return;cur?.a.removeAttribute('aria-current');cur=c;if(!c)return;c.a.
 if(nav.scrollWidth>nav.clientWidth)nav.scrollLeft=c.a.offsetLeft-nav.offsetLeft-(nav.clientWidth-c.a.offsetWidth)/2};
 addEventListener('scroll',()=>{if(!wait){wait=true;requestAnimationFrame(spot)}},{passive:true});spot();
 
-// 絞り込み。理論名、注、著者名、文献の題名を探す
-const names={};for(const li of root.querySelectorAll('.refs li'))names['#'+li.id]=li.textContent;
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\s{}\\$_^]|mathsf|text|mathrm/g,'');
-const rows=[...root.querySelectorAll('.th')].map(r=>({r,t:norm([...r.querySelectorAll('annotation')].map(a=>a.textContent).join(' ')+' '+r.textContent+' '+[...r.querySelectorAll('a')].map(a=>names[a.hash]||'').join(' '))}));
-q.addEventListener('input',()=>{const k=norm(q.value);let c=0;for(const x of rows){const ok=x.t.includes(k);x.r.hidden=!ok;c+=ok}
+// 絞り込み。理論名、順序数、注、著者名、文献の題名を探す。初めて使うときに、行ごとの文字列を作る
+const plain=e=>{const w=x=>x.nodeType===3?x.data:x.matches?.('.katex')?' '+(x.querySelector('annotation')?.textContent||'')+' ':[...x.childNodes].map(w).join('');return w(e)};
+let rows;const prepare=()=>{const names={};for(const li of root.querySelectorAll('.refs li'))names['#'+li.id]=li.textContent;
+rows=[...root.querySelectorAll('.th')].map(r=>{const c=r.cloneNode(true);for(const i of c.querySelectorAll('.info'))i.remove();const v=r.closest('.ord')?.querySelector('.val');
+return {r,t:[v?plain(v):'',...[...c.children].map(plain),...[...c.querySelectorAll('a')].map(a=>names[a.hash]||'')].map(norm).join(SEP)}})};
+q.addEventListener('input',()=>{if(!rows)prepare();const k=words(q.value);let c=0;for(const x of rows){const ok=hit(x.t,k);x.r.hidden=!ok;c+=ok}
 for(const b of root.querySelectorAll('.ord'))b.hidden=!b.querySelector('.th:not([hidden])');
 for(const b of root.querySelectorAll('.ords')){b.hidden=!b.querySelector('.ord:not([hidden])');for(let e=b.previousElementSibling;e&&!e.matches('.ords,.tools');e=e.previousElementSibling)e.hidden=b.hidden}
 for(const x of links)x.a.hidden=x.h.hidden;
-n.textContent=k?c?c+' 件':'見つかりません':'';
+n.textContent=k.length?c?c+' 件':'見つかりません':'';
 // 下の方で絞り込んだときは、最初の結果まで戻す
 const top=tools.previousElementSibling.getBoundingClientRect().bottom+parseFloat(getComputedStyle(tools).marginTop);
 if(top<0)scrollTo({top:scrollY+top,behavior:'instant'});

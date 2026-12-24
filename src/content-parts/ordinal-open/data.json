@@ -205,7 +205,7 @@
      "name": "グラフマイナー定理、グラフの immersion 定理",
      "lower": "$\\psi_0(\\Omega_\\omega)$ より大きい",
      "upper": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
-     "left": "正確な値。グラフマイナー定理が $\\Pi^1_1\\text{-}\\mathsf{CA}$ では証明できないことは、Friedman の予想である。整列性で測った値と一致するかも確かめていない。",
+     "left": "正確な値。グラフマイナー定理が $\\Pi^1_1\\text{-}\\mathsf{CA}$ では証明できないことは、Friedman の予想である。",
      "sources": [
       "Krombholz–Rathjen 2020",
       "Friedman 他 1987"
@@ -222,7 +222,7 @@
      "id": "r-B50-1",
      "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{IND}$",
      "value": "$\\psi_0(\\Omega_\\omega\\cdot\\omega^\\omega)$",
-     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "left": "証明。未公刊の研究によるとされている。",
      "sources": [
       "Krombholz–Rathjen 2020"
      ],
@@ -232,7 +232,7 @@
      "id": "r-B50-2",
      "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}$",
      "value": "$\\psi_0({\\Omega_\\omega}^{\\omega})$",
-     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "left": "証明。未公刊の研究によるとされている。",
      "sources": [
       "Krombholz–Rathjen 2020"
      ],
@@ -242,7 +242,7 @@
      "id": "r-B50-3",
      "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}+\\Pi^1_3\\text{-}\\mathsf{IND}$",
      "value": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
-     "left": "証明。未公刊の研究によるとされている。整列性で測った値と一致するかも確かめていない。",
+     "left": "証明。未公刊の研究によるとされている。",
      "sources": [
       "Krombholz–Rathjen 2020"
      ],
@@ -275,6 +275,37 @@
      "left": "証明。",
      "sources": [
       "Strahm 2000a"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E33-1",
+     "name": "$\\mathsf{KP}\\omega^{-}+\\Pi_{1}\\text{-}\\mathsf{Foundation}+\\mathsf{IND}+\\Sigma_1\\text{-}\\mathsf{DC}$",
+     "value": "$\\varphi_{\\varepsilon_{0}}(0)$",
+     "left": "証明。同じ著者の別の論文にあるとされている。",
+     "sources": [
+      "Cantini 1983"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E29-2",
+     "name": "$\\mathsf{KP}\\omega^{-}+\\Sigma_{1}\\text{-}\\mathsf{Foundation}+\\mathsf{IND}$",
+     "value": "$\\varphi_{\\varphi_{\\varepsilon_{0}}(0)}(0)$",
+     "left": "証明。この理論の値として書かれているだけである。",
+     "sources": [
+      "Rathjen 1993（公開稿）",
+      "Strahm 2000b"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E27-1",
+     "name": "$\\mathsf{KP}\\omega^{-}+\\Pi_{n+1}\\text{-}\\mathsf{Foundation}+\\mathsf{IND}$、$n\\geq 1$",
+     "value": "$\\theta_{H_{n}(\\varepsilon_{0})}(0)$",
+     "left": "証明。文献は、証明しないと断って、方針だけを述べている。",
+     "sources": [
+      "Rathjen 1993（公開稿）"
      ],
      "updated": "2026-12-25"
     },
@@ -324,8 +355,59 @@
   },
   {
    "name": "整列性で測った値と一致するか分からないもの",
-   "text": "値は示されていますが、文献の尺度が書かれていないか、整列性で測った値との関係を確かめていません。",
+   "text": "文献の尺度が書かれていないか、整列性で測った値との関係を確かめていません。値の証明も確かめられていないものは、上の表にも載せています。",
    "rows": [
+    {
+     "id": "r-B52-1",
+     "name": "$\\mathsf{RCA}_0+\\Pi^1_2\\text{-}\\omega\\mathsf{RFN}(\\mathsf{BI})$",
+     "value": "$\\vartheta(\\varphi_2(\\Omega+1))$",
+     "left": "文献に、尺度の定義がない。",
+     "sources": [
+      "Rathjen–Valencia Vizcaíno 2015"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B50-1",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{IND}$",
+     "value": "$\\psi_0(\\Omega_\\omega\\cdot\\omega^\\omega)$",
+     "left": "文献に、尺度の定義がない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B50-2",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}$",
+     "value": "$\\psi_0({\\Omega_\\omega}^{\\omega})$",
+     "left": "文献に、尺度の定義がない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B50-3",
+     "name": "$\\Pi^1_1\\text{-}\\mathsf{CA}_0+\\Pi^1_2\\text{-}\\mathsf{BI}+\\Pi^1_3\\text{-}\\mathsf{IND}$",
+     "value": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
+     "left": "文献に、尺度の定義がない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-B51-1",
+     "name": "グラフマイナー定理、グラフの immersion 定理",
+     "lower": "$\\psi_0(\\Omega_\\omega)$ より大きい",
+     "upper": "$\\psi_0({\\Omega_\\omega}^{\\omega^\\omega})$",
+     "left": "文献に、尺度の定義がない。",
+     "sources": [
+      "Krombholz–Rathjen 2020"
+     ],
+     "updated": "2026-12-25"
+    },
     {
      "id": "r-J17-2",
      "name": "$\\mathsf{BS}^{0}+(\\Sigma\\text{-}\\mathsf{Red})$",
@@ -339,79 +421,9 @@
      "id": "r-E42-2",
      "name": "$\\mathsf{CZF}^{0}_{R}$",
      "value": "$\\mathsf{BH}$",
-     "left": "文献に尺度の定義がない。",
+     "left": "文献に、尺度の定義がない。",
      "sources": [
       "Rathjen 2005"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B53-4",
-     "name": "$\\mathsf{RCA}_0+\\Pi^0_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
-     "value": "$\\omega_n(\\alpha^\\omega)$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B53-5",
-     "name": "$\\mathsf{RCA}_0+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
-     "value": "$\\min\\{\\varepsilon_\\gamma\\mid\\alpha^\\omega\\le\\varepsilon_\\gamma\\}$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B54-1",
-     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})$",
-     "value": "$\\varphi_{1+\\rho}(\\omega)$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B54-2",
-     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})+\\mathsf{WO}(\\alpha)$",
-     "value": "$\\varphi_{1+\\rho}(\\omega\\cdot(\\beta+1))$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B54-3",
-     "name": "$\\mathsf{RCA}_0+\\forall X\\,\\forall\\xi<\\omega^{1+\\rho}\\,(X^{(\\xi)}\\text{ が存在})+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
-     "value": "$\\varphi_{1+\\rho}(\\omega_n(\\alpha^\\omega))$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B55-2",
-     "name": "$\\Pi^{0}_{\\omega^{\\rho}}\\text{-}\\mathsf{CA}_{0}+\\mathsf{WO}(\\alpha)$",
-     "value": "$\\min\\{\\varphi_{\\rho+1}(\\gamma)\\mid\\alpha<\\varphi_{\\rho+1}(\\gamma)\\}$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B55-3",
-     "name": "$\\Pi^{0}_{\\omega^{\\rho}}\\text{-}\\mathsf{CA}_{0}+\\Pi^1_{1+n}\\text{-}\\mathsf{TI}[\\alpha]$",
-     "value": "$\\varphi_{\\rho+1}(\\omega_n(\\alpha^\\omega))$",
-     "left": "文献の定理に、どの尺度で測ったかが書かれていない。",
-     "sources": [
-      "Sato 2019"
      ],
      "updated": "2026-12-25"
     }
@@ -527,6 +539,7 @@
   "Buchholz–Schütte 1981": "https://publikationen.badw.de/de/003413160/003413160.pdf",
   "Buchholz–Schütte 1988": "https://bibliopolis.it/shop/proof-theory-of-impredicative-subsystem-of-analysis/",
   "Bärtschi–Jäger 2020": "https://home.inf.unibe.ch/gerhard.jaeger/20-Legacy.pdf",
+  "Cantini 1983": "https://flore.unifi.it/handle/2158/205071",
   "Feferman–Jäger 1983": "https://doi.org/10.2307/2273321",
   "Friedman 他 1987": "https://doi.org/10.1090/conm/065/891251",
   "Fujimoto 2011": "https://doi.org/10.2178/jsl/1309952527",
@@ -540,10 +553,10 @@
   "Pohlers 1998": "https://doi.org/10.1016/S0049-237X(98)80019-0",
   "Pohlers 2009": "https://doi.org/10.1007/978-3-540-69319-2",
   "Ranzi 2015": "https://home.inf.unibe.ch/ltg/publications/2015/ran15.pdf",
+  "Rathjen 1993（公開稿）": "https://www.academia.edu/130323921/Fragments_of_Kripke_Platek_set_theory_with_infinity",
   "Rathjen 2005": "https://doi.org/10.1016/j.apal.2005.05.010",
   "Rathjen 2010（公開稿）": "https://eprints.whiterose.ac.uk/76751/1/Diss.pdf",
   "Rathjen–Valencia Vizcaíno 2015": "https://arxiv.org/pdf/1405.4485",
-  "Sato 2019": "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/note-on-predicative-ordinal-analysis-i-iterated-comprehension-and-transfinite-induction/D79BAAB82CBD72C37BA2F0A179DD9575",
   "Setzer 2004": "https://csetzer.github.io/articles/overviewProofTheoryTypeTheory2004.pdf",
   "Strahm 2000a": "https://home.inf.unibe.ch/thomas.strahm/download/pdf/prag.pdf",
   "Strahm 2000b": "https://home.inf.unibe.ch/ltg/publications/2000/str00b.ps",
