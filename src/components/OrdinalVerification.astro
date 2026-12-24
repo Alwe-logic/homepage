@@ -23,6 +23,7 @@ const [y, m, d] = data.updated.split('-').map(Number);
           <h3>{r.author}, <a href={r.url} set:html={tx(r.title)} /></h3>
           <p class="place" set:html={tx(r.place)} />
           {r.text.map((t) => <p set:html={tx(t)} />)}
+          {r.proof && <details><summary>{r.proof.label}</summary>{r.proof.text.map((t) => <p set:html={tx(t)} />)}</details>}
           <dl>
             <dt>結論への影響</dt><dd set:html={tx(r.effect)} />
             <dt>確かめた版</dt><dd>{r.version}</dd>

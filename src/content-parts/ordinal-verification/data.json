@@ -251,6 +251,62 @@
      "refs": []
     }
    ]
+  },
+  {
+   "name": "後の文献で訂正されている箇所",
+   "items": [
+    {
+     "id": "stern-2018",
+     "author": "Johannes Stern",
+     "title": "Supervaluation-style truth without supervaluations（J. Philos. Logic 47、2018）",
+     "url": "https://doi.org/10.1007/s10992-017-9451-0",
+     "place": "補題3.4（p.14）、定理3.5（p.14）、定理4.1（p.18）",
+     "text": [
+      "定理3.5 は $\\mathrm{SSK}$ と $\\Theta$、$\\mathrm{SSK}_c$ と $\\Theta_c$ の固定点がそれぞれ一致するとし、定理4.1 は $I_{\\mathrm{vb}}=I_{\\mathrm{ssk}}$、$I_{\\mathrm{vc}}=I_{\\mathrm{ssk}_c}$ とする。ここで $I$ は最小固定点を表す。どちらの定理も成り立たない。",
+      "著者自身による後の論文 Dopico–Nicolai–Stern が、証明に使われた補題3.4 の誤りを指摘し、$I_{\\mathrm{ssk}}\\subsetneq I_{\\mathrm{vb}}=I_\\Theta$（§4、命題33 など）と $I_{\\mathrm{ssk}_c}\\subsetneq I_{\\mathrm{vc}}=I_{\\Theta_c}$（命題42(2)(3)）に改めている。命題42 の証明は省略されているので、$\\mathrm{SSK}_c$ と $\\Theta_c$ の固定点が一致しないことの、簡単な説明を下に付ける。"
+     ],
+     "effect": "この誤りだけから、公理的な理論 $\\mathsf{IT}_c$ の算術の定理についての結果（系6.7）が誤りだとはいえない。系6.7 の証明は確かめていない。",
+     "version": "2017年の著者稿。頁もこの稿による。刊行版は確かめていない。後の論文は公開稿 arXiv:2510.01883v2",
+     "refs": [
+      {
+       "label": "Dopico, Nicolai & Stern, Supervaluation-style truth revisited",
+       "url": "https://arxiv.org/abs/2510.01883v2"
+      },
+      {
+       "label": "Stern 2018 の著者稿",
+       "url": "https://johannesstern.github.io/publication/stern-2018-superval/sv.pdf"
+      }
+     ],
+     "proof": {
+      "label": "固定点が一致しないことの説明",
+      "text": [
+       "$S=\\mathrm{SSK}_c(S)$ を、整合的な固定点とする。$\\mathrm{SSK}_c(S)$ に入るのは、一つの前提 $\\psi$ から $\\mathsf{PAT}$ で導ける文である。$\\psi$ は、$S$ についての強 Kleene 評価で真な文か、$\\neg(Ts\\land T\\dot\\neg t)$（$s$ と $t$ の値は等しい）の形の整合性の文である。",
+       "$\\lambda$ を $\\mathsf{PAT}\\vdash\\lambda\\leftrightarrow\\neg T\\ulcorner\\lambda\\urcorner$ となる嘘つき文とし、$C=\\neg(T\\ulcorner\\lambda\\urcorner\\land T\\dot\\neg\\ulcorner\\lambda\\urcorner)$、$U=T\\ulcorner0=0\\urcorner$、$B=C\\land U$ と置く。$C$ と $U$ はどちらも $S$ に入る。$\\Theta_c$ の定義では、連言は両方の文が $S$ に入っていれば前提に使えるので、$B\\in\\Theta_c(S)$ となる。",
+       "一方、$B$ は $\\mathrm{SSK}_c(S)$ に入らない。整合性の文は $(\\mathbb N,\\varnothing)$ で全て真だが、$U$ はそこで偽なので、整合性の文からは $B$ を導けない。",
+       "$\\psi$ が強 Kleene 評価で真な文のときは、$X=S\\cup\\{\\lambda,\\neg\\lambda\\}$ とする。$\\lambda$ も $\\neg\\lambda$ も $S$ とその反外延のどちらにも入らないので、$\\psi$ は $(\\mathbb N,X)$ でも真である。ところが $C$ はそこで偽なので、$\\psi$ から $B$ は導けない。",
+       "$B$ は $\\Theta_c$ のどの固定点にも入るので、$\\mathrm{SSK}_c$ と $\\Theta_c$ に共通の整合的な固定点はない。"
+      ]
+     }
+    },
+    {
+     "id": "feferman-sieg-1981",
+     "author": "Solomon Feferman & Wilfried Sieg",
+     "title": "Proof theoretic equivalences between classical and constructive theories for analysis（Lecture Notes in Math. 897、1981、第II章）",
+     "url": "https://doi.org/10.1007/BFb0091894",
+     "place": "§2 の末尾（p.129）",
+     "text": [
+      "帰納法を制限した三つの理論 $\\Sigma^1_2\\text{-}\\mathsf{DC}_0$、$\\Sigma^1_2\\text{-}\\mathsf{AC}_0$、$\\Delta^1_2\\text{-}\\mathsf{CA}_0$ が証明論的に同等だと書かれている。Cantini 1986 は、脚注3（p.360）でこれを誤りだと述べ、$\\Sigma^1_2\\text{-}\\mathsf{DC}_0$ が $\\Sigma^1_2\\text{-}\\mathsf{AC}_0$ より強いことを示した。"
+     ],
+     "effect": "$\\Sigma^1_2\\text{-}\\mathsf{AC}_0$ と $\\Delta^1_2\\text{-}\\mathsf{CA}_0$ の関係には影響しない。帰納法を制限しない理論についての指摘でもない。",
+     "version": "刊行版",
+     "refs": [
+      {
+       "label": "Cantini, On the relation between choice and comprehension principles in second order arithmetic（J. Symbolic Logic 51、1986）",
+       "url": "https://doi.org/10.2307/2274059"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
