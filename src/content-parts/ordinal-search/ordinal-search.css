@@ -1,0 +1,70 @@
+/* サイトの変数（--ink, --muted, --line, --accent, --accent-tint, --mincho）をそのまま使う */
+.ordinal-search{min-width:0}
+.ordinal-search *{box-sizing:border-box;min-width:0}
+.ordinal-search [hidden]{display:none!important}
+.ordinal-search h1{margin:0 0 28px;font-size:32px;letter-spacing:.08em;line-height:1.6}
+.ordinal-search h2{margin:36px 0 16px;font-size:22px;font-weight:600;letter-spacing:.06em}
+.ordinal-search h2.big{margin-top:12px;font-size:26px;font-weight:400}
+.ordinal-search h3{margin:36px 0 6px;font-size:17px;font-weight:600}
+.ordinal-search p{max-width:680px}
+.ordinal-search a{color:var(--accent)}
+.ordinal-search .katex{letter-spacing:0}
+.ordinal-search button{padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}
+.ordinal-search :is(button,input,select,a,summary):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ordinal-search .tabs{display:flex;gap:4px 28px;margin-top:32px;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap}
+.ordinal-search .tabs a{padding:8px 0;border-bottom:2px solid transparent}
+.ordinal-search .tabs a[aria-current]{border-bottom-color:var(--accent);color:var(--ink)}
+.ordinal-search .tool{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px;font-size:14px}
+.ordinal-search .tool output{color:var(--muted);white-space:nowrap}
+.ordinal-search :is(.tool input,select,.yr input){height:44px;padding:0 12px;border:1px solid var(--muted);border-radius:0;background:#fff;color:var(--ink);font:16px var(--gothic)}
+.ordinal-search .tool input{flex:1 1 180px;max-width:420px}
+.ordinal-search select{width:100%;font-size:15px}
+.ordinal-search #flt{margin-bottom:16px}
+.ordinal-search #flt>summary{width:fit-content;padding:8px 0;color:var(--accent);font-size:14px;cursor:pointer}
+.ordinal-search .flt{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 18px;padding:6px 0 10px}
+.ordinal-search .flt :is(label,.lb){display:block;color:var(--muted);font-size:13px}
+.ordinal-search .yr{display:flex;align-items:center;gap:8px}.ordinal-search .yr input{flex:1;width:0}
+.ordinal-search .rs{align-self:end}.ordinal-search .rs button{min-height:44px;color:var(--accent);font-size:14px}
+.ordinal-search .scroll{border-top:1px solid var(--ink);overflow-x:auto}
+.ordinal-search table{width:100%;border-collapse:collapse;line-height:1.7}
+.ordinal-search :is(th,td){padding:11px 14px 11px 0;border-bottom:1px solid var(--line);text-align:start;vertical-align:top;font-weight:400}
+.ordinal-search thead th{color:var(--muted);font-size:13.5px;white-space:nowrap}
+.ordinal-search #rt td:first-child{width:36%}.ordinal-search #rt td.s{width:32%}.ordinal-search .ro td:first-child{width:52%}
+.ordinal-search td.k{white-space:nowrap;font-size:13.5px}
+.ordinal-search td.s{color:var(--muted);font-size:13.5px}
+.ordinal-search a:is(.th,.val){display:inline-block;max-width:100%;border-bottom:0;overflow-wrap:anywhere}
+.ordinal-search a.th{color:var(--ink)}.ordinal-search a:is(.th,.val):hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.ordinal-search #ot{table-layout:fixed}.ordinal-search #ot td:first-child{width:58%;overflow-x:auto}.ordinal-search #ot td:last-child{width:4.5em;text-align:end}
+.ordinal-search #ot .g th{padding-top:28px;font-family:var(--mincho);font-size:16px;font-weight:600}
+.ordinal-search .back{margin:24px 0 0;font-size:14px}
+.ordinal-search .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.ordinal-search .chips button{min-height:36px;padding:2px 11px;border:1px solid var(--line);font-size:13.5px;line-height:1.6}
+.ordinal-search .chips button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-tint);color:var(--accent)}
+.ordinal-search #lit{max-width:none;margin:0;padding:0;border-top:1px solid var(--ink);list-style:none}
+.ordinal-search #lit>li{margin:0;border-bottom:1px solid var(--line)}
+.ordinal-search #lit summary{display:grid;grid-template-columns:minmax(0,1fr) 7.5em 5em;gap:2px 18px;padding:11px 0;cursor:pointer;list-style:none}
+.ordinal-search #lit summary::-webkit-details-marker{display:none}
+.ordinal-search #lit summary b{font-weight:500}.ordinal-search #lit summary:hover b{color:var(--accent)}
+.ordinal-search .ti{display:block;color:var(--muted);font-size:13.5px;line-height:1.7}
+.ordinal-search #lit :is(.k,.c){font-size:13px}.ordinal-search #lit .c{color:var(--muted);text-align:end}
+.ordinal-search dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;margin:4px 0 20px;font-size:14px}
+.ordinal-search dt{color:var(--muted)}.ordinal-search dd{margin:0;overflow-wrap:anywhere}
+.ordinal-search dd ul{max-width:none;margin:0;padding:0;list-style:none}.ordinal-search dd li{display:flex;flex-wrap:wrap;gap:0 14px;margin:0;padding:1px 0}
+.ordinal-search .m{color:var(--muted);font-size:12.5px}
+.ordinal-search .copy{min-height:36px;color:var(--accent)}
+.ordinal-search pre{overflow-x:auto}
+.ordinal-search dialog{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--muted);background:var(--paper);color:var(--ink)}
+.ordinal-search dialog::backdrop{background:rgb(0 0 0 / .45)}
+.ordinal-search .bar{position:sticky;top:0;z-index:1;display:flex;justify-content:flex-end;padding:8px 24px;border-bottom:1px solid var(--line);background:var(--paper)}
+.ordinal-search .bar button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--muted);font-size:20px}
+.ordinal-search #db{padding:20px 24px 28px}.ordinal-search #db h2{margin:0 0 14px;font-weight:400}.ordinal-search .more{margin:0;font-size:14px}
+@media (max-width:640px){
+  .ordinal-search h1{font-size:27px}
+  .ordinal-search #rt thead{display:none}
+  .ordinal-search #rt tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .ordinal-search #rt td{padding:0;border:0;overflow-x:auto}
+  .ordinal-search #rt td:is(:first-child,.s){grid-column:1/-1;width:auto}
+  .ordinal-search #ot td:first-child{width:50%}
+  .ordinal-search #lit summary{grid-template-columns:minmax(0,1fr) auto}.ordinal-search #lit summary>span:first-child{grid-column:1/-1}
+  .ordinal-search #db{padding:16px}.ordinal-search dl{gap:4px 14px}
+}

@@ -1,6 +1,12 @@
 ---
 import '../content-parts/ordinal-note/ordinal-note.css';
-import body from '../content-parts/ordinal-note/body.html?raw';
+import source from '../content-parts/ordinal-note/body.html?raw';
+
+// 検索のページへのリンクは、絞り込みの欄の前に置く
+const tools = '<div class="tools">';
+if (source.split(tools).length !== 2) throw new Error('ordinal-note: 絞り込みの欄が一つに決まりません');
+const search = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/search/`;
+const body = source.replace(tools, `<p><a href="${search}">順序数や文献から探す</a></p>\n${tools}`);
 ---
 <Fragment set:html={body} />
 <script>
