@@ -1,0 +1,56 @@
+---
+import katex from 'katex';
+import OrdinalNav from './OrdinalNav.astro';
+import history from '../data/ordinal-history.json';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const repo = 'https://github.com/Alwe-logic/homepage';
+const escape = (s: string) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]!);
+const tx = (s: string) => s.split(/(\$[^$]*\$)/).map((p) => (p.startsWith('$') ? katex.renderToString(p.slice(1, -1), { throwOnError: true }) : escape(p))).join('');
+const day = (s: string) => { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return `${y}年${m}月${d}日`; };
+const kinds = [['rows', '結果の件数'], ['values', '値と分類'], ['fixes', '注と定義'], ['pages', 'ページ']] as const;
+const days = history.days as { date: string; count: number; pulls: number[]; rows?: string[]; values?: string[]; fixes?: string[]; pages?: string[] }[];
+const versions = history.versions as [string, string, string][];
+---
+<OrdinalNav current="history/" />
+<div class="ordinal-history">
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>証明論的順序数の更新履歴</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>と関連ページの、主な変更の記録です。</p>
+  {days.map((d) => (
+    <section>
+      <h2><time datetime={d.date}>{day(d.date)}</time><span>{d.count}件</span></h2>
+      {kinds.filter(([k]) => d[k]).map(([k, title]) => (
+        <>
+          <h3>{title}</h3>
+          <ul>{d[k]!.map((t) => <li set:html={tx(t)} />)}</ul>
+        </>
+      ))}
+      <p class="pulls">変更の差分　{[...d.pulls].reverse().map((n) => <a href={`${repo}/pull/${n}`}>#{n}</a>)}</p>
+    </section>
+  ))}
+  <h2 id="versions">過去の版のデータ</h2>
+  <p>JSON、CSV、BibTeX、LaTeX の五つのファイルを、版ごとに GitHub に残してあります。最新の版は<a href={`${list}data/`}>データのページ</a>にあります。</p>
+  <table>
+    <thead><tr><th>公開した日時</th><th>版</th></tr></thead>
+    <tbody>{versions.map(([at, sha, text]) => (
+      <tr><td><time datetime={at}>{`${day(at)} ${at.slice(11, 16)}`}</time></td><td><a href={`${repo}/tree/${sha}/public/notes/proof-theoretic-ordinals/data`}>{text}</a></td></tr>
+    ))}</tbody>
+  </table>
+</div>
+<style>
+.ordinal-history h1 { margin: 0 0 28px; font-size: 32px; letter-spacing: .08em; line-height: 1.6; }
+.ordinal-history h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 48px 0 12px; font-size: 22px; font-weight: 600; letter-spacing: .06em; }
+.ordinal-history h2 span { color: var(--muted); font: 14px var(--gothic); }
+.ordinal-history h3 { margin: 22px 0 6px; font: 600 15px var(--gothic); }
+.ordinal-history :is(p, ul) { max-width: 720px; }
+.ordinal-history ul { margin: 0; padding-left: 1.3em; }
+.ordinal-history li { margin: 5px 0; }
+.ordinal-history a { color: var(--accent); }
+.ordinal-history .pulls { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 20px; color: var(--muted); font-size: 13.5px; }
+.ordinal-history table { width: 100%; max-width: 780px; margin: 24px 0; border-top: 1px solid var(--ink); border-collapse: collapse; line-height: 1.7; }
+.ordinal-history :is(th, td) { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; font-weight: 400; }
+.ordinal-history th { color: var(--muted); font-size: 13.5px; }
+.ordinal-history td:first-child { width: 14em; }
+@media (max-width: 520px) { .ordinal-history h1 { font-size: 26px; } .ordinal-history td:first-child { width: 9em; } }
+</style>
