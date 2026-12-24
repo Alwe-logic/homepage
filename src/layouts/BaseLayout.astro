@@ -56,12 +56,13 @@ const isActive = (path: string) => !isNotFound && (path === '/' ? localePath ===
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <div class="site">
+    <div class:list={['site', { 'site--wide': wide }]}>
       <aside class="site-aside">
         <div class="site-aside__inner">
           {wide && (
-            <button class="aside-toggle" type="button" aria-expanded="true" aria-label={isEnglish ? 'Hide menu' : 'メニューを隠す'} data-close={isEnglish ? 'Hide menu' : 'メニューを隠す'} data-open={isEnglish ? 'Show menu' : 'メニューを表示'}>
+            <button class="aside-toggle" type="button" aria-expanded="true" data-close={isEnglish ? 'Hide menu' : 'メニューを隠す'} data-open={isEnglish ? 'Show menu' : 'メニューを表示'}>
               <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" /><path d="M7.5 3.5v13" /></svg>
+              <span>{isEnglish ? 'Hide menu' : 'メニューを隠す'}</span>
             </button>
           )}
           {wide && <script is:inline set:html={asideToggle}></script>}

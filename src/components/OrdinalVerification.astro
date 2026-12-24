@@ -1,4 +1,5 @@
 ---
+import OrdinalNav from './OrdinalNav.astro';
 import katex from 'katex';
 import data from '../content-parts/ordinal-verification/data.json';
 import '../content-parts/ordinal-search/ordinal-search.css';
@@ -10,6 +11,7 @@ const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
 const tx = (s = '') => s.split(/(\$[^$]*\$)/).map((p) => (p.startsWith('$') ? katex.renderToString(p.slice(1, -1), { throwOnError: true }) : escape(p))).join('');
 const [y, m, d] = data.updated.split('-').map(Number);
 ---
+<OrdinalNav current="verification/" />
 <div class="ordinal-search ordinal-verification">
   <div class="post-meta"><span>Research note</span></div>
   <h1>証明の検証</h1>

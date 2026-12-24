@@ -1,4 +1,5 @@
 ---
+import OrdinalNav from './OrdinalNav.astro';
 import katex from 'katex';
 import data from '../content-parts/ordinal-open/data.json';
 import search from '../content-parts/ordinal-search/data.json';
@@ -31,6 +32,7 @@ check('値の主張', (r) => r.kind === 'conjecture' || (r.kind === 'exact' && r
 check('整列性で', (r) => r.wo === 'unknown');
 const [y, m, d] = data.updated.split('-').map(Number);
 ---
+<OrdinalNav current="open/" />
 <div class="ordinal-search ordinal-open">
   <div class="post-meta"><span>Research note</span></div>
   <h1>未解決と未確認の値</h1>

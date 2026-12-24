@@ -60,10 +60,20 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
   .site-footer { width: min(680px, calc(100% - 40px)); }
 }
 
+/* 幅の広いノートでは、狭い画面の上の部分を短くする。所属と外部のリンクはトップにある */
+@media (max-width: 959px) {
+  .site--wide { padding-top: 24px; row-gap: 24px; }
+  .site--wide .site-aside__inner { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; }
+  .site--wide :is(.accent-rule, .site-name-sub, .site-affiliation, .site-links) { display: none; }
+  .site--wide .site-name { font-size: 22px; }
+  .site--wide .site-nav { order: 1; flex-basis: 100%; }
+  .site--wide .language-switch { margin: 0; }
+}
+
 /* 左側をたたむ。幅の広いノートだけで使う（BaseLayout の wide） */
 .aside-toggle { display: none; }
 @media (min-width: 960px) {
-  .aside-toggle { position: absolute; top: -9px; right: 0; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
+  .aside-toggle { position: absolute; top: -9px; right: 0; display: flex; align-items: center; gap: 6px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 12.5px; letter-spacing: inherit; cursor: pointer; }
   .aside-toggle:hover { color: var(--accent); }
   .aside-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .aside-closed .site { width: min(1440px, calc(100% - 80px)); padding-top: 32px; row-gap: 40px; }
@@ -71,7 +81,8 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
   .aside-closed .site-aside__inner { position: static; display: flex; align-items: center; gap: 10px; }
   .aside-closed .site-aside__inner > :not(.aside-toggle, .site-name) { display: none; }
   .aside-closed .site-name { font-size: 20px; }
-  .aside-closed .aside-toggle { position: static; margin-left: -8px; }
+  .aside-closed .site-aside__inner { justify-content: space-between; }
+  .aside-closed .aside-toggle { position: static; order: 1; }
 }
 
 /* ---------- ページの見出しと節 ---------- */

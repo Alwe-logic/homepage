@@ -1,9 +1,11 @@
 ---
+import OrdinalNav from './OrdinalNav.astro';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-notations/ordinal-notations.css';
 
 const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
 ---
+<OrdinalNav current="notations/" />
 <div class="ordinal-search ordinal-notations" data-list={list}>
   <div class="post-meta"><span>Research note</span></div>
   <h1>順序数の記法と尺度</h1>

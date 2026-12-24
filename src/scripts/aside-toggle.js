@@ -6,8 +6,7 @@
   const set = (closed) => {
     root.classList.toggle('aside-closed', closed);
     button.setAttribute('aria-expanded', String(!closed));
-    button.title = closed ? button.dataset.open : button.dataset.close;
-    button.setAttribute('aria-label', button.title);
+    button.querySelector('span').textContent = closed ? button.dataset.open : button.dataset.close;
   };
   set(read());
   button.addEventListener('click', () => {

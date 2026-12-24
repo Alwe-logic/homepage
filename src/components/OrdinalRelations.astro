@@ -1,9 +1,11 @@
 ---
+import OrdinalNav from './OrdinalNav.astro';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-relations/ordinal-relations.css';
 
 const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
 ---
+<OrdinalNav current="relations/" />
 <div class="ordinal-search ordinal-relations" data-list={list}>
   <div class="post-meta"><span>Research note</span></div>
   <h1>理論の関係と年表</h1>

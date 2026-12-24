@@ -15,6 +15,8 @@
 .ordinal-compare #cmp{min-width:560px;table-layout:fixed}
 .ordinal-compare #cmp thead td{width:9.5em}
 .ordinal-compare #cmp thead th{color:var(--ink);font-size:16px;white-space:normal}
+/* 横に送っても、公理の分類の名前が見えるようにする */
+.ordinal-compare :is(#cmp,.grid) :is(thead td,tbody th){position:sticky;left:0;z-index:1;background:var(--paper)}
 .ordinal-compare .rel{max-width:none;margin:0;padding:0;list-style:none;font-size:14px}
 .ordinal-compare .rel li{display:flex;flex-wrap:wrap;gap:0 14px;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
 .ordinal-compare .grid{min-width:700px;table-layout:fixed}

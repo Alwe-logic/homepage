@@ -35,12 +35,15 @@ export function initOrdinalSearch(katex, data, listUrl) {
   // 結果の詳しい画面
   const dialog = $('dlg');
   const bound = (b) => (b ? el('span', '', BASIS[b.status], b.source || b.locator ? '　' : '', b.source ? source(b.source, b.locator) : b.locator) : '');
+  // 上界だけ、下界だけの結果には、もう一方の根拠はない
+  const missing = (r, key) => r.kind === (key === 'upper' ? 'lower' : 'upper') || r.kind === 'conjecture';
+  const side = (r, key) => bound(r[key]) || (missing(r, key) ? '' : '未整理');
   const showResult = (id) => {
     const r = R[id], src = el('ul');
     for (const k of r.sources) src.append(el('li', '', source(k), el('span', 'm', STATUS[F[k].status] || '')));
     const h = el('h2', '', tx(r.name)); h.id = 'dt';
     $('db').replaceChildren(h, dl([
-      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['根拠', GROUND[r.ground]], ['上界の根拠', bound(r.upper)], ['下界の根拠', bound(r.lower)],
+      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['根拠', GROUND[r.ground]], ['上界の根拠', side(r, 'upper')], ['下界の根拠', side(r, 'lower')],
       ['尺度', r.measure ? tx(r.measure) : ''], ['WO との関係', r.woReason ? tx(r.woReason) : ''], ['分野', r.field], ['出典', src], ['注', r.note ? tx(r.note) : ''],
     ]), el('p', 'more', link(`${listUrl}#${id}`, '公理と定義')));
     if (!dialog.open) dialog.showModal();
@@ -53,9 +56,13 @@ export function initOrdinalSearch(katex, data, listUrl) {
     const xs = [o.tex, ...(o.names || []), ...(o.aliases || [])].map(norm);
     return [...xs, xs[0].replace(/(psi|theta)omega1/g, '$1')]; // ψ_{Ω₁} は、添字を書かなくても見つかるようにする
   };
+  // 名前が同じ理論は、注の初めに書いた尺度で区別する
+  const plainName = (r) => r.name.replace(/\s*\[[^\]$]*\]\s*$/, ''), count = {};
+  for (const r of data.results) count[plainName(r)] = (count[plainName(r)] || 0) + 1;
+  const scale = (r) => (count[plainName(r)] > 1 && r.note ? el('span', 'ti', tx(r.note.split('。')[0])) : null);
   const row = (r, short) => {
     const a = link(`#${r.id}`, tx(r.name)); a.className = 'th';
-    return el('tr', '', el('td', '', a), ...(short ? [] : [el('td', 'v', ordLink(r.ordinal, r.value)), el('td', 'k', KIND[r.kind])]), el('td', 's', r.sources.map((k) => F[k].label).join('、')));
+    return el('tr', '', el('td', '', a, scale(r)), ...(short ? [] : [el('td', 'v', ordLink(r.ordinal, r.value)), el('td', 'k', KIND[r.kind])]), el('td', 's', r.sources.map((k) => F[k].label).join('、')));
   };
   const some = (xs, f) => [...new Set(xs.map(f))].map((x) => [x, x]);
   const FILTERS = [
@@ -64,6 +71,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
     ['band', '順序数の範囲', [...BANDS.map((t, i) => [String(i), t]), ['x', '範囲が定まらない']], (r, v) => String(O[r.ordinal].band ?? 'x') === v],
     ['kind', '結果の種類', Object.entries(KIND), (r, v) => r.kind === v],
     ['ground', '根拠', Object.entries(GROUND), (r, v) => r.ground === v],
+    ...[['upper', '上界の根拠'], ['lower', '下界の根拠']].map(([k, t]) => [k, t, [...Object.entries(BASIS), ['x', '未整理']], (r, v) => (r[k] ? r[k].status === v : v === 'x' && !missing(r, k))]),
     ['wo', '尺度', Object.entries(SCALE), (r, v) => r.wo === v],
     ['status', '公刊状況', Object.entries(STATUS), (r, v) => r.sources.some((k) => F[k].status === v)],
   ];
@@ -125,6 +133,11 @@ export function initOrdinalSearch(katex, data, listUrl) {
     const xs = [...new Set(having[id].flatMap((r) => r.sources))].map((k) => F[k]).filter((r) => Number.isFinite(yearOf(r))), y = Math.min(...xs.map(yearOf));
     const s = el('span'); xs.filter((r) => yearOf(r) === y).forEach((r, i) => s.append(i ? '、' : '', link(`#l-${r.id}`, r.label))); return xs.length ? s : '';
   };
+  const ordinalRow = (r) => {
+    const tr = row(r, true);
+    tr.lastChild.before(el('td', 'k', r.field), el('td', 'k', { same: 'WO', agrees: 'WO と一致', judged: 'WO と一致すると判断', unknown: 'WO との一致は未確認' }[r.wo]));
+    return tr;
+  };
   const drawOrdinal = (id) => {
     const o = O[id], parts = [['exact', 'この順序数を持つ理論'], ['lower', '下界として持つ理論'], ['upper', '上界として持つ理論'], ['bounds', '上界と下界に現れる理論'], ['conjecture', '予想']];
     const comb = data.comb.filter(([r]) => R[r].ordinal === id), terms = el('dl', 'terms');
@@ -138,7 +151,11 @@ export function initOrdinalSearch(katex, data, listUrl) {
       ...(comb.length ? [el('h3', '', '関係する組合せ論の定理'), el('ul', 'comb', ...comb.map(([r, t]) => el('li', '', link(`#${r}`, tx(t)))))] : []),
       ...parts.flatMap(([k, t]) => {
         const xs = having[id].filter((r) => r.kind === k);
-        return xs.length ? [el('h3', '', `${t}　${xs.length} 件`), el('div', 'scroll', el('table', 'ro', el('tbody', '', ...xs.map((r) => row(r, true)))))] : [];
+        return xs.length ? [el('h3', '', `${t}　${xs.length} 件`), el('div', 'scroll', el('table', 'ro', el('thead', '', el('tr', '', ...['理論', '分野', '尺度', '出典'].map((h) => { const e = el('th', '', h); e.scope = 'col'; return e; }))), el('tbody', '', ...xs.map(ordinalRow))))] : [];
+      }),
+      ...[['upper', '上界の証明'], ['lower', '下界の証明']].flatMap(([k, t]) => {
+        const xs = having[id].filter((r) => r[k]?.source && ['proof', 'sketch'].includes(r[k].status));
+        return xs.length ? [el('h3', '', `${t}　${xs.length} 件`), el('ul', 'comb', ...xs.map((r) => el('li', '', link(`#${r.id}`, tx(r.name)), '　', bound(r[k]))))] : [];
       }),
     );
   };
