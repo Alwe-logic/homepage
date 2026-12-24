@@ -20,13 +20,13 @@ const [y, m, d] = data.updated.split('-').map(Number);
       <h2>{g.name}<span class="m">{g.items.length} 件</span></h2>
       {g.items.map((r) => (
         <article id={r.id}>
-          <h3>{r.author}, <a href={r.url}>{r.title}</a></h3>
-          <p class="place">{r.place}</p>
+          <h3>{r.author}, <a href={r.url} set:html={tx(r.title)} /></h3>
+          <p class="place" set:html={tx(r.place)} />
           {r.text.map((t) => <p set:html={tx(t)} />)}
           <dl>
             <dt>結論への影響</dt><dd set:html={tx(r.effect)} />
             <dt>確かめた版</dt><dd>{r.version}</dd>
-            {r.refs.length > 0 && <><dt>参照</dt><dd>{r.refs.map((x, i) => <>{i ? '、' : ''}<a href={x.url}>{x.label}</a></>)}</dd></>}
+            {r.refs.length > 0 && <><dt>参照</dt><dd>{r.refs.map((x, i) => <>{i ? '、' : ''}<a href={x.url} set:html={tx(x.label)} /></>)}</dd></>}
           </dl>
         </article>
       ))}

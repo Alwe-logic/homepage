@@ -36,6 +36,20 @@
      "effect": "印刷された評価についての指摘である。評価を改めれば補題が成り立つかどうかは、確かめていない。",
      "version": "刊行版",
      "refs": []
+    },
+    {
+     "id": "aguilera-2025-theorem-147",
+     "author": "Juan P. Aguilera",
+     "title": "The metamathematics of separated determinacy（Invent. Math. 240、2025）",
+     "url": "https://doi.org/10.1007/s00222-025-01322-3",
+     "place": "定理147（p.414）",
+     "text": [
+      "証明の冒頭で、$(m+1)\\text{-}\\Sigma^0_3$ 決定性より無矛盾性の強さが真に小さいとされているのは $\\Pi^1_{m+2}\\text{-}\\mathsf{CA}_0$ である。定理の対象は $\\Pi^1_{m+3}\\text{-}\\mathsf{CA}_0$ なので、この比較だけでは、対象の理論が上から抑えられない。",
+      "定理146 は $(m+2)\\text{-}\\Sigma^0_3$ の段について述べているが、証明では $(m+1)\\text{-}\\Sigma^0_3$ の段に使われている。添字と実数のパラメータの対応にも説明が要る。"
+     ],
+     "effect": "書かれている証明についての指摘である。定理が成り立たないという意味ではない。",
+     "version": "刊行版",
+     "refs": []
     }
    ]
   },
@@ -99,6 +113,24 @@
      "effect": "定義の向きだけについての指摘である。後の証明の全体を確かめたものではない。",
      "version": "刊行版",
      "refs": []
+    },
+    {
+     "id": "field-2020",
+     "author": "Hartry Field",
+     "title": "The power of naive truth（Rev. Symb. Log. 15、2022）",
+     "url": "https://doi.org/10.1017/S1755020320000167",
+     "place": "§3.3（pp.10–11）、§3.4（pp.12–13）",
+     "text": [
+      "構文の関数は、何のコードでもない数 $\\#$ を、当てはまらない入力の値とする。$d=\\#$ では $\\mathrm{TR}(d)=d$ となる。規則 $\\mathrm S_{\\mathrm{TR}}\\text{-i}$ を $d$ に使えるとすると、$\\neg\\mathrm{SENT}_L(d)$ から $\\mathrm{Scl}(\\mathrm{TR}(d))$、つまり $\\mathrm{Scl}(d)$ が出る。一方、$\\mathrm S0$ と $\\mathrm S1$ によれば、$\\mathrm{Scl}(d)$ から $\\mathrm{SENT}_L(d)$ が出て、矛盾する。"
+     ],
+     "effect": "規則を使える範囲か、構文の関数の定義に、補足が要る。範囲を別に限った場合の矛盾を主張するものではない。",
+     "version": "著者稿。頁もこの稿による。刊行版は確かめていない",
+     "refs": [
+      {
+       "label": "著者稿",
+       "url": "https://philarchive.org/archive/FIETPO-14"
+      }
+     ]
     }
    ]
   },
@@ -155,6 +187,67 @@
      ],
      "effect": "同じ記号の二つの定義が合わないという指摘である。後の評価への影響は確かめていない。",
      "version": "刊行版",
+     "refs": []
+    },
+    {
+     "id": "rathjen-2010",
+     "author": "Michael Rathjen",
+     "title": "Investigations of subsystems of second order arithmetic and set theory in strength between $\\Pi^1_1\\text{-}\\mathsf{CA}$ and $\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BI}$: Part I（Ways of Proof Theory、2010）",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/76751/",
+     "place": "定理5.11(ii)（p.386）",
+     "text": [
+      "$\\Delta^1_2\\text{-}\\mathsf{CA}=\\Sigma^1_2\\text{-}\\mathsf{AC}=\\Sigma^1_2\\text{-}\\mathsf{AC}$ と、同じ理論が二度書かれている。定理6.13 の証明は、$\\Sigma^1_2\\text{-}\\mathsf{DC}_0\\subseteq\\Delta^1_2\\text{-}\\mathsf{CA}$ をこの定理から出しているので、右端は $\\Sigma^1_2\\text{-}\\mathsf{DC}$ と読むのが自然である。"
+     ],
+     "effect": "重複は印刷された文で確かめられるが、$\\Sigma^1_2\\text{-}\\mathsf{DC}$ という読みは推定である。",
+     "version": "刊行版と受理稿",
+     "refs": []
+    },
+    {
+     "id": "van-der-meeren-2017",
+     "author": "Jeroen Van der Meeren, Michael Rathjen & Andreas Weiermann",
+     "title": "An order-theoretic characterization of the Howard–Bachmann-hierarchy（Arch. Math. Logic 56、2017）",
+     "url": "https://doi.org/10.1007/s00153-016-0515-6",
+     "place": "補題5.30（公開稿 p.40。受理稿では補題23、p.34）",
+     "text": [
+      "$\\mathsf{RCA}_0+(\\Pi^0_2)^-\\text{-}\\mathsf{IND}$ の一階部分を $\\mathsf I\\Sigma_3$ としている。$(\\ )^-$ を、集合のパラメータは許さず、数のパラメータは許すものとすると、この理論の一階部分は $\\mathsf I\\Sigma_2$ である。前後の議論で使われている内包 $(\\Pi^0_2)^-\\text{-}\\mathsf{CA}_0$ に替えれば、$\\mathsf I\\Sigma_3$ になる。"
+     ],
+     "effect": "一階部分だけについての指摘である。続く順序数の等式は、別に確かめる必要がある。",
+     "version": "公開稿 arXiv:1411.4481v2 と受理稿。刊行版は確かめていない",
+     "refs": [
+      {
+       "label": "公開稿",
+       "url": "https://arxiv.org/abs/1411.4481v2"
+      },
+      {
+       "label": "受理稿",
+       "url": "https://eprints.whiterose.ac.uk/id/eprint/105924/"
+      }
+     ]
+    },
+    {
+     "id": "probst-2017",
+     "author": "Dieter Probst",
+     "title": "A modular ordinal analysis of metapredicative subsystems of second order arithmetic（学位論文、2017）",
+     "url": "https://home.inf.unibe.ch/ltg/publications/2017/pro17.pdf",
+     "place": "例III.7.17(iv)（p.115）",
+     "text": [
+      "中央の式 $\\mathrm{it}(g_{q_3})(\\omega)=g^{\\prime}_{q_3}(0)$ は、(iii) と同じもので、$n$ によらない。末尾の $\\vartheta\\Omega_n$ に合うのは、$n\\ge2$ では $g_{q_{n+1}+1}(\\omega)=\\vartheta\\lVert q_{n+1}\\rVert=\\vartheta\\Omega_n$ である（系IV.5.13(i)）。ここで $\\Omega_0=1$、$\\Omega_{n+1}=\\Omega^{\\Omega_n}$ とする。"
+     ],
+     "effect": "中央の式と末尾の式についての指摘である。左辺の理論の下界は確かめていない。一覧の注に書いた系VI.5.10 のずれとは、別の箇所である。",
+     "version": "公開されている学位論文",
+     "refs": []
+    },
+    {
+     "id": "feferman-2010",
+     "author": "Solomon Feferman",
+     "title": "The proof theory of classical and constructive inductive definitions. A forty year saga, 1968–2008（Ways of Proof Theory、2010）",
+     "url": "https://math.stanford.edu/~feferman/papers/id-saga.pdf",
+     "place": "制限した体系の強さの列（刊行版 p.15、公開稿 p.10）",
+     "text": [
+      "$\\Sigma^1_2\\text{-}\\mathsf{AC}\\equiv\\mathsf{KPN}^r+\\mathsf{IND}_{\\mathbb N}\\equiv\\mathsf{KPI}^r+\\mathsf{IND}_{\\mathbb N}$ の中央の理論は、両側と強さが合わない。脚注によれば $\\mathsf{KPN}$ と $\\mathsf{KPI}$ は Jäger 1986 の $\\mathsf{KPu}$ と $\\mathsf{KPi}$ で、Jäger 1986 では $|\\mathsf{KPu}^r+\\mathsf{IND}_{\\mathbb N}|=\\varphi_{\\varepsilon_0}(0)<\\Gamma_0=|\\mathsf{KPi}^0|\\le|\\mathsf{KPi}^r+\\mathsf{IND}_{\\mathbb N}|$ となる。"
+     ],
+     "effect": "両端の同等性には影響しない。中央を Jäger 1986 の $\\mathsf{KP}\\beta^r+\\mathsf{IND}_{\\mathbb N}$ とすれば強さは合うが、著者の意図は分からない。",
+     "version": "刊行版と公開稿",
      "refs": []
     }
    ]
