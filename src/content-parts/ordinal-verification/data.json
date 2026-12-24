@@ -1,0 +1,163 @@
+{
+ "updated": "2026-12-25",
+ "groups": [
+  {
+   "name": "証明と評価",
+   "items": [
+    {
+     "id": "rathjen-2005",
+     "author": "Michael Rathjen",
+     "title": "Replacement versus collection and related topics in constructive Zermelo–Fraenkel set theory（Ann. Pure Appl. Logic 136、2005）",
+     "url": "https://doi.org/10.1016/j.apal.2005.05.010",
+     "place": "補題4.9（p.12）、定理4.13（p.13）、注意4.14（pp.13–14）",
+     "text": [
+      "補題4.9 の証明には $c=\\psi b$ の場合が書かれていないが、補うことができる。$\\psi$ の引数の範囲を Veblen 関数で閉じた項の全体とするなら、$a<\\varepsilon_{\\Omega+1}$ という条件を書き加える必要がある。",
+      "定理4.13 の $\\eta_m\\in\\mathbf{Acc}$ は $\\psi\\eta_m\\in\\mathbf{Acc}$、注意4.14 の $\\eta_n\\in\\mathbf{Acc}$ は $\\psi\\eta_n\\in\\mathbf{Acc}$ と読む。"
+     ],
+     "effect": "$\\mathsf{CZF}^0_R$ の順序数の下界は変わらない。",
+     "version": "2005年5月29日付の稿。頁もこの稿による。刊行版は確かめていない",
+     "refs": [
+      {
+       "label": "関連する体系での同じ形の証明（Cook–Rathjen 2016 補題5.9）",
+       "url": "https://arxiv.org/abs/1610.02194"
+      }
+     ]
+    },
+    {
+     "id": "gordeev-2020",
+     "author": "Lev Gordeev",
+     "title": "Strong WQO Tree Theorems（Well-Quasi Orders in Computation, Logic, Language and Reasoning、2020）",
+     "url": "https://doi.org/10.1007/978-3-030-30229-0_4",
+     "place": "補題21（pp.121–122）",
+     "text": [
+      "後続の段で使う評価 $\\omega^{\\omega^{\\delta}+\\omega}+3<\\omega^{\\omega^{\\delta+1}}$ は、$\\delta=0$ のとき $\\omega^{\\omega}+3<\\omega^{\\omega}$ となり、成り立たない。",
+      "極限の段では、積の最後の因子に $\\{\\tau\\}_\\sigma(i+2)$ が現れるのに、続く上界には $\\{\\tau\\}_\\sigma(i+1)$ が使われていて、添字が合わない。"
+     ],
+     "effect": "印刷された評価についての指摘である。評価を改めれば補題が成り立つかどうかは、確かめていない。",
+     "version": "刊行版",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "name": "定義と記法",
+   "items": [
+    {
+     "id": "lee-2014",
+     "author": "Gyesik Lee",
+     "title": "Friedman-Weiermann style independence results beyond Peano arithmetic（J. Korean Math. Soc. 51、2014）",
+     "url": "https://doi.org/10.4134/JKMS.2014.51.2.383",
+     "place": "§3.1、補題3.1（p.5）",
+     "text": [
+      "生成した項をそのまま使うと、$f_0(o)$ と $f_1(o,o)$ はどちらも $1$ を表し、異なる項が同じ順序数を表す。そのため、順序数の大小から定めた関係は、項の全体の上では線形順序にならない。"
+     ],
+     "effect": "順序数ごとに一つの正規形を選ぶ必要がある。そのとき、項のノルムについての評価が保たれるかどうかは、別に確かめる必要がある。",
+     "version": "著者稿。頁もこの稿による",
+     "refs": []
+    },
+    {
+     "id": "marcone-montalban-2011",
+     "author": "Alberto Marcone & Antonio Montalbán",
+     "title": "The Veblen functions for computability theorists（J. Symbolic Logic 76、2011）",
+     "url": "https://doi.org/10.2178/jsl/1305810765",
+     "place": "定義2.7（pp.5–6）、定義2.14（p.7）",
+     "text": [
+      "定義2.7 には、$\\varphi_\\delta(t)$ の形の項を定数 $\\varphi_{\\mathcal Y,x}$ と比べる場合がなく、例えば $\\varphi_0(0)$ と $\\varphi_{\\mathcal Y,0}$ の大小が決まらない。",
+      "定義2.14 の条件 $\\forall\\gamma<\\beta\\,(X^{[\\gamma]}=(X^{[<\\gamma]})^{\\prime})$ は、$\\gamma=0$ のとき $X^{[0]}=Y$ と両立しないことがある。範囲を $0<\\gamma<\\beta$ とする必要がある。"
+     ],
+     "effect": "二つの定義の書き方についての、独立した指摘である。直した後の定理の全体を証明し直したものではない。",
+     "version": "公開稿 arXiv:0910.5442v2。頁もこの稿による。刊行版は確かめていない",
+     "refs": [
+      {
+       "label": "公開稿",
+       "url": "https://arxiv.org/abs/0910.5442v2"
+      }
+     ]
+    },
+    {
+     "id": "cook-rathjen-2016",
+     "author": "Jacob Cook & Michael Rathjen",
+     "title": "Ordinal analysis of intuitionistic power and exponentiation Kripke Platek set theory（2016）",
+     "url": "https://arxiv.org/abs/1603.03358v1",
+     "place": "§4.2（p.54）",
+     "text": [
+      "極限順序数 $\\lambda$ について $E_{\\lambda+1}$ を定める行に、その行で定められていない $\\alpha$ が残っている。$E_{\\lambda+1}$ は、$\\langle E_\\lambda,\\in\\rangle$ の上でパラメータを使って定義できる集合の全体と読む。"
+     ],
+     "effect": "極限の直後の段の定義だけに関わる。",
+     "version": "公開稿 arXiv:1603.03358v1",
+     "refs": []
+    },
+    {
+     "id": "aguilera-2025",
+     "author": "Juan P. Aguilera",
+     "title": "The metamathematics of separated determinacy（Invent. Math. 240、2025）",
+     "url": "https://doi.org/10.1007/s00222-025-01322-3",
+     "place": "式(5.1)、定義63（p.360）",
+     "text": [
+      "式(5.1) の右辺 $\\forall\\eta\\,(a\\in\\Phi^\\eta\\to b\\in\\Phi^\\eta)$ が表すのは、$a\\le_\\Phi b$ ではなく $b\\le_\\Phi a$ である。定義63 も $b\\le_\\Phi a\\leftrightarrow b\\in\\Phi(W_{<a})$ と読むと、p.368 での使い方に合う。"
+     ],
+     "effect": "定義の向きだけについての指摘である。後の証明の全体を確かめたものではない。",
+     "version": "刊行版",
+     "refs": []
+    }
+   ]
+  },
+  {
+   "name": "式と理論名の誤植",
+   "items": [
+    {
+     "id": "rathjen-sieg-2018",
+     "author": "Michael Rathjen & Wilfried Sieg",
+     "title": "Proof Theory（Stanford Encyclopedia of Philosophy、2018）",
+     "url": "https://plato.stanford.edu/entries/proof-theory/",
+     "place": "定理5.9(ii)",
+     "text": [
+      "$\\varphi_2(0)=\\varepsilon_{\\varepsilon_0}$ とあるが、$\\varepsilon_{\\varepsilon_0}$ に等しいのは $\\varphi_1(\\varphi_1(0))$ である。$\\varphi_2(0)$ は、$\\varepsilon_\\xi=\\xi$ となる最小の $\\xi$ で、これより大きい。"
+     ],
+     "effect": "$\\mathsf{ACA}$ の順序数は、右端の $\\varepsilon_{\\varepsilon_0}$ が正しい。",
+     "version": "2024年2月21日改訂の版",
+     "refs": []
+    },
+    {
+     "id": "beklemishev-2003",
+     "author": "Lev D. Beklemishev",
+     "title": "Proof-theoretic analysis by iterated reflection（Arch. Math. Logic 42、2003）",
+     "url": "https://doi.org/10.1007/s00153-002-0158-7",
+     "place": "命題7.10 の直後（p.29）",
+     "text": [
+      "$\\mathsf{PA}+\\mathrm{Con}(\\mathsf{PA})$ の $\\Pi^0_1$ 順序数を $\\omega\\cdot2$ と書いているが、命題7.10(i) で $n=1$、$\\alpha=1$ とすると $\\varepsilon_0\\cdot2$ になる。"
+     ],
+     "effect": "命題7.10 は変わらない。",
+     "version": "2002年5月23日付の公開稿。頁もこの稿による。刊行版は確かめていない",
+     "refs": []
+    },
+    {
+     "id": "enayat-2026",
+     "author": "Ali Enayat",
+     "title": "Tarskian Truth Theories over Set Theory（2026）",
+     "url": "https://arxiv.org/abs/2604.03825v4",
+     "place": "定理10.2（p.36）",
+     "text": [
+      "定理の文は $\\mathsf{CT}_*[\\mathsf{ZF}]$ に公理を加えた理論を $\\mathsf{ZF}$ の保存拡大としているが、注意9.2 によれば $\\mathsf{CT}_*[\\mathsf{ZF}]$ は $\\mathsf{ZF}$ の無矛盾性を証明する。脚注67 に合わせて、$\\mathsf{CT}^-[\\mathsf{ZF}]+\\mathsf{Int}\\text{-}\\mathsf{Repl}+\\mathsf{Coll}(\\mathsf T)$ と読む。"
+     ],
+     "effect": "理論の名前だけについての指摘である。定理の証明の全体を確かめたものではない。",
+     "version": "公開稿 arXiv:2604.03825v4",
+     "refs": []
+    },
+    {
+     "id": "howard-1980",
+     "author": "W. A. Howard",
+     "title": "Ordinal analysis of bar recursion of type zero（Compositio Math. 42、1980）",
+     "url": "https://www.numdam.org/item/CM_1980__42_1_105_0/",
+     "place": "§4（p.118）",
+     "text": [
+      "再帰式が $(a,j+1,b)=2^{(a,j,b)}$ と書かれているが、§3（p.116）の定義によれば $(a,j+1,b)=a^{(a,j,b)}$ である。"
+     ],
+     "effect": "同じ記号の二つの定義が合わないという指摘である。後の評価への影響は確かめていない。",
+     "version": "刊行版",
+     "refs": []
+    }
+   ]
+  }
+ ]
+}

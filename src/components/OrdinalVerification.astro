@@ -1,0 +1,35 @@
+---
+import katex from 'katex';
+import data from '../content-parts/ordinal-verification/data.json';
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-verification/ordinal-verification.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+// 「文 $TeX$ 文」を HTML にする
+const tx = (s = '') => s.split(/(\$[^$]*\$)/).map((p) => (p.startsWith('$') ? katex.renderToString(p.slice(1, -1), { throwOnError: true }) : escape(p))).join('');
+const [y, m, d] = data.updated.split('-').map(Number);
+---
+<div class="ordinal-search ordinal-verification">
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>証明の検証</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>に関係する文献を読んで見つけた、証明の抜け、定義の不備、誤植です。ここに挙げた箇所だけを確かめたもので、文献全体の検証ではなく、著者による正誤表でもありません。一覧の値には影響しません。</p>
+  <p class="m">最終更新 {y}年{m}月{d}日</p>
+  {data.groups.map((g) => (
+    <section>
+      <h2>{g.name}<span class="m">{g.items.length} 件</span></h2>
+      {g.items.map((r) => (
+        <article id={r.id}>
+          <h3>{r.author}, <a href={r.url}>{r.title}</a></h3>
+          <p class="place">{r.place}</p>
+          {r.text.map((t) => <p set:html={tx(t)} />)}
+          <dl>
+            <dt>結論への影響</dt><dd set:html={tx(r.effect)} />
+            <dt>確かめた版</dt><dd>{r.version}</dd>
+            {r.refs.length > 0 && <><dt>参照</dt><dd>{r.refs.map((x, i) => <>{i ? '、' : ''}<a href={x.url}>{x.label}</a></>)}</dd></>}
+          </dl>
+        </article>
+      ))}
+    </section>
+  ))}
+</div>

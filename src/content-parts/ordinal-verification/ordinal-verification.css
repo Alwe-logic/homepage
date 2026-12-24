@@ -1,0 +1,10 @@
+/* 検索のページの部品（ordinal-search.css）に、証明の検証の分だけを足す */
+.ordinal-verification h2{margin-top:52px}
+.ordinal-verification h2 .m{margin-inline-start:12px;font-family:var(--gothic);font-weight:400;letter-spacing:0}
+.ordinal-verification article{padding:20px 0 16px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.ordinal-verification article h3{margin:0 0 4px;font-size:17px;line-height:1.7}
+.ordinal-verification article p{margin:0 0 10px;overflow-x:auto;overflow-y:hidden}
+.ordinal-verification article .place{color:var(--muted);font-size:14px}
+.ordinal-verification dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;margin:12px 0 0;font-size:15px}
+.ordinal-verification dt{color:var(--muted);font-weight:400}.ordinal-verification dd{margin:0}
+@media (max-width:640px){.ordinal-verification dl{display:block}.ordinal-verification dd{margin:0 0 8px}}
