@@ -37,13 +37,24 @@ export function initOrdinalSearch(katex, data, listUrl) {
   const bound = (b) => (b ? el('span', '', BASIS[b.status], b.source || b.locator ? '　' : '', b.source ? source(b.source, b.locator) : b.locator) : '');
   // 上界だけ、下界だけの結果には、もう一方の根拠はない
   const missing = (r, key) => r.kind === (key === 'upper' ? 'lower' : 'upper') || r.kind === 'conjecture';
-  const side = (r, key) => bound(r[key]) || (missing(r, key) ? '' : '未整理');
+  const theory = (r) => { const a = link(`#${r.id}`, tx(r.name)); a.className = 'th'; return a; };
+  // 導出のもとの結果を、根拠が書かれているところまでたどる
+  const side = (r, key) => {
+    const b = r[key];
+    if (!b) return missing(r, key) ? '' : '未整理';
+    if (!b.via) return bound(b);
+    return el('div', '', bound(b), el('ul', 'via', ...b.via.map((id) => el('li', '', theory(R[id]), scale(R[id]), el('div', '', side(R[id], key))))));
+  };
+  const usedBy = (id) => {
+    const xs = data.results.filter((r) => ['upper', 'lower'].some((k) => r[k]?.via?.includes(id)));
+    return xs.length ? el('ul', '', ...xs.map((r) => el('li', '', theory(r), scale(r)))) : '';
+  };
   const showResult = (id) => {
     const r = R[id], src = el('ul');
     for (const k of r.sources) src.append(el('li', '', source(k), el('span', 'm', STATUS[F[k].status] || '')));
     const h = el('h2', '', tx(r.name)); h.id = 'dt';
     $('db').replaceChildren(h, dl([
-      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['根拠', GROUND[r.ground]], ['上界の根拠', side(r, 'upper')], ['下界の根拠', side(r, 'lower')],
+      ['順序数', ordLink(r.ordinal, r.value)], ['結果の種類', KIND[r.kind]], ['根拠', GROUND[r.ground]], ['上界の根拠', side(r, 'upper')], ['下界の根拠', side(r, 'lower')], ['導いた結果', usedBy(id)],
       ['尺度', r.measure ? tx(r.measure) : ''], ['WO との関係', r.woReason ? tx(r.woReason) : ''], ['分野', r.field], ['出典', src], ['注', r.note ? tx(r.note) : ''],
     ]), el('p', 'more', link(`${listUrl}#${id}`, '公理と定義')));
     if (!dialog.open) dialog.showModal();

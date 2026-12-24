@@ -77,3 +77,5 @@
   .ordinal-search #lit summary{grid-template-columns:minmax(0,1fr) auto}.ordinal-search #lit summary>span:first-child{grid-column:1/-1}
   .ordinal-search #db{padding:16px}.ordinal-search dl{gap:4px 14px}
 }
+.ordinal-search ul.via{margin:4px 0 0;padding:0 0 0 14px;border-left:1px solid var(--line);list-style:none}
+.ordinal-search ul.via li+li{margin-top:8px}
