@@ -30,7 +30,9 @@
 .ordinal-note nav{display:flex;gap:4px 20px;padding:6px 0;overflow-x:auto;scrollbar-width:none;font-size:13.5px;white-space:nowrap}
 .ordinal-note nav a{flex:none;padding:3px 0;border-bottom:2px solid transparent}
 .ordinal-note nav a[aria-current]{border-bottom-color:var(--accent);color:var(--ink)}
-.ordinal-note h2,.ordinal-note .refs li{scroll-margin-top:112px}
+.ordinal-note h2,.ordinal-note .refs li,.ordinal-note .nl{scroll-margin-top:112px}
+/* 結果の URL で直接開くと、定義の画面の裏で長いスクロールが動き、描画が遅れる */
+html:has(.ordinal-note .nl:target){scroll-behavior:auto}
 .ordinal-note .ords{container-type:inline-size;margin-top:20px;border-top:1px solid var(--ink)}
 .ordinal-note .ord{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);column-gap:24px;border-bottom:1px solid var(--line)}
 .ordinal-note .hd{display:none}
@@ -59,6 +61,7 @@
 .ordinal-note #db h2{margin:18px 0 4px;overflow:auto hidden}
 .ordinal-note #db h3{margin-top:30px}
 .ordinal-note #db h4{margin:0;overflow:auto hidden;font-size:15px;font-weight:500}
+.ordinal-note #db .rl{margin:4px 0 0;padding:0;list-style:none}.ordinal-note #db .rl li{display:flex;flex-wrap:wrap;gap:2px 20px;padding:6px 0;border-bottom:1px dotted var(--line);overflow:auto hidden}
 .ordinal-note #db .k{max-width:none;margin:4px 0 0;color:var(--muted);font-size:13px}
 .ordinal-note #db dl.v{max-width:none;font-size:14.5px;line-height:1.8}
 .ordinal-note #db dt{padding-top:1px;font-size:13px}
