@@ -2000,6 +2000,37 @@
    "note": "$\\varepsilon_{0}$ = $\\varphi_{1}(0)$。$\\Sigma^1_1\\text{-}\\mathsf{AC}$ と証明論的に同等だが、順序数は一致しない"
   },
   {
+   "id": "r-K08-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K08-1",
+   "theory": "$\\mathsf{FP}_0^{-}$",
+   "value": "$\\varepsilon_{0}$",
+   "ordinal": "epsilon0",
+   "kind": "exact",
+   "basis": "定理",
+   "field": "二階算術",
+   "wo": "same",
+   "upper": {
+    "status": "proof",
+    "source": "Arai1998",
+    "locator": "定理6.1"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-B03-1"
+    ]
+   },
+   "definitions": [
+    "K08"
+   ],
+   "sources": [
+    "Arai1998",
+    "Probst2005b"
+   ],
+   "note": "Probst 2005b の値 $\\varphi_{\\varepsilon_0}(0)$ は、全ての集合ではなく、関係記号についての超限帰納法で測ったものである"
+  },
+  {
    "id": "r-B81-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-B81-1",
    "theory": "$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$",
@@ -2027,7 +2058,7 @@
    "sources": [
     "Arai1998"
    ],
-   "note": "$n$ によらない。$\\mathsf{ACA}_0$ と同じ順序数だが、証明論的には $\\mathsf{ACA}_0$ よりずっと強い"
+   "note": "$n$ によらない。$\\mathsf{ACA}_0$ と同じ順序数だが、$n\\geq 1$ なら、証明できる算術の文は $\\mathsf{ACA}_0$ よりずっと多い"
   },
   {
    "id": "r-B04-1",
@@ -2564,7 +2595,7 @@
    "sources": [
     "Arai1998"
    ],
-   "note": "$n$ によらない。証明論的には $\\mathsf{ACA}$ よりずっと強い"
+   "note": "$n$ によらない。$\\mathsf{ACA}$ と同じ順序数だが、$n\\geq 1$ なら、証明できる算術の文は $\\mathsf{ACA}$ よりずっと多い"
   },
   {
    "id": "r-B08-1",
@@ -3564,39 +3595,6 @@
     "JagerProbst2004b",
     "Jager1986",
     "JagerSchutte1980"
-   ]
-  },
-  {
-   "id": "r-K08-1",
-   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K08-1",
-   "theory": "$\\mathsf{FP}_0^{-}$",
-   "value": "$\\varphi_{\\varepsilon_{0}}(0)$",
-   "ordinal": "phi-epsilon00",
-   "kind": "exact",
-   "basis": "定理",
-   "field": "二階算術",
-   "wo": "same",
-   "upper": {
-    "status": "derived",
-    "source": "Probst2005b",
-    "locator": "定理II.2.39",
-    "via": [
-     "r-B10-1"
-    ]
-   },
-   "lower": {
-    "status": "derived",
-    "source": "Probst2005b",
-    "locator": "定理II.2.39",
-    "via": [
-     "r-B10-1"
-    ]
-   },
-   "definitions": [
-    "K08"
-   ],
-   "sources": [
-    "Probst2005b"
    ]
   },
   {
@@ -24919,8 +24917,8 @@
      "formula": false,
      "content": [
       "公理は Jäger–Primo 1992 pp.1110–1111、値は定理7（p.1117）。",
-      "順序数は、整列性を証明できない最小の順序数と定義されている（p.1110）。$\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ は $\\Sigma^1_1\\text{-}\\mathsf{AC}$ と証明論的に同等だが、順序数は一致しない（§4）。",
-      "不動点の公理の $\\varphi$ に集合パラメータを許すと、理論は強くなる（p.1118）。",
+      "順序数は、整列性を証明できない最小の順序数と定義されている（p.1110）。$\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ は $\\Sigma^1_1\\text{-}\\mathsf{AC}$ と証明論的に同等で、同じ算術の文を証明するが、順序数は一致しない（§4）。整列性は、全ての集合 $X$ についての超限帰納法である。$\\varphi$ には集合のパラメータを入れられないので、$\\Sigma^1_1\\text{-}\\mathsf{AC}$ で証明できる整列性は、$\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ では、一部の集合についての超限帰納法にしかならない（p.1118）。",
+      "自由な関係記号 $R$ を言語に加え、$\\varphi$ に使うことを許すと、$R$ についての超限帰納法は $\\Sigma^1_1\\text{-}\\mathsf{AC}$ と同じところまで証明できる（p.1118）。$\\varphi$ に集合パラメータを許すと、理論は強くなる（p.1118）。",
       "値は Arai 1998 定理6.1（p.151）にもあり、証明できる再帰的整列順序の順序型の上限として定義されている。同論文は、Kreisel の定理を使った別証明も与えている。"
      ]
     }
@@ -24937,7 +24935,8 @@
     "Arai1998"
    ],
    "links": [
-    "B03"
+    "B03",
+    "B10"
    ]
   },
   {
@@ -30170,7 +30169,10 @@
      "content": [
       "公理と値は Arai 1998 系6.1（p.152）。",
       "真の $\\Sigma^1_1$ 文を加えても順序数が変わらないという定理6.2（p.151）から導かれている。",
-      "順序数が $\\mathsf{ACA}_0$、$\\mathsf{ACA}$ と同じでも、証明論的にはずっと強い理論である（p.152）。同じ値は、Arai 1997 系6.1 にもある。"
+      "同じ値は、Arai 1997 系6.1 にもある。",
+      "順序数は $\\mathsf{ACA}_0$、$\\mathsf{ACA}$ と同じでも、証明論的にはずっと強い理論である（p.152）。$n\\geq 1$ なら、$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ は $\\mathsf{ACA}_0$ の無矛盾性を証明する（p.151）。",
+      "$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ が証明する算術の文は、$\\widehat{\\mathsf{ID}}_{n}$ と同じである（p.153）。それは、$\\mathsf{PA}$ に、$a_n$ より小さい各順序数までの、算術の式についての超限帰納法を加えた理論とも一致する（定理6.3(1)、p.154）。ここで $a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$ である。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}$ では、$a_0$ を $\\varepsilon_{\\varepsilon_0}$ に替える（同(3)）。",
+      "WO の順序数が上がらないのは、WO が、全ての集合 $X$ についての超限帰納法を求めるからである。$(\\mathsf{FP}_n)$ の作用素には集合のパラメータ $X$ を入れられないので、増えた超限帰納法は、任意の $X$ にまでは及ばない（$n=1$ については Jäger–Primo 1992 §4、p.1118）。集合のパラメータを許した $\\mathsf{FP}_0$ は $\\mathsf{ATR}_0$ と同値で（Avigad 1996 定理3.1）、WO の順序数も $\\Gamma_0$ に上がる。"
      ]
     }
    ],
@@ -30183,10 +30185,15 @@
    ],
    "sources": [
     "Arai1998",
-    "Arai1997"
+    "Arai1997",
+    "JagerPrimo1992",
+    "Avigad1996"
    ],
    "links": [
-    "B03"
+    "B03",
+    "B07",
+    "C01",
+    "B11"
    ]
   },
   {
@@ -33134,7 +33141,10 @@
      "label": "注",
      "formula": false,
      "content": [
-      "公理は Probst 2005b pp.81–83、値は定理II.2.39（p.87 以降）にある。"
+      "公理は Probst 2005b pp.81–83 にある。Arai 1998 p.151 の $\\mathsf{FP}\\text{-}\\mathsf{ACA}^{\\prime}_0$ と同じ理論である。",
+      "値は Arai 1998 定理6.1(1)（p.151）による。",
+      "Probst 2005b は、値を $\\varphi_{\\varepsilon_0}(0)$ としている（定理II.2.39、p.90）。これは、全ての集合についての超限帰納法ではなく、関係記号 $U$ についての超限帰納法で測った値である。$\\varepsilon_0$ の整列性を証明できないことは、Probst 2005b も書いている（注II.2.40、p.90）。二つの測り方がずれる理由は、$\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ の注に書いた。",
+      "算術の文については $\\Sigma^1_1\\text{-}\\mathsf{AC}$ と一致する（Probst 2005b 定理II.2.39）。"
      ]
     }
    ],
@@ -33146,11 +33156,14 @@
     "ax-8"
    ],
    "sources": [
-    "Probst2005b"
+    "Probst2005b",
+    "Arai1998"
    ],
    "links": [
     "B11",
-    "B03"
+    "B03",
+    "B58",
+    "B10"
    ]
   },
   {
