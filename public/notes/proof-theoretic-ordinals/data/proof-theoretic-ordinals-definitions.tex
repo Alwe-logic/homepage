@@ -1,4 +1,4 @@
-% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-25 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
+% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-26 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
 % CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。
 % LuaLaTeX で組む: lualatex, bibtex, lualatex, lualatex（proof-theoretic-ordinals.bib を同じ場所に置く）
 \documentclass[a4paper,10pt]{ltjsarticle}
@@ -8,7 +8,7 @@
 \setlength{\emergencystretch}{3em}
 \title{証明論的順序数の一覧：理論の定義}
 \author{市川航士郎}
-\date{2026-12-25}
+\date{2026-12-26}
 \begin{document}
 \maketitle
 \noindent 値は文献に書かれているもので、証明は検証していません。出典: \url{https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/}（CC BY 4.0）
@@ -270,7 +270,7 @@ $\mathsf{RCA}_{0}$ に算術的内包公理を加える。式は集合パラメ�
 \item[補足] 数のパラメータも集合のパラメータも使ってよい。$\varphi$ の中の量化は数に限る。
 \item[注] 一階部分は $\mathsf{PA}$ である。
 
-全ての集合に Turing ジャンプが存在するという主張と、$\mathsf{RCA}_{0}$ 上で同値である。$\mathsf{ACA}_0$ で整礎と証明できる計算可能な狭義の半順序は、$\varepsilon_0$ より小さい順序数に埋め込める（Arai 2023b 定理1.1）。
+全ての集合に Turing ジャンプが存在するという主張と、$\mathsf{RCA}_{0}$ 上で同値である。$\mathsf{ACA}_0$ で整礎と証明できる原始再帰的な狭義の半順序からは、$\varepsilon_0$ より小さい順序数への、大小を保つ原始再帰的な写像がある。比べられない元の像については何も言わない（Arai 2023b 定理1.1）。
 
 二進表示を広げた Goodstein の定理とも、$\mathsf{RCA}_0$ 上で同値である（Aguilera 他 2021 定理2.9、p.4）。
 
@@ -368,7 +368,7 @@ Carlucci–Zdanowski 2014 定理5（p.5）により、$\mathsf{RCA}_0$ 上で $\
 
 三つの元からなる離散順序が better quasi order であることから、$\mathsf{RCA}_0$ 上で導かれる（Freund 2023）。\hyperref[def:I24]{$\mathsf{ACA}_0+\mathsf{BI}^{\square}_{\mathrm{PR}}$} と同じ $\Sigma^1_1$ 文を証明する（Rathjen 1991b 定理3.5、p.729）。
 
-正則な彩色に限った版も、$\mathsf{RCA}_0$ 上で同値である（Carlucci–Zdanowski 2014 命題3）。
+空でない集合の色が最小の元より小さい彩色（退行的な彩色）について、最小の元が同じなら色も同じになる無限集合があるという版も、$\mathsf{RCA}_0$ 上で同値である（Carlucci–Zdanowski 2014 命題3）。
 
 どの集合も $\mathsf{ACA}_0$ の可算な $\omega$ モデルに属するという公理との、$\mathsf{ACA}_0$ 上での同値は、Afshari–Rathjen 2009 と Heissenbüttel 2001 の系3.2.9（p.17）による。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
@@ -429,7 +429,7 @@ $\mathsf{ACA}_{0}$ に、任意のコード化された整列順序に沿う算�
 
 二つの理論の同値の原典は、Avigad 1996 定理3.1 である。
 
-整部分順序の極大な線形拡大の定理と、極大な鎖の定理は、どちらも $\mathsf{ATR}_0$ と $\mathsf{RCA}_0$ 上で同値である（Marcone–Shore 2011）。
+整部分順序の極大な線形拡大の定理と、極大な鎖の定理は、どちらも $\mathsf{ATR}_0$ と $\mathsf{RCA}_0$ 上で同値である（Marcone–Shore 2011）。ここでの極大とは、他の全ての線形拡大や鎖を順序として埋め込めることで、包含についての極大ではない。
 
 任意の整列順序に沿う述語的な神託付きの無矛盾性 $\mathsf{RCA}^*_0+\mathsf{Pred\text{-}O\text{-}Cons}(\mathsf{RCA}^*_0)$ とも同値である（Cordón-Franco 他 2017 p.1）。
 
@@ -563,7 +563,7 @@ Jäger 1986 定理3.5(b)（p.72）で、\hyperref[def:D20]{$\mathsf{KPu}^0+\math
 
 原理そのものと、その順序数の計算とは区別する。$\alpha=0,1$ の場合は \hyperref[def:B03]{$\mathsf{ACA}_{0}$} と \hyperref[def:B08]{$\mathsf{ACA}_{0}^{+}$} である。
 
-値は Sato 2019 系9.4(2)（p.35）による。$\alpha<\Gamma_0$ のとき、ちょうど $\omega^\alpha$-large である集合に色を塗る形の Ramsey の定理と、$\mathsf{RCA}_0$ 上で同値である（Carlucci 他 2026 定理1.1、p.2）。
+値は Sato 2019 系9.4(2)（p.35）による。$0<\alpha<\Gamma_0$ のとき、ちょうど $\omega^\alpha$-large である集合に色を塗る形の Ramsey の定理と、$\mathsf{RCA}_0$ 上で同値である。ここでは、$\omega^\alpha$ の整列性も内包の側の公理に含める（Carlucci 他 2026 定理1.1、p.2）。
 
 非標準モデルを使った上界の証明が Avigad–Sommer 1999 3.9 にある。
 
@@ -986,13 +986,13 @@ $g$ が拡張可能な項構造として与えられ、その導関数が Arai 2
 
 \begin{description}
 \item[言語] $\mathcal L_2$
-\item[基礎] \hyperref[def:B01]{$\mathsf{RCA}_0$}
+\item[基礎] \hyperref[def:B03]{$\mathsf{ACA}_0$}
 \item[整列性保存] $\forall X\,(\mathrm{WO}(X)\to\mathrm{WO}(g(X)))$
 \item[補足] $g$ は固定したコードの変換である。Arai 2020b の仮定は、この公理を使う定理の側で課す条件である。
 \item[参照箇所] Arai 2020b 定理1.5
 \item[注] $g$ の正規性だけを仮定した任意のコード化には適用できない。
 
-Arai 2018c 定理2.4 では、拡張可能な項構造 $g$ と、条件を満たすその導関数 $g^{\prime}$ について、$\mathsf{WOP}(g^{\prime})$ と、どの集合も $\mathsf{WOP}(g)$ の可算な $\omega$ モデルに属することとの同値が、$\mathsf{ACA}_0$ 上で示されている。この同値の難しい向きの証明は、Arai 2020b の定理1.6 で訂正されている。
+Arai 2018c 定理2.4 では、拡張可能な項構造 $g$ と、条件を満たすその導関数 $g^{\prime}$ について、$\mathsf{WOP}(g^{\prime})$ と、どの集合も $\mathsf{ACA}_0+\mathsf{WOP}(g)$ の可算な $\omega$ モデルに属することとの同値が、$\mathsf{ACA}_0$ 上で示されている。この同値の難しい向きの証明は、Arai 2020b の定理1.6 で訂正されている。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
 出典: \cite{Arai2020b,Arai2018c}
@@ -1025,11 +1025,13 @@ Rathjen 2022 定理2.11 は $\mathsf{RCA}_{0}$ 上での原理の同値を示し
 \item[参照箇所] Rathjen 2010（公開稿） 定理12.11(i)
 \item[注] 反復の長さを固定する \hyperref[def:F01]{$(\Pi^1_1\text{-}\mathsf{CA}_\nu)_0$} とは異なる。
 
-Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き、上界の証明を続編に予告している。$\Delta^0_2$ 決定性（田中–吉居 2022 p.3 の図。引用）、$\Delta^1_1$ 集合の Ramsey 性（Heinatsch 2007 定理1.2.5。引用）とも同値である。
+Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き、上界の証明を続編に予告している。上界は、Pohlers 1998 の定理3.4.6.21 の一つ目（p.331）による。
+
+Pohlers 1998 の書き方では $\psi_\Omega(\psi_I0)$ で、$\psi_I0$ は $\xi\mapsto\Omega_\xi$ の最小の正の不動点である。同論文では、この上界の証明は概略だけが書かれている。Fujimoto 2015（pp.449–459）は、反復の長さを固定した理論についての同論文の証明の誤りを直している。この一覧では、同じ直し方が反復の長さを変数とする場合にも使えることを確かめ、値を等号で書いた。$\Delta^0_2$ 決定性（田中–吉居 2022 p.3 の図。引用）、$\Delta^1_1$ 集合の Ramsey 性（Heinatsch 2007 定理1.2.5。引用）とも同値である。
 \item[式の書き方] 文献の原文とは書き方の違う式があり、対応を確認しているところです。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-18]{Rathjen の再帰と従属選択}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
-出典: \cite{Rathjen2010,FreundRathjen2023,Heinatsch2007,TanakaYoshii2022}
+出典: \cite{Rathjen2010,Pohlers1998,Fujimoto2015,FreundRathjen2023,Heinatsch2007,TanakaYoshii2022}
 
 \phantomsection\subsection*{$\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BR}(\mathrm{impl}\text{-}\Sigma^1_2)$}\label{def:B40}
 全ての式の帰納法を持つ内包の理論に、次のバー規則を加える。対象は、パラメータを含まない $\Sigma^{1}_{2}$ 式で一意に指定できる整列順序である。
@@ -1059,10 +1061,12 @@ Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き�
 \item[参照箇所] Rathjen 2010（公開稿） 定理13.14
 \item[注] \hyperref[def:B43]{$\Pi^1_1\text{-}\mathsf{TR}+\Delta^1_2\text{-}\mathsf{CA}$} の値の引数では、積の代わりに関数を適用する。
 
-Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き、上界の証明を続編に予告している。
+Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き、上界の証明を続編に予告している。上界は、Pohlers 1998 の定理3.4.6.21 の二つ目（p.331）による。
+
+Pohlers 1998 の書き方では $\psi_\Omega(\psi_I0\cdot\varepsilon_0)$ で、$\psi_I0$ は $\xi\mapsto\Omega_\xi$ の最小の正の不動点である。同論文では、この上界の証明は概略だけが書かれている。Fujimoto 2015（pp.449–459）は、反復の長さを固定した理論についての同論文の証明の誤りを直している。この一覧では、同じ直し方が反復の長さを変数とする場合にも使えることを確かめ、値を等号で書いた。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-18]{Rathjen の再帰と従属選択}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
-出典: \cite{Rathjen2010}
+出典: \cite{Rathjen2010,Pohlers1998,Fujimoto2015}
 
 \phantomsection\subsection*{$\Pi^1_1\text{-}\mathsf{TR}+\mathsf{BI}$}\label{def:B42}
 \hyperref[def:B41]{$\Pi^1_1\text{-}\mathsf{TR}$} に、全ての式についてのバー帰納法の図式を加える。整列性の仮定は図式の中に置く。
@@ -1077,7 +1081,7 @@ Rathjen 2010（公開稿）の §16 の一覧は、この値を等号で書き�
 
 上界は Pohlers 1998 定理3.4.6.21 の三つ目（p.331）による。
 
-Pohlers 1998 の書き方では $\psi_\Omega(\varepsilon_{\psi_I0+1})$ で、$\psi_I0$ は $\xi\mapsto\Omega_\xi$ の最小の不動点である。この上界の証明は概略だけが書かれている。
+Pohlers 1998 の書き方では $\psi_\Omega(\varepsilon_{\psi_I0+1})$ で、$\psi_I0$ は $\xi\mapsto\Omega_\xi$ の最小の正の不動点である。この上界の証明は概略だけが書かれている。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-18]{Rathjen の再帰と従属選択}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
 出典: \cite{Rathjen2010,Pohlers1998}
@@ -1320,7 +1324,7 @@ Sato 2019 §1.2(4) は、原始再帰的な順序について、整列性によ�
 出典: \cite{Sato2019}
 
 \phantomsection\subsection*{$\Pi^{0}_{\omega^{\rho}}\text{-}\mathsf{CA}_{0}+\mathsf{WO}(\alpha)$ ／ $\Pi^{0}_{\omega^{\rho}}\text{-}\mathsf{CA}_{0}+\Pi^1_{1+n}\text{-}\mathsf{TI}[\alpha]$}\label{def:B55}
-\hyperref[def:B17]{$\Pi^{0}_{\omega^{\alpha}}\text{-}\mathsf{CA}_{0}$} の理論に、固定した順序数についての整列性か超限帰納法を加える。
+\hyperref[def:B17]{$\Pi^{0}_{\omega^{\rho}}\text{-}\mathsf{CA}_{0}$} の理論に、固定した順序数 $\alpha$ についての整列性か超限帰納法を加える。
 
 \begin{description}
 \item[言語] $\mathcal L_2$
@@ -1970,12 +1974,12 @@ $\mathsf{RCA}_0$ と $\mathsf{WKL}_0$ に、全ての式についての数学的
 \item[共通部分] $\forall X,Y\,(X\in\mathfrak U\land Y\in\mathfrak U\to X\cap Y\in\mathfrak U)$
 \item[上に閉じる] $\forall X,Y\,(X\in\mathfrak U\land X\subseteq Y\to Y\in\mathfrak U)$
 \item[極大性] $\forall X\,(X\in\mathfrak U\lor X^{c}\in\mathfrak U)$
-\item[補足] $\mathfrak U$ は集合についての一項述語で、$X^{c}$ は $X$ の補集合である。内包などの公理図式には、$\mathfrak U$ を含む式も使える。
+\item[補足] $\mathfrak U$ は集合についての一項述語で、$X^{c}$ は $X$ の補集合である。内包などの公理図式には、$\mathfrak U$ を含む式も使える。集合 $Y$ の切片 $Y_t$ も集合の項とし、$Y_t\in\mathfrak U$ を原子式に含める（定義2.1 の前、p.2）。
 \item[注] Towsner 2014 定義2.1、定義2.2（公開稿 p.2）、定理3.13（p.7）、定理3.17（p.9）。
 
 どの理論も、$\mathfrak U$ を含まない文については、基礎の理論の保存拡大である。
 
-整列性を表す文は $\mathfrak U$ を含まないので、値は基礎の理論と同じになる。$\mathsf{RCA}_0+\exists\mathfrak U$ は $\mathsf{ACA}_0$ を含むので、$\mathsf{ACA}_0+\exists\mathfrak U$ と同じ理論になる（Towsner 2014 定理2.5、p.3）。$\mathfrak U$ の元が全て、上 Banach 密度が正であるなどの、分割で保たれる算術的な性質を持つという公理を加えても、三つの理論の保存性は変わらない（同 定理4.2）。
+整列性を表す文は $\mathfrak U$ を含まないので、値は基礎の理論と同じになる。$\mathsf{RCA}_0+\exists\mathfrak U$ は $\mathsf{ACA}_0$ を含むので、$\mathsf{ACA}_0+\exists\mathfrak U$ と同じ理論になる（Towsner 2014 定理2.5、p.3）。$\mathfrak U$ の元が全て、上 Banach 密度が正であるなどの、分割で保たれる算術的な性質 $P$ を持つという公理を加えても、三つの理論の保存性は変わらない（同 定理4.2）。ただし、基礎の理論で次のことを証明できる場合に限る。$\mathbb N$ は $P$ を満たし、空集合は満たさない。$P$ は上に閉じ、$A\cup B$ が $P$ を満たせば $A$ か $B$ が満たす。$P$ を満たす集合は全て無限である。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
 出典: \cite{Towsner2014}
@@ -2373,7 +2377,7 @@ $\Sigma^1_2$ 選択公理または $\Sigma^1_2$ 従属選択公理に、パラ�
 \item[言語] $\mathcal L_2$
 \item[基礎] \hyperref[def:B01]{$\mathsf{RCA}_0$}
 \item[$\Pi^1_1$ 分離] $\neg\exists n\,(\varphi(n)\land \psi(n))\to\exists Z\,\forall n\,\big((\varphi(n)\to n\in Z)\land(\psi(n)\to n\notin Z)\big)\quad(\varphi,\psi\in\Pi^1_1)$
-\item[注] Montalbán 2008 の主定理。$\Delta^1_1\text{-}\mathsf{CA}_0$（\hyperref[def:B16]{$\Delta^{1}_{1}\text{-}\mathsf{CA}$}）より真に強く、\hyperref[def:B05]{$\Sigma^1_1\text{-}\mathsf{AC}_0$} より真に弱い。
+\item[注] Montalbán 2008 の主定理。\hyperref[def:B04]{$\Delta^1_1\text{-}\mathsf{CA}_0$} より真に強く、\hyperref[def:B05]{$\Sigma^1_1\text{-}\mathsf{AC}_0$} より真に弱い。
 
 順序数は、この二つの値が一致することから導いた。$\Sigma^1_1$ 式で同じ公理を置くと、$\mathsf{ATR}_0$ と同値になる。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
@@ -2441,7 +2445,7 @@ Sato 2019 §1.2(4) は、原始再帰的な順序について、整列性によ�
 
 二つ組の場合は定理7（p.2）にもある。
 
-全ての次元の版が $\mathsf{WO}(\varepsilon_0)$ と同値であることは、この定理から出る。出典に、理論の順序数は書かれていない。一覧の値は、$\mathsf{RCA}_0+\mathsf{WO}(\alpha)$ の値 $\alpha^\omega$ に代入して得た。同じ次元の Paris–Harrington の原理（関数をパラメータに持つもの）とも、同じ定理で同値である。
+全ての次元の版が $\mathsf{WO}(\varepsilon_0)$ と同値であることは、この定理から出る。出典に、理論の順序数は書かれていない。一覧の値は、$\mathsf{RCA}_0+\mathsf{WO}(\alpha)$ の値 $\alpha^\omega$ に代入して得た。次元 $d$ の定理は、次元が一つ大きい $d+1$ の Paris–Harrington の原理（関数をパラメータに持つもの）とも、同じ定理で同値である。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
 出典: \cite{Pelupessy2018}
@@ -2981,14 +2985,18 @@ Rüede–Strahm 2002 定理6 は、$\alpha<\Gamma_0$ について、$\mathsf{ACA
 \item[数学的帰納法] $\mathcal L_H\text{-}\mathsf{IND}$
 \item[反復の長さに沿う帰納法] $\mathrm{TI}(<_{\nu},\chi)\quad(\chi\in\mathrm{Fm}(\mathcal L_H))$
 \item[参照箇所] Arai 2020a pp.220、227–228、定理6.2–3
-\item[注] 標準的な各 $n$ についての $\mathsf{TI}$ と、各項の到達可能性が示されている。一般の $\nu$ についての値は、Pohlers 1978 の主定理（p.161）と式(VII)（p.162）による。同論文は、値を $\Theta\varepsilon_{\Omega_\nu+1}0$ と書いている。一覧の値は、$\mathsf{ID}_n$ の行に合わせて $\psi$ で書いた。
+\item[注] 標準的な各 $n$ についての $\mathsf{TI}$ と、各項の到達可能性が示されている。一般の $\nu$ についての値は、Pohlers 1978 の主定理（p.161）と式(VII)（p.162）による。同論文は、値を $\Theta\varepsilon_{\Omega_\nu+1}0$ と書いている。主定理には、$\nu$ が $\Theta\Omega_{\Omega_1}0$ より小さいという条件が付いている。この範囲の値は、$\mathsf{ID}_n$ の行に合わせて $\psi_{\Omega_1}$ で書いた。
+
+$\nu$ が $\psi_{\Omega_1}(\Omega_{\Omega_1})$ 以上になると、$\Omega_\nu$ を下から作れないので、共通の $\psi_{\Omega_1}$ では値を表せないことがある（Fujimoto 2015 p.414 脚注6）。例えば $\nu=\omega(\tau+1)$、$\tau=\psi_{\Omega_1}(\Omega_{\Omega_1})$ のとき、理論の値は $\nu$ 以上なのに、$\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ は $\tau$ に等しい。そのため、Arai 2020a の範囲の行では、$\Omega_a$（$0<a\le\nu$）を初めから使える $\psi^{(\nu)}_{\Omega_1}$ で値を書いた。
+
+Arai 2020a では、$\nu>0$ とし、$\nu$ を表す順序について、線形であること、最小元と後続の性質を $\mathsf{EA}$ で証明できるとしている（p.220、p.223）。
 
 Setzer 1999 定理4.3、定理4.8 では、反復した順序数系の順序型の上限が、反復した帰納的定義の理論の値と一致することが示されている。$\Theta$ と $\psi$ の記法の対応 $\psi_0(\varepsilon_{\Omega_\nu+1})=\theta_{\varepsilon_{\Omega_\nu+1}}(0)$ は、Buchholz 2017（p.89）に書かれている。
 
 上界は、Pohlers 2017 の系8.6（p.237）にもある。
 \item[共通の公理と記法] \hyperref[def:ax-23]{正の算術作用素と最小性}、\hyperref[def:ax-24]{一階の段階述語と履歴}、\hyperref[def:ax-2]{一階算術と原始再帰関数}、\hyperref[def:ax-6]{数学的帰納法と内包}
 \end{description}
-出典: \cite{Arai2020a,Pohlers1978,Setzer1999,Buchholz2017,Pohlers2017,BuchholzPohlers1978}
+出典: \cite{Arai2020a,Pohlers1978,Setzer1999,Buchholz2017,Pohlers2017,BuchholzPohlers1978,Fujimoto2015}
 
 \phantomsection\subsection*{$\mathsf{SID}_{n},\ \mathsf{SID}_{<\omega}$ [Ranzi–Strahm 2014]}\label{def:I20}
 集合パラメータを含んでよい算術の言語 $L_0=L_{\mathsf{PA}}$ から始める。$X$ が正に現れる算術的な式 $\varphi(X,x)$ ごとに、$L_m$ に単項述語 $P_m^\varphi$ を加える。$\mathsf{SID}_n$ は、$L_n$ の全ての式に数学的帰納法を認める $\mathsf{PA}$ に、$1\le m\le n$ について $P_m^\varphi=\varphi(P_m^\varphi)$ と $\varphi(\psi)\subseteq \psi\to P_m^\varphi\subseteq \psi$ を加えたものである。後者の $\psi$ は $L_{m-1}$ の式に限る。$\mathsf{SID}_{<\omega}=\bigcup_{n<\omega}\mathsf{SID}_n$ である。
@@ -3511,10 +3519,11 @@ Pohlers 1998 の表（p.332）では、ちょうどこの値とされている�
 \item[許容集合の極限] $\forall x\,\exists a\,(\mathrm{Ad}(a)\land x\in a)$
 \item[許容集合の比較] $\mathrm{Ad}(a)\land\mathrm{Ad}(b)\to(a\in b\lor a=b\lor b\in a)$
 \item[集合に対する数帰納] $0\in a\land\forall x\in N\,(x\in a\to x+1\in a)\to N\subseteq a$
+\item[集合の包含] $x\subseteq y:\!\iff S(x)\land S(y)\land\forall u\in x\,(u\in y)$
 \item[作用素であること] $\mathrm{Op}^N_\varphi(a):\!\iff\forall x\subseteq N\,\exists!y\subseteq N\,\varphi(a,x,y)$
 \item[単調であること] $\mathrm{Mon}^N_\varphi(a):\!\iff\forall u,v,x,y\subseteq N\,\big[\varphi(a,u,x)\land \varphi(a,v,y)\land u\subseteq v\to x\subseteq y\big]$
 \item[不動点の存在] $\mathrm{Op}^N_\varphi(a)\land\mathrm{Mon}^N_\varphi(a)\to\exists x\subseteq N\,\varphi(a,x,x)\quad(\varphi\in\Sigma)$
-\item[補足] $\in$ 帰納は加えない。
+\item[補足] 自然数は元を持たない原子なので、包含は集合どうしに限る（Probst 2005a p.3）。$\in$ 帰納は加えない。
 \item[文献での書き方] $\mathsf{KPi}_0+\Sigma\text{-}\mathsf{FP}$ は $\mathsf{KPi}^{0}+(\Sigma\text{-}\mathsf{FP})$ と書かれている。
 \item[注] Probst 2005a 要旨（p.1）、公理は pp.4–5、値の証明は §§4–5。
 
@@ -3606,9 +3615,9 @@ $a_n$の下界は、$\widehat{\mathsf{ID}}_n$ の埋め込みと、Feferman の�
 \item[集合の数学的帰納法] $0\in a\land\forall x,y\in N\,(x\in a\land\mathrm{Sc}(x,y)\to y\in a)\to N\subseteq a$
 \item[集合の $\in$ 帰納法（$\mathsf{ES}^r$ だけ）] $\exists x\,(x\in a)\to\exists x\in a\,\forall y\in a\,(y\notin x)$
 \item[有界収集（$\mathsf{KPu}^0$ だけ）] $\forall x\in a\,\exists y\,\varphi(x,y)\to\exists z\,\forall x\in a\,\exists y\in z\,\varphi(x,y)\quad(\varphi\in\Delta_0)$
-\item[整礎な関係] $\mathrm{WF}_a(r)\iff r\subseteq a\times a\land\forall b\subseteq a\,(b\ne\varnothing\to\exists x\in b\,\forall y\in b\,\neg(y\,r\,x))$
+\item[整礎な関係] $\mathrm{WF}_a(r)\iff r\subseteq a\times a\land\forall b\subseteq a\,(\exists t\,(t\in b)\to\exists x\in b\,\forall y\in b\,\neg(y\,r\,x))$
 \item[公理 $\beta$] $\mathrm{WF}_a(r)\to\exists f\,(\mathrm{Fun}(f)\land\mathrm{dom}(f)=a\land\forall x\in a\,(f(x)=\{f(y)\mid y\in a\land y\,r\,x\}))$
-\item[補足] $\mathsf{ES}$ は、自然数を集合でない要素とし、対、推移的上包と $\Delta_0$ 分出を持つ集合論である。$\mathsf{ES}^r$ では二つの帰納法を集合に限り、$\mathsf{ES}^0$ では数学的帰納法を集合に限って集合帰納法を除く。$\mathsf{KPu}$、$\mathsf{KPu}^r$、$\mathsf{KPu}^0$ は、それぞれ $\mathsf{ES}$、$\mathsf{ES}^r$、$\mathsf{ES}^0$ に $\Delta_0$ 収集を加えた理論である。
+\item[補足] $\mathrm{WF}_a(r)$ の $b$ は、元を持つものだけを動く。自然数は元を持たない原子なので、空集合と等しくないという条件では足りない。$\mathsf{ES}$ は、自然数を集合でない要素とし、対、推移的上包と $\Delta_0$ 分出を持つ集合論である。$\mathsf{ES}^r$ では二つの帰納法を集合に限り、$\mathsf{ES}^0$ では数学的帰納法を集合に限って集合帰納法を除く。$\mathsf{KPu}$、$\mathsf{KPu}^r$、$\mathsf{KPu}^0$ は、それぞれ $\mathsf{ES}$、$\mathsf{ES}^r$、$\mathsf{ES}^0$ に $\Delta_0$ 収集を加えた理論である。
 \item[文献での書き方] $\mathsf{ES}^0+(\beta)$ は $\mathsf{ES}^0+(\text{Axiom }\beta)$、$\mathsf{ES}^r+(\beta)$ は $\mathsf{ES}^r+(\text{Axiom }\beta)$、$\mathsf{KPu}^0+(\beta)$ は $\mathsf{KPu}^0+(\text{Axiom }\beta)$ と書かれている。
 \item[注] Jäger 1986 pp.95–96、pp.122–124、値は定理6.2（p.124）。
 
@@ -3663,13 +3672,13 @@ $a_n$の下界は、$\widehat{\mathsf{ID}}_n$ の埋め込みと、Feferman の�
 \item[許容集合（$\mathsf{KPi}^r$ の系列）] $\begin{aligned}&\mathrm{Ad}(d)\to N\in d\land\mathrm{Tran}(d)\\&\mathrm{Ad}(d)\to\forall x,y\in d\,\exists z\in d\,(x\in z\land y\in z)\\&\mathrm{Ad}(d)\to\forall x\in d\,\exists z\in d\,(x\subseteq z\land\mathrm{Tran}(z))\end{aligned}$
 \item[許容集合の中の分出と収集（$\mathsf{KPi}^r$ の系列）] $\begin{aligned}&\mathrm{Ad}(d)\land a,\vec b\in d\to\exists z\in d\,\big(z=\{x\in a:\varphi(\vec b,x)\}\big)\\&\mathrm{Ad}(d)\land a,\vec b\in d\land\forall x\in a\,\exists y\in d\,\varphi(\vec b,x,y)\\&\quad\to\exists z\in d\,\forall x\in a\,\exists y\in z\,\varphi(\vec b,x,y)\qquad(\varphi\in\Delta_0)\end{aligned}$
 \item[許容集合の極限 $\mathsf{Lim}$（$\mathsf{KPi}^r$ の系列）] $\forall x\,\exists a\,(\mathrm{Ad}(a)\land x\in a)$
-\item[整礎な関係] $\mathrm{WF}_a(r)\iff r\subseteq a\times a\land\forall b\subseteq a\,(b\ne\varnothing\to\exists x\in b\,\forall y\in b\,\neg(y\,r\,x))$
+\item[整礎な関係] $\mathrm{WF}_a(r)\iff r\subseteq a\times a\land\forall b\subseteq a\,(\exists t\,(t\in b)\to\exists x\in b\,\forall y\in b\,\neg(y\,r\,x))$
 \item[公理 $\beta$（$\mathsf{KP}\beta$ の系列）] $\mathrm{WF}_a(r)\to\exists f\,(\mathrm{Fun}(f)\land\mathrm{dom}(f)=a\land\forall x\in a\,(f(x)=\{f(y)\mid y\in a\land y\,r\,x\}))$
 \item[集合の数学的帰納法] $0\in a\land\forall x,y\in N\,(x\in a\land\mathrm{Sc}(x,y)\to y\in a)\to N\subseteq a$
 \item[集合の $\in$ 帰納法] $\exists x\,(x\in a)\to\exists x\in a\,\forall y\in a\,(y\notin x)$
 \item[全ての式の数学的帰納法 $\mathsf{IND}$（$\mathsf{IND}$ を加えた理論と $\mathsf{KP}\beta$）] $\varphi(0)\land\forall x,y\in N\,(\varphi(x)\land\mathrm{Sc}(x,y)\to \varphi(y))\to\forall x\in N\,\varphi(x)\quad(\varphi\text{ は任意の式})$
 \item[全ての式の集合帰納法（$\mathsf{KP}\beta$ だけ）] $\forall x\,(\forall y\in x\,\varphi(y)\to \varphi(x))\to\forall x\,\varphi(x)\quad(\varphi\text{ は任意の式})$
-\item[補足] $\mathsf{ES}$ は、自然数を集合でない要素とし、対、推移的上包と $\Delta_0$ 分出を持つ集合論である。$\mathsf{ES}^r$ では二つの帰納法を集合に限り、$\mathsf{ES}^0$ では数学的帰納法を集合に限って集合帰納法を除く。$\mathsf{KPu}$、$\mathsf{KPu}^r$、$\mathsf{KPu}^0$ は、それぞれ $\mathsf{ES}$、$\mathsf{ES}^r$、$\mathsf{ES}^0$ に $\Delta_0$ 収集を加えた理論である。$\mathsf{KPi}^r$ は $\mathsf{KPu}^r$ に許容集合の公理と極限の公理を、$\mathsf{KP}\beta^r$ は $\mathsf{KPu}^r$ に公理 $\beta$ を加えた理論である。$\mathsf{KP}\beta$ は、$\mathsf{KPu}$ に公理 $\beta$ を加えた理論である。$\mathrm{Sc}$ は後者関数のグラフを表す。
+\item[補足] $\mathrm{WF}_a(r)$ の $b$ は、元を持つものだけを動く。自然数は元を持たない原子なので、空集合と等しくないという条件では足りない。$\mathsf{ES}$ は、自然数を集合でない要素とし、対、推移的上包と $\Delta_0$ 分出を持つ集合論である。$\mathsf{ES}^r$ では二つの帰納法を集合に限り、$\mathsf{ES}^0$ では数学的帰納法を集合に限って集合帰納法を除く。$\mathsf{KPu}$、$\mathsf{KPu}^r$、$\mathsf{KPu}^0$ は、それぞれ $\mathsf{ES}$、$\mathsf{ES}^r$、$\mathsf{ES}^0$ に $\Delta_0$ 収集を加えた理論である。$\mathsf{KPi}^r$ は $\mathsf{KPu}^r$ に許容集合の公理と極限の公理を、$\mathsf{KP}\beta^r$ は $\mathsf{KPu}^r$ に公理 $\beta$ を加えた理論である。$\mathsf{KP}\beta$ は、$\mathsf{KPu}$ に公理 $\beta$ を加えた理論である。$\mathrm{Sc}$ は後者関数のグラフを表す。
 \item[文献での書き方] $\mathsf{KPi}^r+\mathsf{IND}$ は $\mathsf{KPi}^r+(\mathsf{IND}_N)$、$\mathsf{KP}\beta^r+\mathsf{IND}$ は $\mathsf{KP}\beta^r+(\mathsf{IND}_N)$ と書かれている。
 \item[注] 公理は Jäger 1986 p.137、値は定理8.4（p.141）と定理8.5（p.142）。$\mathsf{KPi}^r$ と $\mathsf{KP}\beta^r$ は $\Delta^1_2\text{-}\mathsf{CA}_0$ と、$\mathsf{IND}$ を加えた二つの理論は $\Delta^1_2\text{-}\mathsf{CA}$ と、$\mathsf{KP}\beta$ は $\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BI}$ や \hyperref[def:D04]{$\mathsf{KPi}$} と同じ順序数を持つ。
 
@@ -5421,9 +5430,10 @@ $\mathsf{TON}(\mu)+\mathsf{Set}\text{-}\mathsf{IND}$ の理論で、数の帰納
 \item[許容集合の極限] $\forall x\,\exists a\,(\mathrm{Ad}(a)\land x\in a)$
 \item[許容集合の比較] $\mathrm{Ad}(a)\land\mathrm{Ad}(b)\to(a\in b\lor a=b\lor b\in a)$
 \item[集合についての数学的帰納法] $\forall z\,\mathrm{TI}(<_{\mathbb N},n\in z)$
+\item[順序数] $\mathrm{Ord}(a):\!\iff\mathrm{Tran}(a)\land\forall x\in a\,\mathrm{Tran}(x)\land\mathrm{Wf}(a,\in)$
 \item[再帰の仮定] $H_\varphi(\alpha):=\mathrm{Ord}(\alpha)\land\forall\xi<\alpha\,\forall x\,\exists!y\,\varphi(\xi,x,y)$
 \item[再帰図式] $H_\varphi(\alpha)\to\exists f\,(\mathrm{Fun}(f)\land\operatorname{dom}f=\alpha\land\forall\xi<\alpha\, \varphi(\xi,f\restriction\xi,f(\xi)))\quad(\varphi\in\Sigma)$
-\item[補足] 集合帰納法は加えない。
+\item[補足] 集合帰納法は加えない。そのため、順序数の定義に整礎性を含める（Jäger–Probst 2004a §2）。$\mathrm{Wf}(a,\in)$ は、$a$ の空でない部分集合が $\in$ について極小の元を持つことを表す。
 \item[文献での書き方] $\mathsf{KPi}_0+\Sigma\text{-}\mathsf{TR}$ は $\mathsf{KPi}^{0}+(\Sigma\text{-}\mathsf{TR})$ と書かれている。
 \item[参照箇所] Jäger–Probst 2004a §2、定理2、系13
 \item[注] 比べる相手の $\mathsf{KPm}_0$ は、同じ基礎理論に、許容集合への $\Pi_2$ 反映を加えたものである。
@@ -5857,9 +5867,10 @@ $\Sigma$ 式の範囲と、それを含む $\Pi$ 式の範囲の間に、集合�
 固定した順序数の記法 $\beta$ までの超限帰納法を、$\Pi_{1+n}$ 式に限って加える。
 
 \begin{description}
-\item[言語] $\mathcal L_1$
+\item[言語] $\mathcal L_1\cup\{U\}$
 \item[基礎] $\mathsf{EA}$
-\item[超限帰納法] $\forall x\,\big(\forall y\prec x\,\varphi(y)\to \varphi(x)\big)\to\forall x\prec\beta\,\varphi(x)\quad(\varphi\in\Pi_{1+n})$
+\item[超限帰納法] $\forall x\,\big(\forall y\prec x\,\varphi(y)\to \varphi(x)\big)\to\forall x\prec\beta\,\varphi(x)\quad(\varphi\in\Pi_{1+n}(U))$
+\item[補足] $U$ は自由な一項述語である。整列性で順序数を測るために加え、$\mathsf{EA}$ と超限帰納法の図式を、$U$ を含む式にも広げる（Sato 2019 §1.2(4)、p.3）。
 \item[参照箇所] Sato 2019 §1.1（p.2）
 \item[注] 同論文が挙げる六つの尺度は、この形の一階の理論では全て同じ値になる。
 \item[共通の公理と記法] \hyperref[def:ax-2]{一階算術と原始再帰関数}、\hyperref[def:ax-3]{数の基本公理と定義等式}、\hyperref[def:ax-6]{数学的帰納法と内包}
@@ -5902,12 +5913,12 @@ $\Sigma$ 式の範囲と、それを含む $\Pi$ 式の範囲の間に、集合�
 \item[段を延ばす規則] $\dfrac{\mathrm{TI}(\prec,U)}{\text{順序 }\prec\text{ に沿う各段の真理の公理}}$
 \item[バー規則] $\dfrac{\mathrm{TI}(\prec,U)}{\mathrm{TI}(\prec,\psi)}\quad(\psi\text{ は任意の式})$
 \item[各段の真理の節（$a\in\mathrm{fd}(\prec)$）] $\begin{aligned}&T_a(s\dot=t)\leftrightarrow s^\circ=t^\circ,\qquad T_a(\dot\neg\dot\neg x)\leftrightarrow T_a(x)\\&T_a(x\dot\land y)\leftrightarrow T_a(x)\land T_a(y),\qquad T_a(\dot\neg(x\dot\land y))\leftrightarrow T_a(\dot\neg x)\lor T_a(\dot\neg y)\\&T_a(\dot\forall v.x)\leftrightarrow\forall t\,T_a(x[t/v]),\qquad T_a(\dot\neg\dot\forall v.x)\leftrightarrow\exists t\,T_a(\dot\neg x[t/v])\\&T_a(\dot T_a s)\leftrightarrow T_a(s^\circ),\qquad T_a(\dot T_b s)\leftrightarrow T_b(s^\circ)\quad(b\prec a)\end{aligned}$
-\item[正の式の双条件文（$\mathsf{PUTB}$）] $T_a\ulcorner \varphi(\dot x)\urcorner\leftrightarrow \varphi(x)\quad(\varphi\text{ は }T_a\text{ について正})$
-\item[補足] $\prec$ は原始再帰的な線形順序、$s^\circ$ は閉じた項 $s$ の値である。公理は、$\mathsf{KF}$ について示した。$\mathsf{PUTB}$ は、$T$ が正にだけ現れる式についての双条件文を公理とする。$\mathsf{WKF}$ は、弱 Kleene 論理による合成の節を使う。$\mathsf{FKF}$ は、$\mathsf{WKF}$ に含意の節を加えたものである。$\mathsf{DT}$ は、$\mathsf{FKF}$ に無矛盾性の公理を加えたものと同じ理論である。
+\item[正の式の双条件文（$\mathsf{PUTB}$）] $T_a\ulcorner \varphi(\dot x)\urcorner\leftrightarrow \varphi(x)\quad(\varphi\text{ は }T_a\text{ について正。他の段は }T_b\ (b\prec a)\text{ だけ})$
+\item[補足] $\prec$ は原始再帰的な線形順序、$s^\circ$ は閉じた項 $s$ の値である。公理は、$\mathsf{KF}$ について示した。$\mathsf{PUTB}$ は、その段の $T_a$ が正にだけ現れる式についての双条件文を公理とする。前の段の $T_b$（$b\prec a$）は負に現れてもよいが、後の段の述語は使えない（定義17、p.927）。$\mathsf{WKF}$ は、弱 Kleene 論理による合成の節を使う。$\mathsf{FKF}$ は、$\mathsf{WKF}$ に含意の節を加えたものである。$\mathsf{DT}$ は、$\mathsf{FKF}$ に無矛盾性の公理を加えたものと同じ理論である。
 \item[参照箇所] Fujimoto 2011 定理3、16、21、30、35
 \item[注] まとめは pp.943–944 にある。
 
-無矛盾性か完全性の公理を加えても、値は変わらない。
+$\operatorname{Aut}(\mathsf{KF})$、$\operatorname{Aut}(\mathsf{PUTB})$、$\operatorname{Aut}(\mathsf{WKF})$、$\operatorname{Aut}(\mathsf{FKF})$ に、無矛盾性か完全性の公理のどちらか一方を加えても、値は変わらない。$\mathsf{DT}$ は無矛盾性の公理を既に含み、完全性の公理を加えると矛盾する。
 
 値は、自律的に反復した不動点の理論 \hyperref[def:C10]{$\operatorname{Aut}(\widehat{\mathsf{ID}})$} と同じである。
 \end{description}
@@ -5921,11 +5932,11 @@ $\Sigma$ 式の範囲と、それを含む $\Pi$ 式の範囲の間に、集合�
 \item[基礎] $\mathsf{PA}(U)\text{（帰納法は全ての式）}$
 \item[超限帰納法] $\mathrm{TI}(\prec,\chi)\quad(\prec\text{ は長さ }\alpha\text{ の順序、}\chi\text{ は任意の式})$
 \item[各段の真理の節（$a\in\mathrm{fd}(\prec)$）] $\begin{aligned}&T_a(s\dot=t)\leftrightarrow s^\circ=t^\circ,\qquad T_a(\dot\neg\dot\neg x)\leftrightarrow T_a(x)\\&T_a(x\dot\land y)\leftrightarrow T_a(x)\land T_a(y),\qquad T_a(\dot\neg(x\dot\land y))\leftrightarrow T_a(\dot\neg x)\lor T_a(\dot\neg y)\\&T_a(\dot\forall v.x)\leftrightarrow\forall t\,T_a(x[t/v]),\qquad T_a(\dot\neg\dot\forall v.x)\leftrightarrow\exists t\,T_a(\dot\neg x[t/v])\\&T_a(\dot T_a s)\leftrightarrow T_a(s^\circ),\qquad T_a(\dot T_b s)\leftrightarrow T_b(s^\circ)\quad(b\prec a)\end{aligned}$
-\item[正の式の双条件文（$\mathsf{PUTB}$）] $T_a\ulcorner \psi(\dot x)\urcorner\leftrightarrow \psi(x)\quad(\psi\text{ は }T_a\text{ について正})$
-\item[補足] $s^\circ$ は、閉じた項 $s$ の値である。公理は、$\mathsf{KF}$ について示した。$\mathsf{PUTB}$ は、$T$ が正にだけ現れる式についての双条件文を公理とする。$\mathsf{WKF}$ は、弱 Kleene 論理による合成の節を使う。$\mathsf{FKF}$ は、$\mathsf{WKF}$ に含意の節を加えたものである。$\mathsf{DT}$ は、$\mathsf{FKF}$ に無矛盾性の公理を加えたものと同じ理論である。
+\item[正の式の双条件文（$\mathsf{PUTB}$）] $T_a\ulcorner \psi(\dot x)\urcorner\leftrightarrow \psi(x)\quad(\psi\text{ は }T_a\text{ について正。他の段は }T_b\ (b\prec a)\text{ だけ})$
+\item[補足] $s^\circ$ は、閉じた項 $s$ の値である。公理は、$\mathsf{KF}$ について示した。$\mathsf{PUTB}$ は、その段の $T_a$ が正にだけ現れる式についての双条件文を公理とする。前の段の $T_b$（$b\prec a$）は負に現れてもよいが、後の段の述語は使えない（定義17、p.927）。$\mathsf{WKF}$ は、弱 Kleene 論理による合成の節を使う。$\mathsf{FKF}$ は、$\mathsf{WKF}$ に含意の節を加えたものである。$\mathsf{DT}$ は、$\mathsf{FKF}$ に無矛盾性の公理を加えたものと同じ理論である。
 \item[注] Fujimoto 2011 定理2（p.919）、まとめは p.943 にある。どれも、不動点を $\alpha$ 回反復した理論 $\widehat{\mathsf{ID}}_\alpha$ と同じ順序数を持つ。
 
-無矛盾性か完全性の公理を加えても同じである。
+$\mathsf{KF}$、$\mathsf{PUTB}$、$\mathsf{WKF}$、$\mathsf{FKF}$ に、無矛盾性か完全性の公理のどちらか一方を加えても、同じである。$\mathsf{DT}$ は無矛盾性の公理を既に含み、完全性の公理を加えると矛盾する。
 
 値の計算では、$(\delta|0)$ を $\delta$ より大きい最小のイプシロン数とし、$(\delta|k+1)=\varphi_{(\delta|k)}(0)$ とする。
 \end{description}
@@ -5941,7 +5952,9 @@ $\Sigma$ 式の範囲と、それを含む $\Pi$ 式の範囲の間に、集合�
 \item[超限帰納法（$\mathsf{VF}_\alpha$）] $\mathrm{TI}(\prec,\chi)\quad(\prec\text{ は長さ }\alpha\text{ の順序、}\chi\text{ は任意の式})$
 \item[自律的な反復の規則（$\operatorname{Aut}(\mathsf{VF})$）] $\dfrac{\mathrm{TI}(\prec,U)}{\mathrm{TI}(\prec,\chi)},\qquad\dfrac{\mathrm{TI}(\prec,U)}{\text{順序 }\prec\text{ に沿う各段の公理}}$
 \item[補足] $\prec$ は原始再帰的な線形順序である。他に、算術の原子文と低い段の真理についての節と、論理の公理が $T_a$ で真であるという公理を置く。
-\item[注] Fujimoto 2011 定理44、53、値は p.937 と p.944 にある。出典では、値を順に $\Theta\varepsilon_{\Omega_\alpha+1}0$、$\Theta\Omega_{\Omega_1}0$ と書いている。$\mathsf{VF}_\alpha$ は、$\mathsf{ID}_\alpha$ と $\Pi^1_1\text{-}\mathsf{CA}_\alpha+\mathsf{BI}$ の間にある。この一覧では、同じ強さの理論の値に合わせて書いた。出典の記法と、この一覧の $\psi$ の記法との換算は、確かめていない。
+\item[注] Fujimoto 2011 定理44、53、値は p.937 と p.944 にある。出典では、値を順に $\Theta\varepsilon_{\Omega_\alpha+1}0$、$\Theta\Omega_{\Omega_1}0$ と書いている。$\mathsf{VF}_\alpha$ は、$\mathsf{ID}_\alpha$ と $\Pi^1_1\text{-}\mathsf{CA}_\alpha+\mathsf{BI}$ の間にある。この一覧では、$\alpha<\psi_{\Omega_1}(\Omega_{\Omega_1})$ の場合に、同じ強さの理論の値に合わせて書いた。出典は、$\Theta$ の記法を十分大きい記法系の中で使っている（p.936）。$\alpha$ がこれより大きいと、一覧の $\psi_{\Omega_1}$ では値を表せないことがある（\hyperref[def:C26]{$\mathsf{ID}_\nu$} の注）。$\operatorname{Aut}(\mathsf{VF})$ の値については、出典の記法と $\psi$ の記法との換算を確かめていない。
+
+上界の証明では、段ごとに $\Pi^1_1$ 内包を反復する理論 \hyperref[def:F09]{$\Pi^1_1\text{-}\mathsf{CA}_{\lambda-}+\mathsf{BI}$} の形の公理を使う（p.940 脚注13、定理53）。全ての段を並べた一つの集合があるという \hyperref[def:F05]{$\Pi^1_1\text{-}\mathsf{CA}_\nu+\mathsf{BI}$} の公理とは異なる。
 \end{description}
 出典: \cite{Fujimoto2011}
 
@@ -6000,7 +6013,7 @@ $\mathsf{PA}$ の反映による閉包を表す理論である。前者は自分
 \item[公理図式] $\mathrm{Ax}(\Gamma):=\{\mathrm{cl}(S[\varphi]):\varphi\in\Gamma\}$
 \item[理論の和] $T+\Phi:=\mathrm{Cn}_{\ell}(\mathrm{Ax}(T)\cup\Phi),\qquad\ell\in\{\mathrm{CL},\mathrm{IL}\}$
 \item[推論規則] $\dfrac{\vdash P}{\vdash Q}\qquad\text{と}\qquad\vdash(P\to Q)$
-\item[補足] 等号を持つ論理を使う。通常は古典論理 $\mathrm{CL}$、HA・CZF・IKP などでは直観主義論理 $\mathrm{IL}$ とする。理論名を「+」で繋いだものは、正則性の公理と追加した公理を合わせた理論を表し、証明論的順序数同士の演算ではない。図式の $\varphi$ はメタ変数。自由な対象変数はそれぞれのソートで全称閉包し、固定した述語記号は量化しない。分数の形で書いたものは、上段の導出から下段を導く規則である。「仮定なし」は、開いた仮定がないことを表す。 $\mathrm{Fm}(\mathcal L)$ は、言語 $\mathcal L$ の式の全体を表す。$\mathrm{Fm}$ とだけ書いたときは、その理論の言語の式の全体を表す。$\mathsf{PA}^{-I}$ は、PA から帰納法の図式を除いた基本部分である。
+\item[補足] 等号を持つ論理を使う。通常は古典論理 $\mathrm{CL}$、HA・CZF・IKP などでは直観主義論理 $\mathrm{IL}$ とする。理論名を「+」で繋いだものは、基礎理論の公理と追加した公理を合わせた理論を表し、証明論的順序数同士の演算ではない。図式の $\varphi$ はメタ変数。自由な対象変数はそれぞれのソートで全称閉包し、固定した述語記号は量化しない。分数の形で書いたものは、上段の導出から下段を導く規則である。「仮定なし」は、開いた仮定がないことを表す。 $\mathrm{Fm}(\mathcal L)$ は、言語 $\mathcal L$ の式の全体を表す。$\mathrm{Fm}$ とだけ書いたときは、その理論の言語の式の全体を表す。$\mathsf{PA}^{-I}$ は、PA から帰納法の図式を除いた基本部分である。
 \end{description}
 \phantomsection\subsection*{一階算術と原始再帰関数}\label{def:ax-2}
 \begin{description}
@@ -6301,10 +6314,10 @@ $\mathsf{PA}$ の反映による閉包を表す理論である。前者は自分
 \item[言語] $\mathcal L^*=\mathcal L_1(N,S,\in,\mathrm{Ad})$
 \item[算術] $(\mathsf{PA}^{-I})^N,\quad \vec a\in N\to h(\vec a)\in N,\quad D(\vec a)\to\vec a\in N$
 \item[存在論] $a\in N\leftrightarrow\neg S(a),\quad a\in b\to S(b)$
-\item[対と推移的包] $\exists x\,(a\in x\land b\in x),\quad\exists x\,(a\subseteq x\land\mathrm{Tran}(x))$
+\item[対と推移的包] $\exists x\,(a\in x\land b\in x),\quad\exists x\,(a\subseteq x\land\mathrm{Tran}(x))\quad(a\subseteq x\text{ は }\forall u\in a\,(u\in x)\text{ の略記})$
 \item[有界な存在公理] $\Delta_0\text{-}\mathsf{Sep}+\Delta_0\text{-}\mathsf{Coll}$
 \item[許容集合] $\mathrm{Ad}(a)\to(N\in a\land\mathrm{Tran}(a)\land\forall\vec x\in a\,\varphi^a(\vec x))$
-\item[補足] 最初の $h,D$ は、算術の関数記号と関係記号である。最後の $D$ は、対、推移的包、有界な分出、収集の各公理を動く。ここに示した公理を合わせて $K_u^-$ と書く。Jäger 2001 §4。
+\item[補足] 最初の $h,D$ は、算術の関数記号と関係記号である。最後の $\varphi$ は、対、推移的包、有界な分出、収集の各公理を動く。分出で作るものは集合、つまり $S(x)$ を満たすものとする。等号は、自然数どうしでは数の等号、集合どうしでは元が一致することとし、自然数と集合は等しくない。ここに示した公理を合わせて $K_u^-$ と書く。Jäger 2001 §4。
 \end{description}
 \phantomsection\subsection*{真理述語の図式と規則}\label{def:ax-33}
 \begin{description}

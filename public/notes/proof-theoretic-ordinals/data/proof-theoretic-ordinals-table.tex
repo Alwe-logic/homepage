@@ -1,4 +1,4 @@
-% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-25 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
+% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-26 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
 % CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。
 % LuaLaTeX で組む: lualatex, bibtex, lualatex, lualatex（proof-theoretic-ordinals.bib を同じ場所に置く）
 \documentclass[a4paper,10pt]{ltjsarticle}
@@ -8,7 +8,7 @@
 \setlength{\emergencystretch}{3em}
 \title{証明論的順序数の一覧}
 \author{市川航士郎}
-\date{2026-12-25}
+\date{2026-12-26}
 \begin{document}
 \maketitle
 \noindent 値は文献に書かれているもので、証明は検証していません。出典: \url{https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/}（CC BY 4.0）
@@ -230,12 +230,12 @@ $\mathsf{RCA}_{0}+\mathsf{KT}(\omega)$ & $(\vartheta(\Omega^{\omega}))^{\omega}$
 $\mathsf{ACA}_0+\mathsf{KT}(\omega)$、$\mathsf{ACA}_0+\Pi^1_1\text{-}\mathsf{RFN}(\Pi^1_2\text{-}\mathsf{BI}_0)$ & $\varepsilon_{\vartheta(\Omega^{\omega})+1}$ & 導出 & \cite{RathjenWeiermann1993,Sato2019} \\
 $\mathsf{RCA}_{0}+\forall n$ $\mathsf{KT}_{\ell}(n)$ & $\vartheta(\Omega^{\omega}+\omega)$ & 稿 & \cite{BuriolaWeiermann2025b,BuriolaWeiermann2025a} \\
 $\mathsf{RCA}_{0}+\mathsf{KT}_{\ell}(\omega)$ & $\vartheta(\Omega^{\omega+1})$ & 稿 & \cite{BuriolaWeiermann2025b,BuriolaWeiermann2025a} \\
+$\Pi^1_2\text{-}\mathsf{BI}$ & $\vartheta(\Omega^{\varepsilon_{0}})$ & 定理 & \cite{RathjenWeiermann1993} \\
 $\mathsf{ACA}_0+\Pi^1_2\text{-}\omega\mathsf{RFN}(\Pi^1_2\text{-}\mathsf{BI}_0)$ & $\vartheta(\Omega^{\Omega})$ & 定理 & \cite{Probst2017} \\
 $\mathsf{TID}_{1}^{+}$ & $\vartheta(\Omega^{\Omega})$ & 定理 & \cite{Ranzi2015} \\
 $\mathsf{TID}_{2}$ & $\vartheta(\Omega^\Omega)\le\lvert\mathsf{TID}_2\rvert\le\vartheta(H_2(\omega))$（上界と下界） & 両側 & \cite{Ranzi2015} \\
 $\Pi^1_{k+1}\text{-}\mathsf{BI}_0$、$k\ge1$ & $\vartheta(H_k(\omega))$ & 定理 & \cite{RanziStrahm2019,Ranzi2015,JagerStrahm1999,RathjenWeiermann1993} \\
 $\mathsf{RCA}_{0}+(\Pi^{1}_{1}(\Pi^{0}_{k+2})\text{-}\mathsf{CA})^{-}$、$k\geq 1$ & $\vartheta(H_k(\omega))$ & 定理 & \cite{Arai2018a,RanziStrahm2019} \\
-$\Pi^1_2\text{-}\mathsf{BI}$ & $\vartheta(\Omega^{\varepsilon_{0}})$ & 定理 & \cite{RathjenWeiermann1993} \\
 $\mathsf{TID}_1+$ 全ての式の数学的帰納法 & $\geq \vartheta(\Omega^{\varepsilon_{0}})$（下界） & 片側 & \cite{Ranzi2015} \\
 $\Pi^1_{k+1}\text{-}\mathsf{BI}$、$k\ge2$ & $\vartheta(H_k(\varepsilon_{0}))$ & 概説 & \cite{RathjenWeiermann1993} \\
 $\mathsf{RCA}_0+\Sigma^0_k\text{-}\mathsf{LPP}$、$\mathsf{ACA}_0+\Pi^1_2\text{-}\omega\mathsf{RFN}(\Pi^1_{k+1}\text{-}\mathsf{BI}_0)$（$k\ge2$） & $\vartheta(H_k(\Omega))$ & 導出 & \cite{Suzuki2025,Probst2017} \\
@@ -281,7 +281,7 @@ $\mathcal U(\mathsf{ID}_1)$ & $\psi(\Gamma_{\Omega+1})$ & 定理 & \cite{Buchhol
 $\mathsf{ATR}_0+\mathsf{LFP}$、$\mathsf{FP}_0+\mathsf{LFP}$ & $\psi(\Gamma_{\Omega+1})$ & 導出 & \cite{BuchholtzEtAl2016} \\
 $\mathsf{ID}_{n}$、$n\geq 1$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_n+1})$ & 定理 & \cite{Feferman2010,BuchholzPohlers1978,Fujimoto2015,RathjenSieg2018,Pohlers1978,Pohlers1975,Pohlers1982,Schutte1977} \\
 $(\Pi^1_1\text{-}\mathsf{CA}_\nu)_0$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 定理 & \cite{Fujimoto2015} \\
-$\mathsf{ID}_\nu$ [Arai] & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 導出 & \cite{Arai2020a} \\
+$\mathsf{ID}_\nu$、$\nu>0$ [Arai] & $\psi^{(\nu)}_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 導出 & \cite{Arai2020a} \\
 $\Pi^1_1\text{-}\mathsf{CA}_\nu$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+\varepsilon_0})$ & 定理 & \cite{Fujimoto2015} \\
 $\Pi^1_1\text{-}\mathsf{CA}_\nu+\mathsf{BR}$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+\Omega_1})$ & 定理 & \cite{Fujimoto2015} \\
 $\mathsf{BID}^{2}_{\nu}$ & $\psi_{\Omega_1}(\varepsilon_{\varepsilon_{\Omega_\nu+1}})$ & 定理 & \cite{Fujimoto2015} \\
@@ -323,10 +323,10 @@ $\Pi^{1}_{1}\text{-}\mathsf{CA}+\mathsf{BI}$ & $\psi_{\Omega_{1}}(\varepsilon_{\
 $(\Pi^1_1\text{-}\mathsf{BI})$ [Buchholz–Schütte] & $\psi_{\Omega_{1}}(\varepsilon_{\Omega_{\omega}+1})$ & 定理 & \cite{BuchholzSchutte1988} \\
 $\mathsf{KPl}$ [Jäger] & $\psi_{\Omega_{1}}(\varepsilon_{\Omega_{\omega}+1})$ & 定理 & \cite{Jager1986} \\
 $\mathsf{ID}_{\omega}$ & $\psi_{\Omega_{1}}(\varepsilon_{\Omega_{\omega}+1})$ & 定理 & \cite{RathjenSieg2018,Feferman2010,Pohlers1998,Pohlers1978,Pohlers1982,BuchholzPohlers1978} \\
-$\mathsf{ID}_\nu$、$\nu<\psi_{\Omega_1}(\Omega_{\Omega_1})$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 定理 & \cite{Pohlers1978,BuchholzPohlers1978} \\
+$\mathsf{ID}_\nu$、$0<\nu<\psi_{\Omega_1}(\Omega_{\Omega_1})$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 定理 & \cite{Pohlers1978,BuchholzPohlers1978} \\
 $(\Pi^1_1\text{-}\mathsf{CA})_{<\nu}+\mathsf{BI}$、$\nu=\omega^{\delta+1}<\varepsilon_0$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\nu+1})$ & 導出 & \cite{Feferman1970} \\
 $\Pi^1_1\text{-}\mathsf{CA}_{\lambda-}+\mathsf{BI}$、$\mathsf{NUBID}^2_\lambda$、$\mathsf{KPl}_\lambda$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_\lambda+1})$ & 定理 & \cite{Fujimoto2015,Pohlers1998} \\
-$\mathsf{VF}_\alpha$、$\alpha$ は極限 & $\psi_{\Omega_1}(\varepsilon_{\Omega_\alpha+1})$ & 定理 & \cite{Fujimoto2011} \\
+$\mathsf{VF}_\alpha$、$\alpha<\psi_{\Omega_1}(\Omega_{\Omega_1})$ は極限 & $\psi_{\Omega_1}(\varepsilon_{\Omega_\alpha+1})$ & 定理 & \cite{Fujimoto2011} \\
 $\Pi^1_1\text{-}\mathsf{CA}^+_\nu+\mathsf{BI}$、$\mathsf{PBID}^2_\nu$、$\mathsf{KPl}_{\nu+}$ & $\psi_{\Omega_1}(\varepsilon_{\Omega_{\nu\cdot\omega}+1})$ & 概説 & \cite{Fujimoto2015} \\
 $\Delta^{1}_{2}\text{-}\mathsf{CR}$ & $\psi_{\Omega_{1}}(\Omega_{\omega^{\omega}})$ & 定理 & \cite{RathjenSieg2018,BuchholzSchutte1981,BuchholzSchutte1988,TakeutiYasugi1973,Pohlers1978,Feferman1970} \\
 $(\Pi^1_2\text{-}\mathsf{SR})$ [Buchholz–Schütte] & $\psi_{\Omega_{1}}(\Omega_{\omega^{\omega}})$ & 定理 & \cite{BuchholzSchutte1988} \\
@@ -351,9 +351,9 @@ $\Sigma^1_2\text{-}\mathsf{DC}+\mathsf{BR}$、$\Sigma^1_2\text{-}\mathsf{AC}+\ma
 $\Sigma^1_2\text{-}\mathsf{AC}+\mathsf{BI}^{\square}_{\mathrm{PR}}$、$\Sigma^1_2\text{-}\mathsf{DC}+\mathsf{BI}^{\square}_{\mathrm{PR}}$ & $\psi_{\Omega_{1}}(\Omega_{\Omega_{1}})$ & 導出 & \cite{Rathjen1991b,FefermanJager1983} \\
 $\operatorname{Aut}(\mathsf{VF})$ & $\psi_{\Omega_{1}}(\Omega_{\Omega_{1}})$ & 定理 & \cite{Fujimoto2011} \\
 $\mathsf{KPl}^{*}$、$\mathsf{ID}_{\prec^{*}}$ & $\leq\psi_{\Omega}(\varepsilon_{\Omega_{\Omega}+1})$（上界） & 片側 & \cite{Pohlers1998,Pohlers1982} \\
-$\Pi^1_1\text{-}\mathsf{TR}_0$ [Rathjen] & $\geq\psi_0(\Phi_1(0))$（下界） & 片側 & \cite{Rathjen2010,FreundRathjen2023} \\
+$\Pi^1_1\text{-}\mathsf{TR}_0$ [Rathjen] & $\psi_0(\Phi_1(0))$ & 定理 & \cite{Rathjen2010,FreundRathjen2023,Pohlers1998} \\
 $\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BR}(\mathrm{impl}\text{-}\Sigma^1_2)$ & $\geq\psi_0(\Phi_1(0))$（下界） & 片側 & \cite{Rathjen2010} \\
-$\Pi^1_1\text{-}\mathsf{TR}$ & $\geq\psi_0(\Phi_1(0)\cdot\varepsilon_0)$（下界） & 片側 & \cite{Rathjen2010} \\
+$\Pi^1_1\text{-}\mathsf{TR}$ & $\psi_0(\Phi_1(0)\cdot\varepsilon_0)$ & 定理 & \cite{Rathjen2010,Pohlers1998} \\
 $\Pi^1_1\text{-}\mathsf{TR}+\mathsf{BI}$ & $\psi_0(\varepsilon_{\Phi_1(0)+1})$ & 定理 & \cite{Rathjen2010,Pohlers1998} \\
 $\mathsf{AUT}\text{-}\mathsf{ID}^{\mathrm{pos}}_2$、$\mathsf{AUT}\text{-}\mathsf{ID}^{\mathrm{mon}}_2$ & $\psi_0(\varepsilon_{\Phi_1(0)+1})$ & 導出 & \cite{Rathjen2010} \\
 $\Pi^1_1\text{-}\mathsf{TR}+\Delta^1_2\text{-}\mathsf{CA}$ & $\geq\psi_0(\Phi_1(\varepsilon_0))$（下界） & 片側 & \cite{Rathjen2010} \\
