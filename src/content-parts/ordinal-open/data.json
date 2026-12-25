@@ -6,28 +6,6 @@
    "text": "文献にあるのは、下界の証明か、その概略だけです。",
    "rows": [
     {
-     "id": "r-B39-1",
-     "name": "$\\Pi^1_1\\text{-}\\mathsf{TR}_0$ [Rathjen]",
-     "lower": "$\\psi_0(\\Phi_1(0))$",
-     "value": "$\\psi_0(\\Phi_1(0))$",
-     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
-     "sources": [
-      "Rathjen 2010（公開稿）"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-B41-1",
-     "name": "$\\Pi^1_1\\text{-}\\mathsf{TR}$",
-     "lower": "$\\psi_0(\\Phi_1(0)\\cdot\\varepsilon_0)$",
-     "value": "$\\psi_0(\\Phi_1(0)\\cdot\\varepsilon_0)$",
-     "left": "上界の証明。文献は値を等号で書き、証明を続編に予告している。",
-     "sources": [
-      "Rathjen 2010（公開稿）"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
      "id": "r-B40-1",
      "name": "$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}(\\mathrm{impl}\\text{-}\\Sigma^1_2)$",
      "lower": "$\\psi_0(\\Phi_1(0))$",
@@ -500,14 +478,14 @@
    "theories": [
     {
      "id": "r-T27-1",
-     "name": "$\\mathsf{VF}_\\alpha$、$\\alpha$ は極限"
+     "name": "$\\mathsf{VF}_\\alpha$、$\\alpha<\\psi_{\\Omega_1}(\\Omega_{\\Omega_1})$ は極限"
     },
     {
      "id": "r-T27-2",
      "name": "$\\operatorname{Aut}(\\mathsf{VF})$"
     }
    ],
-   "left": "一覧では、同じ強さの理論の値に合わせて書いた。",
+   "left": "一覧では、同じ強さの理論の値に合わせて書いた。$\\mathsf{VF}_\\alpha$ は、$\\alpha<\\psi_{\\Omega_1}(\\Omega_{\\Omega_1})$ の場合に限る。",
    "sources": [
     "Fujimoto 2011"
    ],
