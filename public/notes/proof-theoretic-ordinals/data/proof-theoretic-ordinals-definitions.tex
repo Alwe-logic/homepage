@@ -1740,10 +1740,10 @@ Galvin–Prikry 型の定理とも同値である（Simpson 1982b 定理3.2、p.
 
 値は出典に書かれておらず、この一覧で導いた。
 
-下界は、次のように示す。$\mathsf{ATR}_0$ では $\mathrm{WO}(\alpha)\to\mathrm{WO}(\varphi_\alpha(0))$ を証明できる（Pakhomov–Walsh 系7.3(2)）。$\Sigma^1_1$ 式の数学的帰納法からは $\Pi^1_1$ 式の数学的帰納法が出る。$d_0=\Gamma_\alpha+1$、$d_{n+1}=\varphi_{d_n}(0)$ と置くと、$\mathrm{WO}(\Gamma_\alpha)$ から、$n$ についての $\Pi^1_1$ 式の帰納法で、全ての $\mathrm{WO}(d_n)$ が得られる。$\Gamma_{\alpha+1}$ は $d_n$ の上限なので、$\mathrm{WO}(\Gamma_{\alpha+1})$ となる。$\Pi^1_1$ 式の帰納法は、各 $k$ について $\omega^k$ に沿う超限帰納法に延ばせるので、$\Gamma_{\omega^k}$ の整列性を証明できる。$\mathsf{ATR}_0$ だけでは、$\mathrm{WO}(\Gamma_\alpha)\to\mathrm{WO}(\Gamma_{\alpha+1})$ は証明できない（$\alpha=0$ が反例。同論文の定理5.16 による）。
+下界は、次のように示す。$\mathsf{ATR}_0$ では $\mathrm{WO}(\alpha)\to\mathrm{WO}(\varphi_\alpha(0))$ を証明できる（Pakhomov–Walsh 2023 系7.3(2)）。$\Sigma^1_1$ 式の数学的帰納法からは $\Pi^1_1$ 式の数学的帰納法が出る。$d_0=\Gamma_\alpha+1$、$d_{n+1}=\varphi_{d_n}(0)$ と置くと、$\mathrm{WO}(\Gamma_\alpha)$ から、$n$ についての $\Pi^1_1$ 式の帰納法で、全ての $\mathrm{WO}(d_n)$ が得られる。$\Gamma_{\alpha+1}$ は $d_n$ の上限なので、$\mathrm{WO}(\Gamma_{\alpha+1})$ となる。$\Pi^1_1$ 式の帰納法は、各 $k$ について $\omega^k$ に沿う超限帰納法に延ばせるので、$\Gamma_{\omega^k}$ の整列性を証明できる。$\mathsf{ATR}_0$ だけでは、$\mathrm{WO}(\Gamma_\alpha)\to\mathrm{WO}(\Gamma_{\alpha+1})$ は証明できない（$\alpha=0$ が反例。同論文の定理5.16 による）。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
-出典: \cite{Simpson1982b,Simpson2002,Strahm2000a}
+出典: \cite{Simpson1982b,PakhomovWalsh2023,Simpson2002,Strahm2000a}
 
 \phantomsection\subsection*{$\mathsf{FP}_n\text{-}\mathsf{ACA}_0$ ／ $\mathsf{FP}_n\text{-}\mathsf{ACA}$ [Arai]}\label{def:B81}
 正の算術の式の不動点を $n$ 段に反復して取れるという公理を、算術的内包の理論に加えたものである。
@@ -5114,7 +5114,7 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 出典: \cite{MarzettaStrahm1998,Marzetta1993}
 
 \phantomsection\subsection*{$\mathsf{EETJ}_0$ ／ $\mathsf{EETJ}_0+(\mathsf{ch})$}\label{def:I42}
-初等的な型と直和を持つ明示数学に、型の帰納法を加えた理論である。規則 $(\mathsf{ch})$ は、項 $u$ が型の名前に不動点を持つとき、その一つを選ぶ。
+初等的な型と直和を持つ明示数学に、型の帰納法を加えた理論である。規則 $(\mathsf{ch})$ は、項 $u$ が型の名前に不動点を持つとき、ある不動点と同じ型の名前を一つ選ぶ。
 
 \begin{description}
 \item[言語] $\mathbb L\ (U,V,\Re,\mathbf{cs}_n,\ldots)$
@@ -5127,9 +5127,11 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 \item[型の演算] $\begin{aligned}&\Re(a)\to\Re(\mathbf{co}(a))\land\forall x\,(x\mathrel{\dot\in}\mathbf{co}(a)\leftrightarrow\neg(x\mathrel{\dot\in}a))\\&\Re(a)\land\Re(b)\to\Re(\mathbf{int}(a,b))\land\forall x\,(x\mathrel{\dot\in}\mathbf{int}(a,b)\leftrightarrow x\mathrel{\dot\in}a\land x\mathrel{\dot\in}b)\\&\Re(a)\to\Re(\mathbf{dom}(a))\land\forall x\,(x\mathrel{\dot\in}\mathbf{dom}(a)\leftrightarrow\exists y\,((x,y)\mathrel{\dot\in}a))\\&\Re(a)\to\Re(\mathbf{inv}(a,f))\land\forall x\,(x\mathrel{\dot\in}\mathbf{inv}(a,f)\leftrightarrow fx\mathrel{\dot\in}a)\end{aligned}$
 \item[直和] $\Re(a)\land\forall x\mathrel{\dot\in}a\,\Re(fx)\to\Re(\mathbf j(a,f))\land\forall x\,\big(x\mathrel{\dot\in}\mathbf j(a,f)\leftrightarrow\exists y,z\,(x=(y,z)\land y\mathrel{\dot\in}a\land z\mathrel{\dot\in}fy)\big)$
 \item[型の帰納法] $0\in X\land\forall x\in N\,(x\in X\to x^\prime\in X)\to\forall x\in N\,(x\in X)$
-\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x)}{\Gamma,\ \Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)}$
+\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
 \item[補足] 名前の関係は、この一覧では $\Re(\text{名前},\text{型})$ の順に書く。選択の規則は、後者だけに加える。$\Gamma$ は式の有限集合で、選言として読む。$U,V$ は自然数についての自由な述語である。
-\item[注] 公理は Probst 2005b pp.29–31、規則は p.148。
+\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。
+
+公理は Probst 2005b pp.29–31、規則は p.148。
 
 値は補題III.3.7（p.148）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
