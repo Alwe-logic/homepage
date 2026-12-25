@@ -1,0 +1,92 @@
+---
+import OrdinalNav from './OrdinalNav.astro';
+import katex from 'katex';
+import data from '../content-parts/ordinal-axioms/data.json';
+import '../content-parts/ordinal-search/ordinal-search.css';
+import '../content-parts/ordinal-axioms/ordinal-axioms.css';
+
+const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+// 「文 $TeX$ 文」を HTML にする
+const math = (t: string) => katex.renderToString(t.replace(/\\q?quad(?![A-Za-z])/g, '$&\\allowbreak '), { throwOnError: true });
+const tx = (s = '') => s.split(/(\$[^$]*\$)/).map((p) => (p.startsWith('$') ? math(p.slice(1, -1)) : escape(p))).join('');
+type Variant = { tex: string; refs: string[]; defs?: [string, string][]; note?: string; unchecked?: boolean };
+type Axiom = { id: string; group: string; name: string; ja: string; formula: string; cond?: string; at?: string; note?: string; variants: Variant[] };
+const labels: Record<string, string> = data.references;
+const axioms = data.axioms as Axiom[];
+const groups = [...new Set(axioms.map((a) => a.group))].map((name) => ({ name, axioms: axioms.filter((a) => a.group === name) }));
+const different = data.different as { name: string; text: string; defs: [string, string][] }[];
+const refs = (keys: string[]) => keys.map((k) => `<a href="${list}#ref-${k}">${escape(labels[k])}</a>`).join('、');
+const theories = (defs: [string, string][] = []) => defs.map(([id, name]) => `<li><a class="th" href="${list}#def-${id}">${tx(name)}</a></li>`).join('');
+---
+<OrdinalNav current="axioms/" />
+<div class="ordinal-search ordinal-axioms">
+  <div class="post-meta"><span>Research note</span></div>
+  <h1>公理の名前と文献での書き方</h1>
+  <p><a href={list}>証明論的順序数の一覧</a>では、文献によって書き方の違う同じ公理を、一つの名前と式にそろえています。ここでは、一覧での名前から文献での名前を、文献での名前から一覧での名前を調べられます。</p>
+  <p>同じ公理かどうかは、名前ではなく、一覧の定義に書いた式とパラメータの条件で判断しました。「未照合」と書いたものは、文献での書き方を、まだ本文と照らし合わせていません。</p>
+  <div class="tool" id="axt" hidden><input id="axq" type="search" placeholder="公理や文献の名前" aria-label="公理や文献の名前で絞り込む" autocomplete="off" /><output id="axn" aria-live="polite"></output></div>
+  {groups.map((g) => (
+    <section class="grp">
+      <h2>{g.name}</h2>
+      {g.axioms.map((a) => (
+        <section class="ax" id={a.id} data-names={[a.name, ...a.variants.flatMap((v) => v.tex.split(',\\ '))].join('\n')}>
+          <h3><span set:html={math(a.name)} /><span class="ja" set:html={tx(a.ja)} /></h3>
+          <div class="f" set:html={math(a.formula)} />
+          {a.cond && <p class="cond" set:html={tx(a.cond)} />}
+          <table>
+            <thead><tr><th scope="col">文献での書き方</th><th scope="col">文献</th><th scope="col">一覧での理論</th></tr></thead>
+            <tbody>{a.variants.map((v) => (
+              <tr>
+                <td><span set:html={math(v.tex)} />{v.note && <span class="m" set:html={tx(v.note)} />}</td>
+                <td><span set:html={refs(v.refs)} />{v.unchecked && <span class="m">未照合</span>}</td>
+                <td>{v.defs && <ul set:html={theories(v.defs)} />}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+          {a.note && <p set:html={tx(a.note)} />}
+          {a.at && <p class="more"><a href={`${list}#def-${a.at}`}>詳しい定義</a></p>}
+        </section>
+      ))}
+    </section>
+  ))}
+  <section class="grp">
+    <h2>括弧だけが違う名前</h2>
+    <p>理論の名前の中では、公理の名前に括弧を付けずに書きました。<span set:html={tx('$(\\mu)$、$(\\beta)$、$(\\mathbb A)$')} /> のように、記号だけの名前には括弧を残しています。</p>
+    <table class="ax-paren">
+      <thead><tr><th scope="col">一覧での名前</th><th scope="col">文献での書き方</th><th scope="col">内容</th><th scope="col">文献</th></tr></thead>
+      <tbody>{data.parens.map((p) => (
+        <tr class="ax" data-names={[p.name, p.tex].join('\n')}>
+          <td set:html={math(p.name)} /><td set:html={math(p.tex)} /><td set:html={tx(p.ja)} /><td set:html={refs(p.refs)} />
+        </tr>
+      ))}</tbody>
+    </table>
+  </section>
+  <section class="rest">
+    <h2>理論の名前の添字</h2>
+    <p set:html={tx('$\\mathsf{KPl}_0$、$\\mathsf{KPi}_0$、$\\mathsf{KPh}_0$、$\\mathsf{KPm}_0$、$\\mathsf{BS}_0$、$\\mathsf{BS}_1$ などの $0$ と $1$ は、下付きにそろえました。Strahm 2000a、Jäger–Strahm 2001、Jäger–Probst 2004a、Bärtschi–Jäger 2020 は、$\\mathsf{KPi}^0$ や $\\mathsf{BS}^0$ のように上付きで書いています。$\\mathsf{KPu}^0$ と $\\mathsf{KPu}^r$ は、Jäger 1986 の書き方のままにしました。')} />
+    <p set:html={tx('Bärtschi–Jäger 2024 の $\\mathsf{BS}_0$ は、Bärtschi–Jäger 2020 の $\\mathsf{BS}^0$ とは別の理論です。一覧では $\\mathsf{BS}_0^{\\mathrm{BJ24}}$ と書いて区別しています。')} />
+    <h2>名前が似ていて、別のもの</h2>
+    {different.map((d) => (
+      <div class="dif"><h3 set:html={tx(d.name)} /><p set:html={tx(d.text)} /><ul set:html={theories(d.defs)} /></div>
+    ))}
+  </section>
+</div>
+<script>
+import { hit, norm, words } from '../content-parts/ordinal-search/norm.js';
+
+const root = document.querySelector<HTMLElement>('.ordinal-axioms')!;
+const input = root.querySelector<HTMLInputElement>('#axq')!, count = root.querySelector('#axn')!;
+const plain = (e: Element) => { const c = e.cloneNode(true) as Element; for (const k of c.querySelectorAll('.katex-html')) k.remove(); return c.textContent || ''; };
+const rows = [...root.querySelectorAll<HTMLElement>('.ax')].map((e) => ({ e, text: norm(`${e.dataset.names} ${plain(e)}`) }));
+const draw = () => {
+  const ws = words(input.value); let n = 0;
+  for (const { e, text } of rows) { e.hidden = !hit(text, ws); if (!e.hidden) n += 1; }
+  for (const g of root.querySelectorAll<HTMLElement>('.grp')) g.hidden = !g.querySelector('.ax:not([hidden])');
+  root.querySelector<HTMLElement>('.rest')!.hidden = ws.length > 0;
+  count.textContent = !ws.length ? '' : n ? `${n} 件` : '見つかりません';
+};
+input.addEventListener('input', draw);
+root.querySelector<HTMLElement>('#axt')!.hidden = false;
+draw();
+</script>

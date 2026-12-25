@@ -115,7 +115,7 @@
     },
     {
      "id": "r-D07-1",
-     "name": "$W\\text{-}\\mathsf{KPl}$ [Aguilera 他 2025]",
+     "name": "$\\mathsf W\\text{-}\\mathsf{KPl}$ [Aguilera 他 2025]",
      "lower": "各 $n$ について $\\psi_{0}(\\Omega_{\\omega}\\cdot t_{n})$",
      "left": "この形の理論での等号。$\\Pi^1_1\\text{-}\\mathsf{CA}_{\\lambda-}$ で $\\lambda=\\omega$ とした場合には、等号が示されている（Fujimoto 2015）。",
      "sources": [
@@ -270,7 +270,7 @@
     },
     {
      "id": "r-K14-1",
-     "name": "$\\mathsf{KPl}_{0}+\\Sigma_{1}\\text{-}I_{\\omega}$ [Strahm]",
+     "name": "$\\mathsf{KPl}_{0}+\\Sigma_1\\text{-}\\mathsf{IND}$ [Strahm]",
      "value": "$\\Gamma_{\\omega^{\\omega}}$",
      "left": "証明。",
      "sources": [
@@ -320,7 +320,7 @@
     },
     {
      "id": "r-K12-3",
-     "name": "$\\mathsf{EU}+(2\\text{-}\\mathrm{Uni})+(\\mathsf L\\text{-}\\mathsf I_N)$",
+     "name": "$\\mathsf{EU}+2\\text{-}\\mathsf{Uni}+\\mathsf{IND}$",
      "left": "証明。未公刊のノートが引かれている。",
      "sources": [
       "Jäger–Strahm 2005"
@@ -410,7 +410,7 @@
     },
     {
      "id": "r-J17-2",
-     "name": "$\\mathsf{BS}^{0}+(\\Sigma\\text{-}\\mathsf{Red})$",
+     "name": "$\\mathsf{BS}_{0}+\\Sigma\\text{-}\\mathsf{Red}$",
      "left": "還元は $\\Sigma$ 文について示されている。整列性で測っても $\\mathsf{PA}$ の値になるか。",
      "sources": [
       "Bärtschi–Jäger 2020"

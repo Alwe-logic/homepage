@@ -18,7 +18,7 @@ addEventListener('scroll',()=>{if(!wait){wait=true;requestAnimationFrame(spot)}}
 const plain=e=>{const w=x=>x.nodeType===3?x.data:x.matches?.('.katex')?' '+(x.querySelector('annotation')?.textContent||'')+' ':[...x.childNodes].map(w).join('');return w(e)};
 let rows;const prepare=()=>{const names={};for(const li of root.querySelectorAll('.refs li'))names['#'+li.id]=li.textContent;
 rows=[...root.querySelectorAll('.th')].map(r=>{const c=r.cloneNode(true);for(const i of c.querySelectorAll('.info'))i.remove();const v=r.closest('.ord')?.querySelector('.val');
-return {r,t:[v?plain(v):'',...[...c.children].map(plain),...[...c.querySelectorAll('a')].map(a=>names[a.hash]||'')].map(norm).join(SEP)}})};
+return {r,t:[v?plain(v):'',r.dataset.alt||'',...[...c.children].map(plain),...[...c.querySelectorAll('a')].map(a=>names[a.hash]||'')].map(norm).join(SEP)}})};
 q.addEventListener('input',()=>{if(!rows)prepare();const k=words(q.value);let c=0;for(const x of rows){const ok=hit(x.t,k);x.r.hidden=!ok;c+=ok}
 for(const b of root.querySelectorAll('.ord'))b.hidden=!b.querySelector('.th:not([hidden])');
 for(const b of root.querySelectorAll('.ords')){b.hidden=!b.querySelector('.ord:not([hidden])');for(let e=b.previousElementSibling;e&&!e.matches('.ords,.tools');e=e.previousElementSibling)e.hidden=b.hidden}

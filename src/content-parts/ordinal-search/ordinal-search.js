@@ -62,7 +62,8 @@ export function initOrdinalSearch(katex, data, listUrl) {
   };
 
   // 結果
-  const theoryNames = (r) => r.name.split(/、(?=\$)/).map((t) => norm(t.replace(/\[[^\]$]*\]\s*$/, '')));
+  // alt は、文献での書き方
+  const theoryNames = (r) => [...r.name.split(/、(?=\$)/).map((t) => norm(t.replace(/\[[^\]$]*\]\s*$/, ''))), ...(r.alt || []).map(norm)];
   const ordinalText = (o) => {
     const xs = [o.tex, ...(o.names || []), ...(o.aliases || [])].map(norm);
     return [...xs, xs[0].replace(/(psi|theta)omega1/g, '$1')]; // ψ_{Ω₁} は、添字を書かなくても見つかるようにする
