@@ -358,36 +358,6 @@
    "text": "文献の尺度が書かれていないか、整列性で測った値との関係を確かめていません。値の証明も確かめられていないものは、上の表にも載せています。",
    "rows": [
     {
-     "id": "r-D19-1",
-     "name": "$\\mathsf{KPu}^0+(\\mathcal U_n)$、$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$、$n\\ge1$",
-     "value": "$a_{n}$",
-     "left": "その文献の定義によるもの。",
-     "sources": [
-      "Jäger 1984a"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-I40-1",
-     "name": "$\\mathsf{UTN}_k$",
-     "value": "$a_{k}$",
-     "left": "文献に、尺度の定義がない。",
-     "sources": [
-      "Marzetta–Strahm 1998"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
-     "id": "r-I40-2",
-     "name": "$\\mathsf{UTN}_k+(\\mu)$",
-     "value": "$a_{k+1}$",
-     "left": "文献に、尺度の定義がない。",
-     "sources": [
-      "Marzetta–Strahm 1998"
-     ],
-     "updated": "2026-12-25"
-    },
-    {
      "id": "r-B52-1",
      "name": "$\\mathsf{RCA}_0+\\Pi^1_2\\text{-}\\omega\\mathsf{RFN}(\\mathsf{BI})$",
      "value": "$\\vartheta(\\varphi_2(\\Omega+1))$",
@@ -574,12 +544,10 @@
   "Friedman 他 1987": "https://doi.org/10.1090/conm/065/891251",
   "Fujimoto 2011": "https://doi.org/10.2178/jsl/1309952527",
   "Fujimoto 2015": "https://doi.org/10.1016/j.apal.2014.11.001",
-  "Jäger 1984a": "https://doi.org/10.2307/2274140",
   "Jäger–Pohlers 1983": "https://publikationen.badw.de/en/001077193/001077193.pdf",
   "Jäger–Strahm 2005": "https://home.inf.unibe.ch/thomas.strahm/download/pdf/ror.pdf",
   "Jäger–Studer 2002": "https://home.inf.unibe.ch/ltg/publications/2002/js02b.pdf",
   "Krombholz–Rathjen 2020": "https://arxiv.org/pdf/1907.00412",
-  "Marzetta–Strahm 1998": "https://home.inf.unibe.ch/thomas.strahm/download/pdf/unimu.pdf",
   "Möllerfeld 2002": "",
   "Pohlers 1982": "",
   "Pohlers 1998": "https://doi.org/10.1016/S0049-237X(98)80019-0",
