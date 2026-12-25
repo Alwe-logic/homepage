@@ -4119,7 +4119,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "集合論",
-   "wo": "same",
+   "measure": "その文献の定義によるもの",
+   "wo": "unknown",
+   "woReason": "未確認。値の証明は、算術の文が $\\widehat{\\mathsf{ID}}_n$ と一致することによる。許容集合の列は、任意の集合を含むとは限らないので、全ての集合についての超限帰納法で測っても同じ値になるかは、確かめていない。",
    "upper": {
     "status": "proof",
     "source": "Jager1986",
@@ -4138,7 +4140,7 @@
     "Jager1980",
     "Jager1986"
    ],
-   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする"
+   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする。WO と一致するかは確かめていない"
   },
   {
    "id": "r-E37-1",
@@ -4173,8 +4175,8 @@
    "basis": "定理",
    "field": "明示数学",
    "measure": "文献に、尺度の定義がない",
-   "wo": "agrees",
-   "woReason": "一致する。Marzetta–Strahm 1998 には尺度の定義がないが、WO の値が分かっている $\\widehat{\\mathsf{ID}}_k$ と同等であることを示している。",
+   "wo": "unknown",
+   "woReason": "未確認。Marzetta–Strahm 1998 は $\\widehat{\\mathsf{ID}}_k$ との同等を示している。宇宙は $k$ 個だけで、任意の型を含むとは限らないので、全ての型についての超限帰納法で測っても同じ値になるかは、確かめていない。",
    "upper": {
     "status": "derived",
     "source": "MarzettaStrahm1998",
@@ -4197,7 +4199,7 @@
    "sources": [
     "MarzettaStrahm1998"
    ],
-   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする"
+   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする。WO と一致するかは確かめていない"
   },
   {
    "id": "r-I40-2",
@@ -4209,8 +4211,8 @@
    "basis": "定理",
    "field": "明示数学",
    "measure": "文献に、尺度の定義がない",
-   "wo": "agrees",
-   "woReason": "一致する。Marzetta–Strahm 1998 には尺度の定義がないが、WO の値が分かっている $\\widehat{\\mathsf{ID}}_{k+1}$ と同等であることを示している。",
+   "wo": "unknown",
+   "woReason": "未確認。Marzetta–Strahm 1998 は $\\widehat{\\mathsf{ID}}_{k+1}$ との同等を示している。宇宙は $k$ 個だけで、任意の型を含むとは限らないので、全ての型についての超限帰納法で測っても同じ値になるかは、確かめていない。",
    "upper": {
     "status": "derived",
     "source": "MarzettaStrahm1998",
@@ -4233,7 +4235,7 @@
    "sources": [
     "MarzettaStrahm1998"
    ],
-   "note": "$a_n$ は $\\mathsf{UTN}_k$ の行と同じ"
+   "note": "$a_n$ は $\\mathsf{UTN}_k$ の行と同じ。WO と一致するかは確かめていない"
   },
   {
    "id": "r-B11-1",
@@ -25637,7 +25639,8 @@
      "label": "注",
      "formula": false,
      "content": [
-      "$\\mathsf{UTN}_k$ は $\\widehat{\\mathsf{ID}}_k$ と、$\\mathsf{UTN}_k+(\\mu)$ は $\\widehat{\\mathsf{ID}}_{k+1}$ と証明論的に同等である。出典の $\\gamma_0=\\varepsilon_0$、$\\gamma_{n+1}=\\varphi\\gamma_n0$ は、この一覧の $a_n$ と同じ数列である。"
+      "$\\mathsf{UTN}_k$ は $\\widehat{\\mathsf{ID}}_k$ と、$\\mathsf{UTN}_k+(\\mu)$ は $\\widehat{\\mathsf{ID}}_{k+1}$ と証明論的に同等である。出典の $\\gamma_0=\\varepsilon_0$、$\\gamma_{n+1}=\\varphi\\gamma_n0$ は、この一覧の $a_n$ と同じ数列である。",
+      "宇宙は、任意の型を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この理論の WO の値は確かめていない。"
      ]
     }
    ],
@@ -25648,6 +25651,9 @@
    ],
    "sources": [
     "MarzettaStrahm1998"
+   ],
+   "links": [
+    "B81"
    ]
   },
   {
@@ -29847,9 +29853,10 @@
      "formula": false,
      "content": [
       "Jäger 1984a 主定理(a)（p.878）。$n$ 段の不動点理論 $\\widehat{\\mathsf{ID}}_n$ と、同じ算術の文を証明する。",
-      "順序数は、原始再帰的な整列順序についての超限帰納法で定義されている（p.868）。$\\mathsf{KPu}^0+\\mathsf{IND}$ の値 $\\varphi_{\\varepsilon_0}(0)$ は、Jäger 1980 主定理2（p.63）にある $\\mathsf{KPN}$ の値と同じである。$\\mathsf{KPN}$ は、正則性の公理を集合に限り、全ての式の数学的帰納法を認める許容集合論である。",
+      "順序数は、原始再帰的な整列順序に沿う、全ての集合についての超限帰納法で定義されている（p.868）。$\\mathsf{KPu}^0+\\mathsf{IND}$ の値 $\\varphi_{\\varepsilon_0}(0)$ は、Jäger 1980 主定理2（p.63）にある $\\mathsf{KPN}$ の値と同じである。$\\mathsf{KPN}$ は、正則性の公理を集合に限り、全ての式の数学的帰納法を認める許容集合論である。",
       "上界の証明は Jäger 1986 定理4.4（p.89）にもある。",
-      "下界は、$\\widehat{\\mathsf{ID}}_n$ の埋め込みと、Feferman の結果の引用による。"
+      "下界は、$\\widehat{\\mathsf{ID}}_n$ の埋め込みと、Feferman の結果の引用による。",
+      "値の証明は、算術の文についての比較による。許容集合の列 $d_0,\\ldots,d_{n-1}$ は、任意の集合を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この理論の WO の値は確かめていない。$\\mathsf{KPu}^0+\\mathsf{IND}$（$n=1$ のときの右の理論）の値は、WO の値である。"
      ]
     }
    ],
@@ -29863,7 +29870,8 @@
     "Jager1986"
    ],
    "links": [
-    "C01"
+    "C01",
+    "B81"
    ]
   },
   {
