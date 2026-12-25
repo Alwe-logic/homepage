@@ -1,5 +1,6 @@
 // 証明論的順序数の検索のページ。結果、順序数、文献の三つの画面を切り替える。katex、データ、一覧のページの URL を渡して呼ぶ
 import { SEP, hit, norm, words } from './norm.js';
+import { fit, onLayoutChange } from '../ordinal-math/fit.js';
 
 const KIND = { exact: '等号', lower: '下界だけ', upper: '上界だけ', bounds: '上界と下界', conjecture: '予想' };
 const GROUND = { theorem: '文献の定理', derived: '文献の結果からの導出', survey: '概説の記述か、証明の概略', stated: '値の記載だけ', conjecture: '予想', unsorted: '未整理' };
@@ -58,6 +59,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
       ['尺度', r.measure ? tx(r.measure) : ''], ['WO との関係', r.woReason ? tx(r.woReason) : ''], ['分野', r.field], ['出典', src], ['注', r.note ? tx(r.note) : ''],
     ]), el('p', 'more', link(`${listUrl}#${id}`, '公理と定義')));
     if (!dialog.open) dialog.showModal();
+    fit($('db'), katex);
     dialog.scrollTop = 0;
   };
 
@@ -194,7 +196,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
       references = data.references.map((r) => {
         const n = (r.results || []).length, d = el('details');
         d.append(el('summary', '', el('span', '', el('b', '', r.label), el('span', 'ti', `${r.author}、`, tx(r.title))), el('span', 'k', STATUS[r.status] || ''), el('span', 'c', n ? `${n} 件の結果` : '')));
-        d.addEventListener('toggle', () => { if (d.open && d.children.length === 1) d.append(referenceBody(r)); });
+        d.addEventListener('toggle', () => { if (d.open && d.children.length === 1) { d.append(referenceBody(r)); fit(d, katex); } });
         return { r, d, item: el('li', '', d), text: [norm([r.label, r.author, r.title, r.container].join(' ')), ...(r.results || []).map((id) => norm(R[id].name))].join(SEP) };
       });
       $('lit').append(...references.map((x) => x.item));
@@ -223,6 +225,7 @@ export function initOrdinalSearch(katex, data, listUrl) {
     if (view === 'ordinals') { if (ordinal) drawOrdinal(h.slice(2)); else drawOrdinals(); $('ol').hidden = ordinal; $('op').hidden = !ordinal; }
     for (const v of VIEWS) $(`v-${v}`).hidden = v !== view;
     for (const a of root.querySelectorAll('.tabs a')) { if (a.hash === `#${view}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+    fit(root, katex);
     if (ordinal) root.scrollIntoView({ behavior: 'instant' });
     if (literature) { const x = references.find((y) => y.r.id === h.slice(2)); x.d.open = true; x.item.scrollIntoView({ behavior: 'instant' }); }
     if (result) showResult(h);
@@ -234,5 +237,6 @@ export function initOrdinalSearch(katex, data, listUrl) {
   dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => { if (Object.hasOwn(R, location.hash.slice(1))) history.replaceState(null, '', `#${behind}`); });
   addEventListener('hashchange', route);
+  onLayoutChange(() => fit(root, katex));
   route();
 }

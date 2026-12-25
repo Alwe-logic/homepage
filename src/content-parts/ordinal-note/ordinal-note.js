@@ -1,4 +1,5 @@
 import { SEP, hit, norm, words } from '../ordinal-search/norm.js';
+import { breakText, fit, onLayoutChange } from '../ordinal-math/fit.js';
 
 // 絞り込み、目次の現在地、定義の画面。katex を渡して呼ぶ
 export function initOrdinalNote(katex){
@@ -47,8 +48,8 @@ if(name)c.append(h,u);else{const g=document.createElement('h3');g.textContent='�
 full(c);
 if(a.dataset.g){const h=document.createElement('h3'),p=document.createElement('p'),x=c.querySelector('.ng');h.textContent='名前で書いた公理の論理式';p.className='k';p.textContent='上の式に名前で現れる公理、体系、記法の中身です。';c.insertBefore(h,x);c.insertBefore(p,x);
 for(const i of a.dataset.g.split(' ')){const g=defs.getElementById('g'+i).cloneNode(true);g.removeAttribute('id');c.insertBefore(g,x)}}
-for(const t of c.querySelectorAll('.t'))katex.render(t.textContent.replace(/\\q?quad(?![A-Za-z])/g,'$&\\allowbreak '),t,{throwOnError:false});
-db.replaceChildren(c);bk.style.visibility=st.length>1?'':'hidden';if(!dg.open)dg.showModal();dg.scrollTop=0;db.focus({preventScroll:true})};
+for(const t of c.querySelectorAll('.t'))katex.render(breakText(t.textContent).replace(/\\q?quad(?![A-Za-z])/g,'$&\\allowbreak '),t,{throwOnError:false});
+db.replaceChildren(c);bk.style.visibility=st.length>1?'':'hidden';if(!dg.open)dg.showModal();fit(db,katex);dg.scrollTop=0;db.focus({preventScroll:true})};
 const has=id=>!!find(id);
 const back=()=>{if(history.state?.def===st.length)history.back();else{st.pop();show()}};
 root.addEventListener('click',e=>{const l=e.target.closest('a[href^="#def-"],a[href^="#r-"]');if(e.target===dg)return dg.close();
@@ -63,6 +64,9 @@ addEventListener('popstate',()=>{const id=location.hash.slice(1),d=history.state
 if(!has(id)){if(dg.open)dg.close();return}
 if(d&&st[d-1]===id)st.length=d;else if(d===st.length+1)st.push(id);else st=[id];
 show()});
+// はみ出す値と理論名を折り返す
+const fitAll=()=>{for(const x of root.querySelectorAll('.ords'))fit(x,katex);if(dg.open)fit(db,katex)};
+fitAll();onLayoutChange(fitAll);
 // 結果か定義の URL で直接開いたとき
 const first=location.hash.slice(1);
 if(has(first)){st=[first];try{history.replaceState({def:1,direct:true},'')}catch{}show()}
