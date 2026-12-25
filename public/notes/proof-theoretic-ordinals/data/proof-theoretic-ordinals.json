@@ -1421,9 +1421,10 @@
    "sources": [
     "Beckmann1996",
     "Pohlers2009",
-    "Schutte1977"
+    "Schutte1977",
+    "Schutte1951"
    ],
-   "note": "Schütte 1977 の定理23.3（p.211）で証明されている"
+   "note": "Schütte 1977 の定理23.3（p.211）で証明されている。同書では $\\mathrm{EN}$ と書く"
   },
   {
    "id": "r-B03-1",
@@ -2435,7 +2436,7 @@
     "Sato2019",
     "Schutte1977"
    ],
-   "note": "$\\varepsilon_{\\varepsilon_{0}}$ = $\\varphi_{1}(\\varphi_{1}(0))$。値の証明は Schütte 1977 の定理23.4（pp.211–212）にもある"
+   "note": "$\\varepsilon_{\\varepsilon_{0}}$ = $\\varphi_{1}(\\varphi_{1}(0))$。値の証明は Schütte 1977 の定理23.4（pp.211–212）にもある。同書では $\\mathrm{EA}$ と書く"
   },
   {
    "id": "r-G56-2",
@@ -2696,6 +2697,67 @@
     "Rathjen1991b"
    ],
    "note": "Strahm 2000b の定理22 にも同じ値がある。証明は概略だけが書かれている"
+  },
+  {
+   "id": "r-K69-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K69-1",
+   "theory": "$\\mathsf{RA}_{<\\omega}$ [Schütte]",
+   "value": "$\\varphi_{2}(0)$",
+   "ordinal": "phi20",
+   "kind": "exact",
+   "basis": "定理",
+   "field": "二階算術",
+   "measure": "その文献の定義によるもの",
+   "wo": "judged",
+   "woReason": "一致すると判断した。Schütte 1952 は、超限帰納法を証明できる順序数の上限としてこの値を示している。",
+   "upper": {
+    "status": "proof",
+    "source": "Schutte1952",
+    "locator": "§3 と §4（p.131、pp.133–134）"
+   },
+   "lower": {
+    "status": "proof",
+    "source": "Schutte1952",
+    "locator": "Satz C（p.133）"
+   },
+   "definitions": [
+    "K69"
+   ],
+   "sources": [
+    "Schutte1952",
+    "Strahm2000b"
+   ],
+   "note": "分岐解析の段を有限に限ったもの。原典では、値を「最初の臨界 $\\varepsilon$ 数」と書く。証明は $\\omega$ 規則を使う体系で与えられ、有限の証明の体系についての結果は、その帰結として書かれている"
+  },
+  {
+   "id": "r-K67-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K67-1",
+   "theory": "$\\mathrm{EN}^{*}$、$\\mathrm{EA}^{*}$（証明の長さは自律的） [Schütte]",
+   "value": "$\\varphi_{2}(0)$",
+   "ordinal": "phi20",
+   "kind": "exact",
+   "basis": "定理",
+   "field": "二階算術",
+   "measure": "その文献の定義によるもの",
+   "wo": "judged",
+   "woReason": "一致すると判断した。自律的に整列性を証明できる順序数の上限で、この体系で超限帰納法を証明できる順序数の上限でもある。",
+   "upper": {
+    "status": "proof",
+    "source": "Schutte1977",
+    "locator": "定理23.6、定理23.7"
+   },
+   "lower": {
+    "status": "proof",
+    "source": "Schutte1977",
+    "locator": "定理23.6、定理23.7"
+   },
+   "definitions": [
+    "K67"
+   ],
+   "sources": [
+    "Schutte1977"
+   ],
+   "note": "$\\omega$ 規則を使い、証明の長さを、既に到達した順序数までに限る"
   },
   {
    "id": "r-I24-1",
@@ -3017,7 +3079,7 @@
     "RathjenSieg2018",
     "Schutte1977"
    ],
-   "note": "Schütte 1977 の定理23.5（pp.212–213）で、上界と下界がどちらも証明されている"
+   "note": "Schütte 1977 の定理23.5（pp.212–213）で、上界と下界がどちらも証明されている。同書では $\\mathrm{DA}$ と書く"
   },
   {
    "id": "r-N50-1",
@@ -3500,7 +3562,8 @@
     "RathjenSieg2018",
     "BartschiJager2020",
     "JagerProbst2004b",
-    "Jager1986"
+    "Jager1986",
+    "JagerSchutte1980"
    ]
   },
   {
@@ -4445,6 +4508,36 @@
     "Jager1986"
    ],
    "note": "$\\mathsf{ATR}_0$ と同じ $\\Pi^1_1$ 文を証明する。値は Jäger 1986 の定理6.2（p.124）にあり、証明は Feferman と Schütte の論文の引用である。Feferman 1964 の (6.10)、(6.21)、(6.28)（pp.23–26）からも同じ値が出る。証明は概略だけが書かれている"
+  },
+  {
+   "id": "r-K68-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K68-1",
+   "theory": "$\\mathrm{DA}^{*}$、$\\mathrm{RA}^{*}$（証明の長さは自律的） [Schütte]",
+   "value": "$\\Gamma_{0}$",
+   "ordinal": "gamma0",
+   "kind": "exact",
+   "basis": "定理",
+   "field": "二階算術",
+   "measure": "その文献の定義によるもの",
+   "wo": "judged",
+   "woReason": "一致すると判断した。自律的に整列性を証明できる順序数の上限で、この体系で超限帰納法を証明できる順序数の上限でもある。",
+   "upper": {
+    "status": "proof",
+    "source": "Schutte1977",
+    "locator": "定理23.8、定理23.9"
+   },
+   "lower": {
+    "status": "proof",
+    "source": "Schutte1977",
+    "locator": "定理23.8、定理23.9"
+   },
+   "definitions": [
+    "K68"
+   ],
+   "sources": [
+    "Schutte1977"
+   ],
+   "note": "$\\omega$ 規則を使い、証明の長さとカットの階数を、既に到達した順序数までに限る。整列順序の取り方を変えても、$\\mathrm{RA}^{*}$ の上限は $\\Gamma_0$ を超えない（p.220）"
   },
   {
    "id": "r-B93-1",
@@ -8414,9 +8507,12 @@
     "locator": "定理3.4.6.13"
    },
    "lower": {
-    "status": "cited",
-    "source": "RathjenSieg2018",
-    "locator": "5.13(1)"
+    "status": "derived",
+    "source": "Schutte1977",
+    "locator": "定理29.10(a)",
+    "via": [
+     "r-K70-1"
+    ]
    },
    "definitions": [
     "B23"
@@ -8427,8 +8523,41 @@
     "Wilken2018",
     "Pohlers1998",
     "Fujimoto2015",
-    "Friedman1969"
+    "Friedman1969",
+    "Schutte1977"
    ]
+  },
+  {
+   "id": "r-K70-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K70-1",
+   "theory": "$\\mathrm{PA}_{\\omega}$ [Schütte]",
+   "value": "$\\psi_{\\Omega_{1}}(\\Omega_{\\omega})$",
+   "ordinal": "psi-omega1-omega-omega",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "二階算術",
+   "measure": "その文献の定義によるもの",
+   "wo": "judged",
+   "woReason": "一致すると判断した。下界は超限帰納法で証明されている。上界は、$\\Pi^1_1\\text{-}\\mathsf{CA}_0$ に含まれることから判断した。",
+   "upper": {
+    "status": "derived",
+    "locator": "これに含まれること",
+    "via": [
+     "r-B23-1"
+    ]
+   },
+   "lower": {
+    "status": "proof",
+    "source": "Schutte1977",
+    "locator": "定理29.10(a)"
+   },
+   "definitions": [
+    "K70"
+   ],
+   "sources": [
+    "Schutte1977"
+   ],
+   "note": "Takeuti が isolated と呼んだ式だけを使う二階算術で、Peano 算術ではない"
   },
   {
    "id": "r-C20-1",
@@ -9069,7 +9198,8 @@
     "BuchholzSchutte1988",
     "Takeuti1967",
     "Schutte1977"
-   ]
+   ],
+   "note": "Schütte 1977 の §27 より後の $\\mathrm{PA}$ も、同じ値の体系である"
   },
   {
    "id": "r-D23-2",
@@ -9423,7 +9553,8 @@
     "Arai1985",
     "Feferman1970",
     "Schutte1977"
-   ]
+   ],
+   "note": "Schütte 1977 の $\\mathrm{GPA}$ も、同じ値の体系である"
   },
   {
    "id": "r-K28-1",
@@ -12235,14 +12366,22 @@
      ]
     },
     {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 では、$\\mathsf{PA}(X)$ は $\\mathrm{EN}$ と書かれている。"
+     ]
+    },
+    {
      "label": "注",
      "formula": false,
      "content": [
       "一つの証明で使う式の複雑さは有限なので、値は $I\\Sigma_{n}(X)$ の値の上限になる。",
       "一階の言語なので $\\forall X$ という量化は書けない。",
       "Pohlers 2009 定理7.4.4（p.122）にも、同じ値がある。",
-      "Schütte 1977 では、自由な述語変数を持つ純粋数論 $\\mathrm{EN}$ の値として、定理23.3（p.211）で証明されている。",
-      "帰納法の代わりに $\\omega$ 規則を使い、証明の長さを、それより短い証明で整列性を示せた順序数だけに限ると、到達できる長さの限界は $\\varphi_2(0)$ になる（Feferman 1964 p.19。証明は書かれていない）。"
+      "Schütte 1977 では、自由な述語変数を持つ純粋数論の値として、定理23.3（p.211）で証明されている。",
+      "帰納法の代わりに $\\omega$ 規則を使い、証明の長さを、それより短い証明で整列性を示せた順序数だけに限ると、到達できる長さの限界は $\\varphi_2(0)$ になる（Feferman 1964 p.19）。証明はそこには書かれていないが、Schütte 1977 の定理23.6（p.214）にある（$\\mathrm{EN}^{*}$）。",
+      "$\\alpha$ までの超限帰納法を加えた理論の限界は、$\\alpha$ の次の $\\varepsilon$ 数である（Schütte 1951 §6、pp.387–389）。"
      ]
     }
    ],
@@ -12256,10 +12395,12 @@
     "Beckmann1996",
     "Pohlers2009",
     "Schutte1977",
-    "Feferman1964"
+    "Feferman1964",
+    "Schutte1951"
    ],
    "links": [
-    "A03"
+    "A03",
+    "K67"
    ]
   },
   {
@@ -12361,6 +12502,13 @@
      ]
     },
     {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の §18 では、$\\mathsf{PA}$ は $\\mathrm{PN}$ と書かれている。同書の §27 より後の $\\mathrm{PA}$ は別の体系で、$\\Pi^1_1\\text{-}\\mathsf{CA}$ の定義で説明している。"
+     ]
+    },
+    {
      "label": "注",
      "formula": false,
      "content": [
@@ -12381,7 +12529,11 @@
     "Beklemishev2003",
     "Freund2019",
     "CantiniCrosilla2012",
-    "HayashiLeigh2025"
+    "HayashiLeigh2025",
+    "Schutte1977"
+   ],
+   "links": [
+    "B25"
    ]
   },
   {
@@ -12998,6 +13150,13 @@
      ]
     },
     {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 では、$\\mathsf{ACA}$ は $\\mathrm{EA}$ と書かれている。初等的な算術の $\\mathsf{EA}$ とは別のものである。"
+     ]
+    },
+    {
      "label": "参照箇所",
      "formula": false,
      "content": [
@@ -13010,8 +13169,8 @@
      "content": [
       "値は $\\varphi_{1}$ を二回反復したもので、$\\varphi_{2}(0)$ とは異なる。$\\omega^2$ の場合の「虫の戦い」がいつも終わるという主張は、$\\mathsf{EA}$ の上で $\\mathsf{PA}(T)$ の $1$ 無矛盾性と同値である（Fernández-Duque 他 2022 定理8、p.10）。$\\mathsf{PA}(T)$ は、$\\mathsf{ACA}$ と同じ算術の文を証明する。",
       "非標準モデルを使った上界の証明が Avigad–Sommer 1999 4.1 にある。",
-      "Schütte 1977 では、この理論を $\\mathrm{EA}$ と書く。",
-      "値の証明は定理23.4（pp.211–212）にある。"
+      "値の証明は Schütte 1977 の定理23.4（pp.211–212）にもある。",
+      "帰納法を $\\omega$ 規則に替え、証明の長さを自律的に限った体系に、$\\mathrm{EA}^{*}$ がある。"
      ]
     }
    ],
@@ -13029,7 +13188,8 @@
     "Schutte1977"
    ],
    "links": [
-    "B03"
+    "B03",
+    "K67"
    ]
   },
   {
@@ -13626,6 +13786,13 @@
      ]
     },
     {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 では、$\\Delta^1_1\\text{-}\\mathsf{CR}$ は $\\mathrm{DA}$ と書かれている。"
+     ]
+    },
+    {
      "label": "参照箇所",
      "formula": false,
      "content": [
@@ -13637,12 +13804,12 @@
      "formula": false,
      "content": [
       "公理の形の $\\mathsf{CA}$ とは区別する。",
-      "Schütte 1977 では、この理論を $\\mathrm{DA}$ と書く。",
-      "値の証明は定理23.5（pp.212–213）にあり、下界は定理21.5（p.192）、上界は定理22.14（p.208）による。",
+      "値の証明は Schütte 1977 の定理23.5（pp.212–213）にあり、下界は定理21.5（p.192）、上界は定理22.14（p.208）による。",
       "順序数は、$\\Gamma_0$ までの標準的な整列順序の、証明できない始切片の順序型の最小値として定義されている（p.211）。",
       "規則の形の $\\Delta^1_1$ 内包は Kreisel の1962年の論文によるもので、Feferman 1964 では $\\mathrm{HCR}$ と呼ばれる（(4.11)、p.12、(5.7)、p.17）。",
       "弱い逆 Goodstein 列が止まることは、この理論では証明できず、$\\Delta^1_1\\text{-}\\mathsf{CA}$ で証明できる（Uftring 2025 系6.4）。",
-      "値の証明は、Tait 1970 定理2 にもある。$\\Pi^0_2$ 文の上界の証明が、Setzer 1990 の定理15.2（p.107）にある。"
+      "値の証明は、Tait 1970 定理2 にもある。$\\Pi^0_2$ 文の上界の証明が、Setzer 1990 の定理15.2（p.107）にある。",
+      "帰納法を $\\omega$ 規則に替え、証明の長さを自律的に限った体系に、$\\mathrm{DA}^{*}$ がある。"
      ]
     }
    ],
@@ -13663,7 +13830,8 @@
    ],
    "links": [
     "B07",
-    "B16"
+    "B16",
+    "K68"
    ]
   },
   {
@@ -13717,7 +13885,8 @@
       "Jäger–Probst 2004b 定理8（p.9）は、次のことを示している。$\\omega^\\alpha=\\alpha$ で、理論が $\\mathsf{PA}^\\infty$ と $\\alpha$ 同値であるとする。このとき、長さが $\\alpha$ 以上の原始再帰的な整列順序について、整列性の否定を公理に加えても、順序数は変わらない。",
       "例9（pp.10–11）で、$\\Delta^1_1\\text{-}\\mathsf{CA}$ が挙げられている。",
       "Jäger 1986 定理3.5(b)（p.72）で、$\\mathsf{KPu}^0+\\mathsf{IND}$ と合わせて、値が $\\varphi_{\\varepsilon_0}(0)$ であることが示されている。",
-      "上界の証明は、Tait 1970 定理3 にもある。"
+      "上界の証明は、Tait 1970 定理3 にもある。",
+      "上界は、Jäger–Schütte 1980 §4（pp.33–34）で、選択公理を使わない方法でも証明されている。同論文では、整列性を証明できない最小の順序型で値を測る（p.15）。下界は Feferman 1964 の引用である。"
      ]
     }
    ],
@@ -13733,7 +13902,8 @@
     "BartschiJager2020",
     "JagerProbst2004b",
     "Jager1986",
-    "Tait1970"
+    "Tait1970",
+    "JagerSchutte1980"
    ],
    "links": [
     "B04",
@@ -14282,7 +14452,8 @@
       "帰納法を公理にした $\\Pi^1_1$ 内包公理の体系の順序数が $\\Theta\\Omega_\\omega0$ であることは、Pohlers の学位論文（München、1973年）で証明されたと Pohlers 1975（p.287）にある。",
       "学位論文の本文は確認していない。同じ強さの理論に、$\\beta_1$ モデルの反映を $\\Sigma^1_2$ 文に限った $\\beta_1\\mathrm{Rfn}(\\Sigma^1_2)_0$（Aguilera 他 2026 定理3.7）と、最左の道の原理を有限回ずつ反復した $\\mathsf{ACA}^{+}_0+\\{\\mathrm{It}_n(\\mathsf{ALPP}):n\\in\\omega\\}$（Suzuki–Yokoyama 2025 定理4.21）がある。",
       "Galvin–Prikry 型の定理とも同値である（Simpson 1982b 定理3.4、p.248）。",
-      "Pohlers の学位論文の値が $\\Theta_{\\Omega_\\omega}(0)$ にあたることは、Buchholz–Schütte 1976 p.188 でも確かめられる。$\\mathsf{RCA}_0$ 上で、$\\Sigma^0_1\\land\\Pi^0_1$ 決定性（Heinatsch–Möllerfeld 2007 定理13）、$\\Delta(2\\text{-}\\Sigma^0_1)$ 決定性（Aguilera 2025 定理165）、算術的集合の Ramsey 性（Heinatsch 2007 定理1.2.4）、全ての dilator の Bachmann–Howard 不動点が整礎であること（Freund 2020）と、それぞれ同値である。$\\mathsf{RCA}_0$ に鎖と反鎖の原理を加えた理論の上では、一様な Kruskal の定理とも同値である（Freund 他 2022 定理5.12）。"
+      "Pohlers の学位論文の値が $\\Theta_{\\Omega_\\omega}(0)$ にあたることは、Buchholz–Schütte 1976 p.188 でも確かめられる。$\\mathsf{RCA}_0$ 上で、$\\Sigma^0_1\\land\\Pi^0_1$ 決定性（Heinatsch–Möllerfeld 2007 定理13）、$\\Delta(2\\text{-}\\Sigma^0_1)$ 決定性（Aguilera 2025 定理165）、算術的集合の Ramsey 性（Heinatsch 2007 定理1.2.4）、全ての dilator の Bachmann–Howard 不動点が整礎であること（Freund 2020）と、それぞれ同値である。$\\mathsf{RCA}_0$ に鎖と反鎖の原理を加えた理論の上では、一様な Kruskal の定理とも同値である（Freund 他 2022 定理5.12）。",
+      "弱い式だけを使う Schütte 1977 の体系 $\\mathrm{PA}_{\\omega}$ は、この理論に含まれ、値も同じである。その定理29.10(a)（pp.291–292）が、この理論の下界の証明にもなる。"
      ]
     }
    ],
@@ -14313,11 +14484,13 @@
     "Aguilera2025",
     "FreundEtAl2022",
     "Freund2020",
-    "Heinatsch2007"
+    "Heinatsch2007",
+    "Schutte1977"
    ],
    "links": [
     "B03",
-    "B90"
+    "B90",
+    "K70"
    ]
   },
   {
@@ -14436,6 +14609,13 @@
      ]
     },
     {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の $\\mathrm{PA}$（§27.10、p.268）は、Peano 算術ではなく、弱い式（$\\mathrm{PA}_{\\omega}$ の定義を参照）の内包と全ての式の数学的帰納法を持つ、同じ値の二階算術である。値は $\\theta(\\Omega_\\omega\\cdot\\varepsilon_0)0$ と書かれ、引用である（p.292）。"
+     ]
+    },
+    {
      "label": "参照箇所",
      "formula": false,
      "content": [
@@ -14473,7 +14653,8 @@
    ],
    "links": [
     "B23",
-    "B07"
+    "B07",
+    "K70"
    ]
   },
   {
@@ -14510,6 +14691,13 @@
      "formula": true,
      "content": [
       "$\\forall R\\,(\\mathrm{WO}(R)\\to\\mathrm{TI}(R,\\psi))\\quad(\\psi\\in\\mathrm{Fm}(\\mathcal L_2))$"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の $\\mathrm{GPA}$（§27、pp.252–254）は、弱い式（$\\mathrm{PA}_{\\omega}$ の定義を参照）の内包に加えて、$\\forall X\\,\\psi(X)$ が弱い式ならば、$X$ をどの式の表す集合にも例化できる二階算術である。$\\Pi^1_1$ 内包と、算術的な関係についてのバー帰納法を含み（p.254）、値も同じである。値は $\\theta\\varepsilon_{\\Omega_\\omega+1}0$ と書かれ、引用である（p.292）。同じ理論かどうかは、確かめていない。"
      ]
     },
     {
@@ -14555,7 +14743,8 @@
    ],
    "links": [
     "B25",
-    "B07"
+    "B07",
+    "K70"
    ]
   },
   {
@@ -15028,7 +15217,8 @@
       "通常の $\\omega$ が整列していることは証明できるので、全ての式の数学的帰納法が導ける。",
       "従って、この $\\mathsf{BR}$ を使うなら $\\mathsf{ACA}+\\mathsf{BR}$ も同じ理論になる。",
       "Strahm 2000b 定理22（p.20）は、$\\mathsf{AutPRON}(\\mu)$、$(\\Pi^0_1\\text{-}\\mathsf{CA})+\\mathsf{BR}$、$\\mathsf{RA}_{<\\omega}$ が証明論的に同等で、値は $\\varphi_2(0)$ であると述べている。証明は概略だけが書かれている。",
-      "値は Rathjen 1991b 定理3.5（p.729）にもある。$\\mathsf{ACA}^{+}_0$ と同じ $\\Pi^1_1$ 文を証明するが、$\\Sigma^1_1$ 文については、より弱い。"
+      "値は Rathjen 1991b 定理3.5（p.729）にもある。$\\mathsf{ACA}^{+}_0$ と同じ $\\Pi^1_1$ 文を証明するが、$\\Sigma^1_1$ 文については、より弱い。",
+      "$\\mathsf{RA}_{<\\omega}$ の値の証明は、Schütte 1952 にある。"
      ]
     }
    ],
@@ -15042,10 +15232,12 @@
    "sources": [
     "Heissenbuttel2001",
     "Strahm2000b",
-    "Rathjen1991b"
+    "Rathjen1991b",
+    "Schutte1952"
    ],
    "links": [
-    "B03"
+    "B03",
+    "K69"
    ]
   },
   {
@@ -17462,7 +17654,8 @@
       "整列性を証明できない原始再帰的な順序の順序型の最小値としての値は、Pohlers 1978 の式(VII)（p.162）にある。",
       "早い上界の証明は Pohlers 1975、別証明は Pohlers 1982（p.86）にある。",
       "初等的な順序数系の順序型の上限としても、同じ値が得られる（Setzer 1999 定理3.4、定理3.9）。",
-      "値は Schütte 1977 pp.291–292 の注にも、Pohlers と Buchholz の論文の引用として書かれている。"
+      "値は Schütte 1977 pp.291–292 の注にも、Pohlers と Buchholz の論文の引用として書かれている。",
+      "$\\mathsf{ID}_n$ は、弱い式だけを使う二階算術 $\\mathrm{PA}_{\\omega}$ の部分体系 $\\mathrm{PA}^0_{n+1}$ に埋め込める（Schütte 1977 定理29.8、p.290）。両者の値が同じことは、Pohlers の結果の引用である（p.291）。"
      ]
     }
    ],
@@ -17483,6 +17676,9 @@
     "Pohlers1982",
     "Setzer1999",
     "Schutte1977"
+   ],
+   "links": [
+    "K70"
    ]
   },
   {
@@ -36389,6 +36585,378 @@
    ]
   },
   {
+   "id": "K67",
+   "name": "$\\mathrm{EN}^{*}$ ／ $\\mathrm{EA}^{*}$（証明の長さは自律的） [Schütte]",
+   "field": "二階算術",
+   "text": [
+    "純粋数論と初等的な解析の数学的帰納法を $\\omega$ 規則に替え、証明の長さを、既に到達した順序数までに限った体系である。無限に多くの前提を持つ規則を使うので、普通の形式的な理論ではない。"
+   ],
+   "items": [
+    {
+     "label": "言語",
+     "formula": false,
+     "content": [
+      "$\\mathcal L_{\\rm PR}(X)\\ /\\ \\mathcal L_2$"
+     ]
+    },
+    {
+     "label": "基礎",
+     "formula": false,
+     "content": [
+      "$\\mathsf{PA}(X)$ ／ $\\mathsf{ACA}$（どちらも、数学的帰納法を除く）"
+     ]
+    },
+    {
+     "label": "$\\omega$ 規則（帰納法の代わり）",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\varphi(0)\\quad\\vdash\\varphi(1)\\quad\\vdash\\varphi(2)\\quad\\cdots}{\\vdash\\forall x\\,\\varphi(x)}$"
+     ]
+    },
+    {
+     "label": "算術的内包（$\\mathrm{EA}^{*}$ だけ）",
+     "formula": true,
+     "content": [
+      "$\\exists Y\\,\\forall x\\,(x\\in Y\\leftrightarrow\\varphi(x))\\quad(\\varphi\\in\\mathrm{Ar})$"
+     ]
+    },
+    {
+     "label": "自律的な順序数",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\gamma\\text{ が }S\\text{ で整列性を証明できる順序数ならば、}\\gamma\\text{ は自律的}\\\\&\\delta<\\gamma,\\ \\delta\\text{ が自律的で }S^{*}\\vdash^{\\delta}\\mathrm{TI}(\\gamma)\\text{ ならば、}\\gamma\\text{ も自律的}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "補足",
+     "formula": false,
+     "content": [
+      "$S$ は $\\mathrm{EN}$ か $\\mathrm{EA}$ である。$\\delta$ は順序数の記法で、$S^{*}\\vdash^{\\delta}$ は、長さ $\\delta$ の証明があることを表す。$\\mathrm{TI}(\\gamma)$ は、$\\gamma$ までの超限帰納法である。"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の $\\mathrm{EN}$ は $\\mathsf{PA}(X)$、$\\mathrm{EA}$ は $\\mathsf{ACA}$ にあたる。$\\mathrm{EN}^{*}$ と $\\mathrm{EA}^{*}$ は、帰納法を $\\omega$ 規則に替えたものである。"
+     ]
+    },
+    {
+     "label": "参照箇所",
+     "formula": false,
+     "content": [
+      "Schütte 1977 定理23.6（p.214）、定理23.7（p.215）"
+     ]
+    },
+    {
+     "label": "注",
+     "formula": false,
+     "content": [
+      "体系は Schütte 1977 pp.176–177、自律的な順序数の定義は p.213 と p.215 にある。",
+      "値は、自律的でない最小の順序数として定義されていて、上界と下界がどちらも証明されている。"
+     ]
+    }
+   ],
+   "common": [
+    "ax-4",
+    "ax-5",
+    "ax-6"
+   ],
+   "sources": [
+    "Schutte1977"
+   ],
+   "links": [
+    "A04",
+    "B07"
+   ]
+  },
+  {
+   "id": "K68",
+   "name": "$\\mathrm{DA}^{*}$ ／ $\\mathrm{RA}^{*}$（証明の長さは自律的） [Schütte]",
+   "field": "二階算術",
+   "text": [
+    "$\\mathrm{DA}^{*}$ は、$\\Delta^1_1$ 内包の規則を持つ解析の帰納法を $\\omega$ 規則に替えた体系、$\\mathrm{RA}^{*}$ は、集合変数を順序数の段に分けた分岐解析である。証明の長さと、カットに使う式の階数を、既に到達した順序数までに限る。無限に多くの前提を持つ規則を使うので、普通の形式的な理論ではない。"
+   ],
+   "items": [
+    {
+     "label": "言語",
+     "formula": false,
+     "content": [
+      "$\\mathcal L_2$ ／ 段のある集合変数 $U^{\\alpha},X^{\\beta}$ を持つ算術の言語"
+     ]
+    },
+    {
+     "label": "基礎",
+     "formula": false,
+     "content": [
+      "$\\mathsf{ACA}$（数学的帰納法を除く） ／ 算術の公理"
+     ]
+    },
+    {
+     "label": "$\\omega$ 規則（帰納法の代わり）",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\varphi(0)\\quad\\vdash\\varphi(1)\\quad\\vdash\\varphi(2)\\quad\\cdots}{\\vdash\\forall x\\,\\varphi(x)}$"
+     ]
+    },
+    {
+     "label": "$\\Delta^1_1$ 内包の規則（$\\mathrm{DA}^{*}$ だけ）",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\forall x\\,\\big(\\forall Y\\,\\varphi(x,Y)\\leftrightarrow\\exists Y\\,\\psi(x,Y)\\big)}{\\vdash\\exists X\\,\\forall x\\,\\big(x\\in X\\leftrightarrow\\forall Y\\,\\varphi(x,Y)\\big)}\\quad(\\varphi,\\psi\\in\\mathrm{Ar})$"
+     ]
+    },
+    {
+     "label": "段のある全称量化の規則（$\\mathrm{RA}^{*}$ だけ）",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\varphi(P)\\quad(\\text{段が }\\beta\\text{ より小さい全ての述語 }P)}{\\vdash\\forall X^{\\beta}\\,\\varphi(X^{\\beta})}$"
+     ]
+    },
+    {
+     "label": "段のある例化（$\\mathrm{RA}^{*}$ だけ）",
+     "formula": true,
+     "content": [
+      "$\\forall X^{\\beta}\\,\\varphi(X^{\\beta})\\to\\varphi(P)\\quad(P\\text{ の段は }\\beta\\text{ より小さい})$"
+     ]
+    },
+    {
+     "label": "自律的な順序数（$\\mathrm{DA}^{*}$）",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\gamma\\text{ が }\\mathrm{DA}\\text{ で整列性を証明できる順序数ならば、}\\gamma\\text{ は自律的}\\\\&\\delta<\\gamma,\\ \\delta\\text{ が自律的で }\\mathrm{DA}^{*}\\vdash^{\\delta}\\mathrm{TI}(\\gamma)\\text{ ならば、}\\gamma\\text{ も自律的}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "自律的な順序数（$\\mathrm{RA}^{*}$）",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\gamma<\\omega^2\\text{ ならば、}\\gamma\\text{ は自律的}\\\\&\\alpha,\\rho<\\gamma\\text{ が自律的で }\\mathrm{RA}^{*}\\vdash^{\\alpha}_{\\rho}\\mathrm{TI}^{1}(\\gamma)\\text{ ならば、}\\gamma\\text{ も自律的}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "補足",
+     "formula": false,
+     "content": [
+      "$\\delta$ は順序数の記法で、$\\mathrm{DA}^{*}\\vdash^{\\delta}$ は、長さ $\\delta$ の証明があることを表す。$\\mathrm{TI}(\\gamma)$ は、$\\gamma$ までの超限帰納法である。$\\mathrm{RA}^{*}\\vdash^{\\alpha}_{\\rho}$ は、長さが $\\alpha$ で、カットの階数が $\\rho$ より小さい証明があることを表す。段が $\\sigma$ の式の階数は、$\\omega\\cdot\\sigma$ 以上 $\\omega\\cdot\\sigma+\\omega$ 未満である。$\\mathrm{TI}^{1}(\\gamma)$ は、段が1の束縛変数で書いた超限帰納法である。"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の $\\mathrm{DA}$ は $\\Delta^1_1\\text{-}\\mathsf{CR}$ にあたる。$\\mathrm{DA}^{*}$ は、その帰納法を $\\omega$ 規則に替えたものである。"
+     ]
+    },
+    {
+     "label": "参照箇所",
+     "formula": false,
+     "content": [
+      "Schütte 1977 定理23.8（p.216）、定理23.9（p.218）"
+     ]
+    },
+    {
+     "label": "注",
+     "formula": false,
+     "content": [
+      "体系は Schütte 1977 pp.168–176、pp.197–200、自律的な順序数の定義は p.215 と p.217 にある。",
+      "値は、自律的でない最小の順序数として定義されていて、上界と下界がどちらも証明されている。",
+      "$\\mathrm{RA}^{*}$ については、整列順序の取り方を変えても上限が $\\Gamma_0$ を超えないことが p.220 にある。同じ頁で、$\\Gamma_0$ は、可述的に証明できる整列順序の順序型の限界とされている。"
+     ]
+    }
+   ],
+   "common": [
+    "ax-4",
+    "ax-5",
+    "ax-6"
+   ],
+   "sources": [
+    "Schutte1977"
+   ],
+   "links": [
+    "B07",
+    "B15"
+   ]
+  },
+  {
+   "id": "K69",
+   "name": "$\\mathsf{RA}_{<\\omega}$ [Schütte]",
+   "field": "二階算術",
+   "text": [
+    "集合変数を有限の段に分け、段が $k$ の集合についての量化を使って定義した集合には、より上の段を与える分岐解析である。全ての式の数学的帰納法を持つ。"
+   ],
+   "items": [
+    {
+     "label": "言語",
+     "formula": false,
+     "content": [
+      "段（正の自然数）のある集合変数を持つ算術の言語"
+     ]
+    },
+    {
+     "label": "基礎",
+     "formula": false,
+     "content": [
+      "算術の公理"
+     ]
+    },
+    {
+     "label": "段の付いた内包",
+     "formula": true,
+     "content": [
+      "$\\forall X^{k}\\,\\varphi(X^{k})\\to\\varphi(\\{x:\\psi(x)\\})\\quad(\\psi\\text{ の段は }k\\text{ 以下})$"
+     ]
+    },
+    {
+     "label": "式の段",
+     "formula": true,
+     "content": [
+      "$\\mathrm{rk}(\\psi)=\\max\\big(\\{k:X^{k}\\text{ が }\\psi\\text{ に自由に現れる}\\}\\cup\\{k+1:X^{k}\\text{ が }\\psi\\text{ に束縛されて現れる}\\}\\big)$"
+     ]
+    },
+    {
+     "label": "全ての式の数学的帰納法",
+     "formula": true,
+     "content": [
+      "$\\varphi(0)\\land\\forall n\\,(\\varphi(n)\\to \\varphi(n+1))\\to\\forall n\\,\\varphi(n)$"
+     ]
+    },
+    {
+     "label": "補足",
+     "formula": false,
+     "content": [
+      "束縛された変数 $X^k$ を使って定義した集合の段は、$k+1$ 以上になる。集合変数が現れない式は、どの $k$ についても $\\psi$ に使える。"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1952 では、体系を「分岐解析」（verzweigte Analysis）と呼ぶ。$\\mathsf{RA}_{<\\omega}$ という名前は Strahm 2000b による。"
+     ]
+    },
+    {
+     "label": "参照箇所",
+     "formula": false,
+     "content": [
+      "Schütte 1952 §3、§4（pp.128–134）、Strahm 2000b 定理22（p.20）"
+     ]
+    },
+    {
+     "label": "注",
+     "formula": false,
+     "content": [
+      "体系は Schütte 1952 pp.124–126 にある。値は「最初の臨界 $\\varepsilon$ 数」と書かれている。臨界 $\\varepsilon$ 数は、$\\varepsilon_\\eta=\\eta$ となる順序数 $\\eta$ のことである。",
+      "カット除去（p.131）と下界（Satz C、p.133）は、$\\omega$ 規則を使う体系で証明されている。有限の証明の体系についての結果は、その帰結として pp.133–134 に書かれている。",
+      "$\\alpha$ までの超限帰納法を加えると、限界は $\\alpha$ の次の臨界 $\\varepsilon$ 数になる。",
+      "$\\mathsf{ACA}_{0}+\\mathsf{BR}$ と証明論的に同等であることが、Strahm 2000b 定理22 に、証明の概略とともに書かれている。"
+     ]
+    }
+   ],
+   "common": [
+    "ax-4",
+    "ax-5",
+    "ax-6"
+   ],
+   "sources": [
+    "Schutte1952",
+    "Strahm2000b"
+   ],
+   "links": [
+    "B32"
+   ]
+  },
+  {
+   "id": "K70",
+   "name": "$\\mathrm{PA}_{\\omega}$ [Schütte]",
+   "field": "二階算術",
+   "text": [
+    "集合の量化を含む式を作った後で、その中の自由な集合変数を量化しない、という制限を付けた式（弱い式）だけを使う二階算術である。$\\Pi^1_1$ 式と、それを入れ子にした式が弱い式になる。"
+   ],
+   "items": [
+    {
+     "label": "言語",
+     "formula": false,
+     "content": [
+      "$\\mathcal L_2$ の弱い式"
+     ]
+    },
+    {
+     "label": "基礎",
+     "formula": false,
+     "content": [
+      "算術の公理"
+     ]
+    },
+    {
+     "label": "量化子の中の変数 $\\mathrm{Pr}(\\varphi)$",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\mathrm{Pr}(\\varphi)=\\varnothing\\quad(\\varphi\\text{ は原子式}),\\qquad\\mathrm{Pr}(\\varphi\\to\\psi)=\\mathrm{Pr}(\\varphi)\\cup\\mathrm{Pr}(\\psi)\\\\&\\mathrm{Pr}(\\forall x\\,\\varphi)=\\mathrm{Pr}(\\varphi),\\qquad\\mathrm{Pr}(\\forall X\\,\\varphi)=\\{U:U\\text{ は }\\forall X\\,\\varphi\\text{ に自由に現れる}\\}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "弱い式",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\text{原子式は弱い。}\\varphi,\\psi\\text{ が弱ければ }\\varphi\\to\\psi,\\ \\forall x\\,\\varphi\\text{ も弱い}\\\\&\\varphi(U)\\text{ が弱く }U\\notin\\mathrm{Pr}(\\varphi(U))\\text{ ならば、}\\forall X\\,\\varphi(X)\\text{ も弱い}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "弱い式の内包",
+     "formula": true,
+     "content": [
+      "$\\exists X\\,\\forall x\\,(x\\in X\\leftrightarrow\\varphi(x))\\quad(\\varphi\\text{ は弱い式})$"
+     ]
+    },
+    {
+     "label": "弱い式の数学的帰納法",
+     "formula": true,
+     "content": [
+      "$\\varphi(0)\\land\\forall n\\,(\\varphi(n)\\to \\varphi(n+1))\\to\\forall n\\,\\varphi(n)\\quad(\\varphi\\text{ は弱い式})$"
+     ]
+    },
+    {
+     "label": "補足",
+     "formula": false,
+     "content": [
+      "$X,U$ は集合変数、$x$ は数の変数である。算術の公理には、計算可能な関数と決定可能な述語についての、正しい原子式が全て含まれる。弱くない式は、証明に現れない。Schütte 1977 では、内包を、$\\forall X$ から弱い式の表す集合への例化として与えている。"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Schütte 1977 の $\\mathrm{PA}_{\\nu}$ は、弱い式の階数を $\\nu$ 未満に限った体系の名前で、$\\nu=\\omega$ のときに全ての弱い式を使える。Peano 算術とは関係がない。弱い式は、Takeuti が isolated と呼んだ式である。"
+     ]
+    },
+    {
+     "label": "参照箇所",
+     "formula": false,
+     "content": [
+      "Schütte 1977 定理29.10（pp.291–292）"
+     ]
+    },
+    {
+     "label": "注",
+     "formula": false,
+     "content": [
+      "弱い式の定義は Schütte 1977 p.252、体系は p.289 にある。",
+      "定理29.10 は、値より小さい各順序数までの超限帰納法を証明できることと、値までの超限帰納法で無矛盾性を証明できることを示す。原典では値を $\\theta\\Omega_\\omega0$ と書く。",
+      "集合変数を $\\forall X$ の中に自由に残さない体系 $\\mathrm{PA}^0_\\omega$ でも、同じ順序数までの超限帰納法を証明できる。"
+     ]
+    }
+   ],
+   "common": [
+    "ax-4",
+    "ax-5",
+    "ax-6"
+   ],
+   "sources": [
+    "Schutte1977"
+   ]
+  },
+  {
    "id": "N60",
    "name": "$\\mathsf{RCA}_0+(\\nu\\text{-}\\Sigma^0_1)\\text{-}\\mathsf{Det}$（$\\nu\\ge2$） ／ $\\mathsf{RCA}_0+\\Delta(\\omega\\text{-}\\Sigma^0_1)\\text{-}\\mathsf{Det}$",
    "field": "二階算術",
@@ -42319,6 +42887,19 @@
    "url": "https://arxiv.org/pdf/2202.03476v3"
   },
   {
+   "key": "JagerSchutte1980",
+   "label": "Jäger–Schütte 1980",
+   "authors": [
+    "Gerhard Jäger",
+    "Kurt Schütte"
+   ],
+   "title": "Eine syntaktische Abgrenzung der (Δ¹₁-CA)-Analysis",
+   "type": "journal",
+   "container": "Bayerische Akademie der Wissenschaften, Sitzungsberichte",
+   "year": 1980,
+   "url": "https://publikationen.badw.de/en/003392353/003392353.pdf"
+  },
+  {
    "key": "JagerSteila2018",
    "label": "Jäger–Steila 2018",
    "authors": [
@@ -43693,6 +44274,34 @@
    "container": "The Legacy of Kurt Schütte",
    "year": 2020,
    "url": "https://doi.org/10.1007/978-3-030-49424-7"
+  },
+  {
+   "key": "Schutte1951",
+   "label": "Schütte 1951",
+   "authors": [
+    "Kurt Schütte"
+   ],
+   "title": "Beweistheoretische Erfassung der unendlichen Induktion in der Zahlentheorie",
+   "type": "journal",
+   "container": "Mathematische Annalen 122",
+   "volume": "122",
+   "pages": "369–389",
+   "year": 1951,
+   "url": "https://eudml.org/doc/160227"
+  },
+  {
+   "key": "Schutte1952",
+   "label": "Schütte 1952",
+   "authors": [
+    "Kurt Schütte"
+   ],
+   "title": "Beweistheoretische Untersuchung der verzweigten Analysis",
+   "type": "journal",
+   "container": "Mathematische Annalen 124",
+   "volume": "124",
+   "pages": "123–147",
+   "year": 1952,
+   "url": "https://eudml.org/doc/160263"
   },
   {
    "key": "Schutte1977",
