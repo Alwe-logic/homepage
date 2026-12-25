@@ -136,16 +136,6 @@
    "class": "可述的"
   },
   {
-   "id": "ak",
-   "tex": "$a_{k}$",
-   "class": "可述的"
-  },
-  {
-   "id": "ak-plus-1",
-   "tex": "$a_{k+1}$",
-   "class": "可述的"
-  },
-  {
    "id": "gamma0",
    "tex": "$\\Gamma_{0}$",
    "names": [
@@ -1880,6 +1870,37 @@
    ]
   },
   {
+   "id": "r-D19-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-D19-1",
+   "theory": "$\\mathsf{KPu}^0+(\\mathcal U_n)$、$n\\ge1$",
+   "value": "$\\varepsilon_{0}$",
+   "ordinal": "epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "集合論",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "locator": "定義の注"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-B03-1"
+    ]
+   },
+   "definitions": [
+    "D19"
+   ],
+   "sources": [
+    "Jager1984a",
+    "Jager1980",
+    "Jager1986"
+   ],
+   "note": "Jäger 1984a の値 $a_n$ は、算術の文の強さに当たる（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）"
+  },
+  {
    "id": "r-E39-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-E39-1",
    "theory": "$\\mathsf{KPu}^{r}$、$\\mathsf{KPu}^{0}$、$\\mathsf{sKPu}^{r}_{2}{\\upharpoonright}$",
@@ -2210,6 +2231,64 @@
     "FefermanStrahm2010"
    ],
    "note": "$\\mathsf{PA}$ と証明論的に同等であることから導いた。整列性は、無限下降列がないことの証明で測る（Feferman–Strahm 2010 系15、定理21）"
+  },
+  {
+   "id": "r-I40-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I40-1",
+   "theory": "$\\mathsf{UTN}_k$",
+   "value": "$\\varepsilon_{0}$",
+   "ordinal": "epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "locator": "定義の注"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-B03-1"
+    ]
+   },
+   "definitions": [
+    "I40"
+   ],
+   "sources": [
+    "MarzettaStrahm1998"
+   ],
+   "note": "Marzetta–Strahm 1998 の値 $a_k$ は、算術の文の強さに当たる（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）"
+  },
+  {
+   "id": "r-I40-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I40-2",
+   "theory": "$\\mathsf{UTN}_k+(\\mu)$",
+   "value": "$\\varepsilon_{0}$",
+   "ordinal": "epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "locator": "定義の注"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-B03-1"
+    ]
+   },
+   "definitions": [
+    "I40"
+   ],
+   "sources": [
+    "MarzettaStrahm1998"
+   ],
+   "note": "Marzetta–Strahm 1998 の値 $a_{k+1}$ は、算術の文の強さに当たる。$a_k$ は $\\mathsf{UTN}_k$ の行と同じ"
   },
   {
    "id": "r-K05-1",
@@ -3681,6 +3760,37 @@
    ]
   },
   {
+   "id": "r-D19-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-D19-2",
+   "theory": "$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$、$n\\ge1$",
+   "value": "$\\varphi_{\\varepsilon_{0}}(0)$",
+   "ordinal": "phi-epsilon00",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "集合論",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "locator": "定義の注"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-D20-1"
+    ]
+   },
+   "definitions": [
+    "D19"
+   ],
+   "sources": [
+    "Jager1984a",
+    "Jager1980",
+    "Jager1986"
+   ],
+   "note": "Jäger 1984a の値 $a_n$ は、算術の文の強さに当たる（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）"
+  },
+  {
    "id": "r-I85-4",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I85-4",
    "theory": "$\\mathsf{EM}_0+\\mathsf{Join}$",
@@ -4111,38 +4221,6 @@
    "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする。$n=1$ のときの値は $\\varphi_{\\varepsilon_0}(0)$"
   },
   {
-   "id": "r-D19-1",
-   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-D19-1",
-   "theory": "$\\mathsf{KPu}^0+(\\mathcal U_n)$、$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$、$n\\ge1$",
-   "value": "$a_{n}$",
-   "ordinal": "an",
-   "kind": "exact",
-   "basis": "定理",
-   "field": "集合論",
-   "measure": "その文献の定義によるもの",
-   "wo": "unknown",
-   "woReason": "未確認。値の証明は、算術の文が $\\widehat{\\mathsf{ID}}_n$ と一致することによる。許容集合の列は、任意の集合を含むとは限らないので、全ての集合についての超限帰納法で測っても同じ値になるかは、確かめていない。",
-   "upper": {
-    "status": "proof",
-    "source": "Jager1986",
-    "locator": "定理4.4"
-   },
-   "lower": {
-    "status": "cited",
-    "source": "Jager1986",
-    "locator": "埋め込みと Feferman の結果の引用"
-   },
-   "definitions": [
-    "D19"
-   ],
-   "sources": [
-    "Jager1984a",
-    "Jager1980",
-    "Jager1986"
-   ],
-   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする。WO と一致するかは確かめていない"
-  },
-  {
    "id": "r-E37-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-E37-1",
    "theory": "$\\mathsf{KP}^{0}_{n}$",
@@ -4164,78 +4242,6 @@
     "Pohlers2009"
    ],
    "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする"
-  },
-  {
-   "id": "r-I40-1",
-   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I40-1",
-   "theory": "$\\mathsf{UTN}_k$",
-   "value": "$a_{k}$",
-   "ordinal": "ak",
-   "kind": "exact",
-   "basis": "定理",
-   "field": "明示数学",
-   "measure": "文献に、尺度の定義がない",
-   "wo": "unknown",
-   "woReason": "未確認。Marzetta–Strahm 1998 は $\\widehat{\\mathsf{ID}}_k$ との同等を示している。宇宙は $k$ 個だけで、任意の型を含むとは限らないので、全ての型についての超限帰納法で測っても同じ値になるかは、確かめていない。",
-   "upper": {
-    "status": "derived",
-    "source": "MarzettaStrahm1998",
-    "locator": "定理29",
-    "via": [
-     "r-C01-1"
-    ]
-   },
-   "lower": {
-    "status": "derived",
-    "source": "MarzettaStrahm1998",
-    "locator": "定理29",
-    "via": [
-     "r-C01-1"
-    ]
-   },
-   "definitions": [
-    "I40"
-   ],
-   "sources": [
-    "MarzettaStrahm1998"
-   ],
-   "note": "$a_0=\\varepsilon_0,\\ a_{n+1}=\\varphi_{a_n}(0)$ とする。WO と一致するかは確かめていない"
-  },
-  {
-   "id": "r-I40-2",
-   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I40-2",
-   "theory": "$\\mathsf{UTN}_k+(\\mu)$",
-   "value": "$a_{k+1}$",
-   "ordinal": "ak-plus-1",
-   "kind": "exact",
-   "basis": "定理",
-   "field": "明示数学",
-   "measure": "文献に、尺度の定義がない",
-   "wo": "unknown",
-   "woReason": "未確認。Marzetta–Strahm 1998 は $\\widehat{\\mathsf{ID}}_{k+1}$ との同等を示している。宇宙は $k$ 個だけで、任意の型を含むとは限らないので、全ての型についての超限帰納法で測っても同じ値になるかは、確かめていない。",
-   "upper": {
-    "status": "derived",
-    "source": "MarzettaStrahm1998",
-    "locator": "定理29",
-    "via": [
-     "r-C01-1"
-    ]
-   },
-   "lower": {
-    "status": "derived",
-    "source": "MarzettaStrahm1998",
-    "locator": "定理29",
-    "via": [
-     "r-C01-1"
-    ]
-   },
-   "definitions": [
-    "I40"
-   ],
-   "sources": [
-    "MarzettaStrahm1998"
-   ],
-   "note": "$a_n$ は $\\mathsf{UTN}_k$ の行と同じ。WO と一致するかは確かめていない"
   },
   {
    "id": "r-B11-1",
@@ -25640,7 +25646,7 @@
      "formula": false,
      "content": [
       "$\\mathsf{UTN}_k$ は $\\widehat{\\mathsf{ID}}_k$ と、$\\mathsf{UTN}_k+(\\mu)$ は $\\widehat{\\mathsf{ID}}_{k+1}$ と証明論的に同等である。出典の $\\gamma_0=\\varepsilon_0$、$\\gamma_{n+1}=\\varphi\\gamma_n0$ は、この一覧の $a_n$ と同じ数列である。",
-      "宇宙は、任意の型を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この理論の WO の値は確かめていない。"
+      "宇宙は、任意の型を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この二つの理論でも、全ての型についての超限帰納法で測った WO の値は $\\varepsilon_0$ である。下界は $\\mathsf{ACA}_0$ を含むことによる。上界は、この一覧で導いた。適用の構造と宇宙を固定し、自由な型 $X$ を加えた再帰的飽和なモデルの上に、型の名前を有限の段だけ作る。$\\mu$ は、演算として与えられた集合にだけ使えて、任意の型には使えないので、$\\mu$ を加えても値は上がらない。"
      ]
     }
    ],
@@ -29854,9 +29860,9 @@
      "content": [
       "Jäger 1984a 主定理(a)（p.878）。$n$ 段の不動点理論 $\\widehat{\\mathsf{ID}}_n$ と、同じ算術の文を証明する。",
       "順序数は、原始再帰的な整列順序に沿う、全ての集合についての超限帰納法で定義されている（p.868）。$\\mathsf{KPu}^0+\\mathsf{IND}$ の値 $\\varphi_{\\varepsilon_0}(0)$ は、Jäger 1980 主定理2（p.63）にある $\\mathsf{KPN}$ の値と同じである。$\\mathsf{KPN}$ は、正則性の公理を集合に限り、全ての式の数学的帰納法を認める許容集合論である。",
-      "上界の証明は Jäger 1986 定理4.4（p.89）にもある。",
-      "下界は、$\\widehat{\\mathsf{ID}}_n$ の埋め込みと、Feferman の結果の引用による。",
-      "値の証明は、算術の文についての比較による。許容集合の列 $d_0,\\ldots,d_{n-1}$ は、任意の集合を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この理論の WO の値は確かめていない。$\\mathsf{KPu}^0+\\mathsf{IND}$（$n=1$ のときの右の理論）の値は、WO の値である。"
+      "算術の文の強さに当たる$a_n$の上界の証明は、Jäger 1986 定理4.4（p.89）にもある。",
+      "$a_n$の下界は、$\\widehat{\\mathsf{ID}}_n$ の埋め込みと、Feferman の結果の引用による。",
+      "値の証明は、算術の文についての比較による。許容集合の列 $d_0,\\ldots,d_{n-1}$ は、任意の集合を含むとは限らない。$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ では、同じ事情で WO の値が小さくなる。この理論でも、右の理論で $n=1$ の場合を除いて、WO の値は $a_n$ より小さい。$\\mathsf{KPu}^0+(\\mathcal U_n)$ の値は $\\varepsilon_0$、$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$ の値は $\\varphi_{\\varepsilon_0}(0)$ である。下界は、$\\mathsf{ACA}_0$ や $\\mathsf{KPu}^0+\\mathsf{IND}$ を含むことによる。上界は、この一覧で導いた。左の理論では、許容集合の列を固定した構造に自由な集合 $X$ を加え、その再帰的飽和なモデルの上に、有限の高さの集合を作る。右の理論では、カットを部分的に除去してから、段の付いた集合で解釈する。どちらでも、許容集合の列が $X$ によらないことを使う。"
      ]
     }
    ],
