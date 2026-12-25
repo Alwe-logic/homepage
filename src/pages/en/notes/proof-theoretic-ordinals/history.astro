@@ -1,4 +1,8 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalHistory from '../../../../components/OrdinalHistory.astro';
 ---
-<DraftLayout title="Changes to the proof-theoretic ordinals" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Change history of the proof-theoretic ordinals" description="The main changes to the list of proof-theoretic ordinals and its related pages." wide>
+  <OrdinalEnglish><OrdinalHistory /></OrdinalEnglish>
+</BaseLayout>

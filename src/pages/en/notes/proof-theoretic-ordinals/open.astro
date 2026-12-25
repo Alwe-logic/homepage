@@ -1,4 +1,8 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalOpen from '../../../../components/OrdinalOpen.astro';
 ---
-<DraftLayout title="Open and unverified proof-theoretic ordinals" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Open and unconfirmed values" description="Values and bounds in the list that are open or have not been confirmed." wide>
+  <OrdinalEnglish><OrdinalOpen /></OrdinalEnglish>
+</BaseLayout>

@@ -1,4 +1,15 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalRelations from '../../../../components/OrdinalRelations.astro';
 ---
-<DraftLayout title="Relations between theories and a timeline" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Relations between theories and timeline" description="Equivalences, conservative extensions and interpretations between theories, and the references by year." wide>
+  <OrdinalEnglish><OrdinalRelations /></OrdinalEnglish>
+<script>
+import katex from 'katex';
+import data from '../../../../content-parts/ordinal-relations/data.json?en';
+import { initOrdinalRelations } from '../../../../content-parts/ordinal-relations/ordinal-relations.js';
+
+initOrdinalRelations(katex, data, document.querySelector<HTMLElement>('.ordinal-relations')?.dataset.list);
+</script>
+</BaseLayout>

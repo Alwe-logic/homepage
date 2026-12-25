@@ -1,4 +1,15 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalNotations from '../../../../components/OrdinalNotations.astro';
 ---
-<DraftLayout title="Ordinal notations and measures" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Ordinal notations and measures" description="Definitions of ordinal notations, their correspondence, and the measures of proof-theoretic strength used in the list." wide>
+  <OrdinalEnglish words={{ 記法: 'Notations', 尺度: 'Measures' }}><OrdinalNotations /></OrdinalEnglish>
+<script>
+import katex from 'katex';
+import data from '../../../../content-parts/ordinal-notations/data.json?en';
+import { initOrdinalNotations } from '../../../../content-parts/ordinal-notations/ordinal-notations.js';
+
+initOrdinalNotations(katex, data, document.querySelector<HTMLElement>('.ordinal-notations')?.dataset.list);
+</script>
+</BaseLayout>

@@ -1,0 +1,38 @@
+---
+// 日本語のページの部品を中に入れると、対訳表で英語にして出す。訳の足りない文があると、build が止まる
+import fs from 'node:fs';
+import katex from 'katex';
+import { createTranslator } from '../content-parts/ordinal-en/translate.js';
+import { UI } from '../content-parts/ordinal-en/ui.js';
+import dictionary from '../content-parts/ordinal-en/dictionary.json';
+
+// words は、このページだけの訳
+interface Props { words?: Record<string, string> }
+const { words: own = {} } = Astro.props;
+const translator = createTranslator({ ...dictionary, sentences: { ...dictionary.sentences, ...own } }, { katex });
+const html = translator.html(await Astro.slots.render('default'));
+translator.check(Astro.url.pathname);
+
+// JavaScript が出す言葉も、ui.js の表にあるかを確かめる
+for (const name of ['note', 'search', 'compare', 'relations', 'notations']) {
+  const code = fs.readFileSync(`src/content-parts/ordinal-${name}/ordinal-${name}.js`, 'utf8').replace(/(^|\s)\/\/.*$/gm, '').replace(/\/\*.*?\*\//gs, '');
+  const words = [...code.matchAll(/ui\('([^']*)'/g)].map((m) => m[1].replaceAll('\\\\', '\\')).filter((w) => UI[w] == null);
+  const bare = [...code.matchAll(/(ui\()?(['`])((?:(?!\2)[^\n])*)\2/g)].filter((m) => !m[1] && /[\u3040-\u30ff\u3400-\u9fff]/.test(m[3])).map((m) => m[3]);
+  if (words.length || bare.length) throw new Error(`ordinal-${name}.js: 英語の表示がない言葉があります。ui() で囲み、ordinal-en/ui.js に足してください\n${[...words, ...bare].join('\n')}`);
+}
+---
+<Fragment set:html={html} />
+<style is:global>
+/* 英語は日本語より言葉が長いので、欄の幅と字間を変える */
+:lang(en) :is(.ordinal-note, .ordinal-search, .ordinal-data, .ordinal-history) h1 { letter-spacing: .04em; line-height: 1.5; }
+:lang(en) :is(.ordinal-note, .ordinal-search, .ordinal-data, .ordinal-history) h2 { letter-spacing: .03em; }
+:lang(en) .ordinal-note .mk { width: 78px; }
+:lang(en) .ordinal-note .th { grid-template-columns: minmax(0, 1fr) 170px 78px; }
+:lang(en) .ordinal-note .hd > div { grid-template-columns: minmax(0, 1fr) 170px 78px; }
+@container (min-width: 1000px) { :lang(en) .ordinal-note .th, :lang(en) .ordinal-note .hd > div { grid-template-columns: minmax(0, 1fr) 340px 78px; } }
+:lang(en) .ordinal-search thead th { white-space: normal; }
+:lang(en) .ordinal-search td.k { white-space: normal; }
+:lang(en) .ordinal-search #lit summary { grid-template-columns: minmax(0, 1fr) 9em 6em; }
+@media (max-width: 760px) { :lang(en) .ordinal-note .th { grid-template-columns: minmax(0, 1fr) auto; } :lang(en) .ordinal-note .mk { width: auto; } }
+@media (max-width: 640px) { :lang(en) .ordinal-search dl:not(.terms) { grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr); } :lang(en) .ordinal-search #lit summary { grid-template-columns: minmax(0, 1fr) auto; } }
+</style>

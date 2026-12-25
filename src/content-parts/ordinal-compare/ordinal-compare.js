@@ -1,12 +1,13 @@
 // 証明論的順序数の比較のページ。理論の比較と、公理と強さの二つの画面を切り替える。katex、データ、検索のページの URL を渡して呼ぶ
+import { ui } from '../ordinal-en/ui.js';
 import { hit, norm, words } from '../ordinal-search/norm.js';
 
-const KIND = { exact: '等号', lower: '下界だけ', upper: '上界だけ', bounds: '上界と下界', conjecture: '予想' };
-const BASIS = { proof: '証明がある', sketch: '証明の概略', cited: '引用', derived: '他の結果から導出', stated: '記載だけ' };
-const RELATION = { 'equivalent-theories': '同値な理論', conservation: '保存拡大', 'equivalent-principles': '同値な原理', strength: '強さ' };
+const KIND = { exact: ui('等号'), lower: ui('下界だけ'), upper: ui('上界だけ'), bounds: ui('上界と下界'), conjecture: ui('予想') };
+const BASIS = { proof: ui('証明がある'), sketch: ui('証明の概略'), cited: ui('引用'), derived: ui('他の結果から導出'), stated: ui('記載だけ') };
+const RELATION = { 'equivalent-theories': ui('同値な理論'), conservation: ui('保存拡大'), 'equivalent-principles': ui('同値な原理'), strength: ui('強さ') };
 const MAX = 4;
 // 名前だけでは何の公理か分からないものは、分類の名前を付けて書く
-const NAMED = { induction: '数学的帰納法', 'set-n': '数学的帰納法', 'set-f': '$\\in$ 帰納法', 'em-n': '数学的帰納法', 'id-n': '数学的帰納法', 'id-min': '最小性', 'id-it': '反復', 't-n': '帰納法' };
+const NAMED = { induction: ui('数学的帰納法'), 'set-n': ui('数学的帰納法'), 'set-f': ui('$\\in$ 帰納法'), 'em-n': ui('数学的帰納法'), 'id-n': ui('数学的帰納法'), 'id-min': ui('最小性'), 'id-it': ui('反復'), 't-n': ui('帰納法') };
 // 組の比較に出さない公理: 言語の選び方だけの違いと、相手の公理から出るもの
 const BASE = ['ca-arith', 'n-from', 's-base-omega', 's-base-atom'];
 const hidden = (id, other) => BASE.includes(id) || (id === 'n-full' && other.includes('f-full')) || (id === 'in-full' && other.includes('ir-acc'));
@@ -33,7 +34,7 @@ export function initOrdinalCompare(katex, data, searchUrl) {
   const T = by(data.theories), A = by(data.axioms), G = by(data.groups), F = data.references;
   const resultOf = (id) => data.results[T[id].result];
   const value = (id) => el('span', 'val', tx(T[id].value || resultOf(id).value));
-  const fullName = (id) => (NAMED[A[id].category] ? `${NAMED[A[id].category]}（${A[id].name}）` : A[id].name);
+  const fullName = (id) => (NAMED[A[id].category] ? ui('{1}（{2}）', NAMED[A[id].category], A[id].name) : A[id].name);
   const source = (id, loc) => el('span', '', F[id].url ? link(F[id].url, F[id].label) : F[id].label, loc ? ` ${loc}` : '');
   const has = (id, axiom) => T[id].axioms.includes(axiom);
 
@@ -48,14 +49,14 @@ export function initOrdinalCompare(katex, data, searchUrl) {
   const showAxiom = (id) => {
     const a = A[id], users = el('ul');
     for (const t of data.theories) if (has(t.id, id)) users.append(el('li', '', button('th', () => showTheory(t.id), tx(t.name))));
-    show(fullName(id), el('div', 'f', tx(`$${a.formula}$`, true)), ...(a.condition ? [el('p', '', tx(`$${a.condition}$`))] : []), ...(a.note ? [el('p', '', tx(a.note))] : []), dl([['この公理を置く理論', users]]));
+    show(fullName(id), el('div', 'f', tx(`$${a.formula}$`, true)), ...(a.condition ? [el('p', '', tx(`$${a.condition}$`))] : []), ...(a.note ? [el('p', '', tx(a.note))] : []), dl([[ui('この公理を置く理論'), users]]));
   };
-  const bound = (b) => (b ? el('span', '', BASIS[b.status], b.source || b.locator ? '　' : '', b.source ? source(b.source, b.locator) : b.locator) : '');
+  const bound = (b) => (b ? el('span', '', BASIS[b.status], b.source || b.locator ? ui('　') : '', b.source ? source(b.source, b.locator) : b.locator) : '');
   const showTheory = (id) => {
     const t = T[id], r = resultOf(id), src = el('ul'), axioms = el('div'), row = link(`${searchUrl}#${t.result}`, tx(r.name));
     for (const k of r.sources) src.append(el('li', '', source(k)));
     for (const a of t.axioms) axioms.append(button('ax', () => showAxiom(a), tx(fullName(a))));
-    show(t.name, dl([['順序数', value(id)], ['結果の種類', KIND[r.kind]], ['上界', bound(t.upper)], ['下界', bound(t.lower)], ['公理', axioms], ['補足', t.remark ? tx(t.remark) : ''], ['一覧の結果', row], ['出典', src], ['注', r.note ? tx(r.note) : '']]));
+    show(t.name, dl([[ui('順序数'), value(id)], [ui('結果の種類'), KIND[r.kind]], [ui('上界'), bound(t.upper)], [ui('下界'), bound(t.lower)], [ui('公理'), axioms], [ui('補足'), t.remark ? tx(t.remark) : ''], [ui('一覧の結果'), row], [ui('出典'), src], [ui('注'), r.note ? tx(r.note) : '']]));
   };
 
   // 理論の比較
@@ -78,7 +79,7 @@ export function initOrdinalCompare(katex, data, searchUrl) {
     const row = (name, cells) => { const h = el('th', '', name); h.scope = 'row'; body.append(el('tr', '', h, ...cells.map((c) => el('td', '', c)))); };
     for (const id of ids) { const h = el('th', '', button('th', () => showTheory(id), tx(T[id].name))); h.scope = 'col'; head.append(h); }
     const differs = (a) => ids.some((id) => !has(id, a));
-    if (ids.length) row('順序数', ids.map(value));
+    if (ids.length) row(ui('順序数'), ids.map(value));
     for (const c of G[group].categories) {
       const own = (id) => T[id].axioms.filter((a) => A[a].category === c), all = new Set(ids.flatMap(own));
       if (!all.size || (only && ![...all].some(differs))) continue;
@@ -90,8 +91,8 @@ export function initOrdinalCompare(katex, data, searchUrl) {
     $('cmp').replaceChildren(el('thead', '', head), body);
     $('cmpbox').hidden = !ids.length;
     const results = new Set(ids.map((id) => T[id].result)), related = data.relations.filter((r) => results.has(r.a) && results.has(r.b));
-    $('rel').replaceChildren(...(related.length ? [el('h3', '', '理論の関係'), el('ul', 'rel', ...related.map((r) => el('li', '',
-      el('span', '', tx(r.left), ' と ', tx(r.right)), el('span', 'm', RELATION[r.type]), r.scope ? el('span', 'm', tx(r.scope)) : null, ...r.sources.map((k) => el('span', 'm', source(k))))))] : []));
+    $('rel').replaceChildren(...(related.length ? [el('h3', '', ui('理論の関係')), el('ul', 'rel', ...related.map((r) => el('li', '',
+      el('span', '', tx(r.left), ui(' と '), tx(r.right)), el('span', 'm', RELATION[r.type]), r.scope ? el('span', 'm', tx(r.scope)) : null, ...r.sources.map((k) => el('span', 'm', source(k))))))] : []));
   };
 
   // 公理と強さ
@@ -108,9 +109,9 @@ export function initOrdinalCompare(katex, data, searchUrl) {
     const side = (id) => button('th', () => showTheory(id), el('span', 'n', tx(T[id].name)), value(id));
     $('pairs').replaceChildren(...G[group].pairs.flatMap((p) => [el('h3', '', tx(p.name)), ...p.pairs.map(([x, y]) => {
       const a = T[x].axioms, b = T[y].axioms, change = el('span', 'chg');
-      for (const k of a) if (!hidden(k, b) && !b.includes(k)) change.append(button('ax minus', () => showAxiom(k), el('span', 'sr', '除く公理: '), tx(fullName(k))));
-      for (const k of b) if (!hidden(k, a) && !a.includes(k)) change.append(button('ax d', () => showAxiom(k), el('span', 'sr', '加える公理: '), tx(fullName(k))));
-      return el('div', 'pair', side(x), change, side(y), link(`#c-${x},${y}`, '比べる'));
+      for (const k of a) if (!hidden(k, b) && !b.includes(k)) change.append(button('ax minus', () => showAxiom(k), el('span', 'sr', ui('除く公理: ')), tx(fullName(k))));
+      for (const k of b) if (!hidden(k, a) && !a.includes(k)) change.append(button('ax d', () => showAxiom(k), el('span', 'sr', ui('加える公理: ')), tx(fullName(k))));
+      return el('div', 'pair', side(x), change, side(y), link(`#c-${x},${y}`, ui('比べる')));
     })]));
   };
 

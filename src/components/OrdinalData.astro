@@ -2,7 +2,9 @@
 import OrdinalNav from './OrdinalNav.astro';
 import fs from 'node:fs';
 
-const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const isEnglish = Astro.currentLocale === 'en';
+const list = `${import.meta.env.BASE_URL}${isEnglish ? 'en/' : ''}notes/proof-theoretic-ordinals/`;
+const download = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/data/`;
 const dir = 'public/notes/proof-theoretic-ordinals/data/', name = 'proof-theoretic-ordinals';
 const data = JSON.parse(fs.readFileSync(`${dir}${name}.json`, 'utf8'));
 const size = (file: string) => {
@@ -26,7 +28,7 @@ const files = [
   <table>
     <thead><tr><th>形式</th><th>内容</th><th>大きさ</th></tr></thead>
     <tbody>{files.map(([label, file, text]) => (
-      <tr><td><a href={`${list}data/${file}`} download>{label}</a></td><td>{text}</td><td class="n">{size(file)}</td></tr>
+      <tr><td><a href={`${download}${file}`} download>{label}</a></td><td>{text}</td><td class="n">{size(file)}</td></tr>
     ))}</tbody>
   </table>
   <p>数式は TeX の書き方で、<code>&#36;</code> で囲んであります。LaTeX の二つのファイルは LuaLaTeX で組めます。文献の番号を出すには、BibTeX のファイルを同じ場所に置いてください。</p>
@@ -35,7 +37,7 @@ const files = [
   <p><a href={data.license.url} rel="license">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a>で公開しています。出典を示し、変更した場合はそのことを書けば、複製、改変、再配布ができます。</p>
   <p>{data.license.scope}</p>
   <p>出典の書き方の例</p>
-  <p class="credit" set:text={data.attribution} />
+  <p class="credit" set:text={isEnglish ? `Ichikawa Koshiro, “Proof-theoretic ordinals”, version ${data.version}, ${new URL(list, Astro.site)}, CC BY 4.0` : data.attribution} />
 
   <h2>項目の意味</h2>
   <dl>

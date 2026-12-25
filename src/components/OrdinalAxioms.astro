@@ -5,7 +5,8 @@ import data from '../content-parts/ordinal-axioms/data.json';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-axioms/ordinal-axioms.css';
 
-const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const isEnglish = Astro.currentLocale === 'en';
+const list = `${import.meta.env.BASE_URL}${isEnglish ? 'en/' : ''}notes/proof-theoretic-ordinals/`;
 const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
 // 「文 $TeX$ 文」を HTML にする
 const math = (t: string) => katex.renderToString(t.replace(/\\q?quad(?![A-Za-z])/g, '$&\\allowbreak '), { throwOnError: true });
