@@ -116,11 +116,6 @@
    "class": "可述的"
   },
   {
-   "id": "phi-epsilon-epsilon00",
-   "tex": "$\\varphi_{\\varepsilon_{\\varepsilon_{0}}}(0)$",
-   "class": "可述的"
-  },
-  {
    "id": "phi-phi-omega00",
    "tex": "$\\varphi_{\\varphi_{\\omega}(0)}(0)$",
    "class": "可述的"
@@ -2647,6 +2642,36 @@
    "note": "$\\varepsilon_{\\varepsilon_{0}}$ = $\\varphi_{1}(\\varphi_{1}(0))$"
   },
   {
+   "id": "r-C34-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C34-1",
+   "theory": "$\\widehat{\\mathsf{EID}}_1$、$\\widehat{\\mathsf E}_\\Omega$",
+   "value": "$\\varepsilon_{\\varepsilon_{0}}$",
+   "ordinal": "epsilon-epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "locator": "定義の注"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-B07-1"
+    ]
+   },
+   "definitions": [
+    "C34",
+    "C35"
+   ],
+   "sources": [
+    "JagerStrahm1995"
+   ],
+   "note": "Jäger–Strahm 1995 の値 $\\varphi_{\\varepsilon_{\\varepsilon_0}}(0)$ は、作用素の式にも現れる固定の述語 $U$ についての超限帰納法で測ったもの"
+  },
+  {
    "id": "r-B81-2",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-B81-2",
    "theory": "$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}$",
@@ -4005,35 +4030,6 @@
     "RanziStrahm2014",
     "JagerProbst2015"
    ]
-  },
-  {
-   "id": "r-C34-1",
-   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C34-1",
-   "theory": "$\\widehat{\\mathsf{EID}}_1$、$\\widehat{\\mathsf E}_\\Omega$",
-   "value": "$\\varphi_{\\varepsilon_{\\varepsilon_{0}}}(0)$",
-   "ordinal": "phi-epsilon-epsilon00",
-   "kind": "exact",
-   "basis": "定理",
-   "field": "帰納的定義と不動点",
-   "wo": "same",
-   "upper": {
-    "status": "proof",
-    "source": "JagerStrahm1995",
-    "locator": "定理40、系41"
-   },
-   "lower": {
-    "status": "proof",
-    "source": "JagerStrahm1995",
-    "locator": "系34"
-   },
-   "definitions": [
-    "C34",
-    "C35"
-   ],
-   "sources": [
-    "JagerStrahm1995"
-   ],
-   "note": "$(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\varepsilon_{\\varepsilon_0}}$ とも証明論的に同等である"
   },
   {
    "id": "r-E05-1",
@@ -27647,7 +27643,8 @@
      "content": [
       "公理は Jäger–Strahm 1995 pp.8–9、値は系41（p.27）、系55（p.31）、系62（p.33）。",
       "帰納法を初等的な式に限ると、$\\widehat{\\mathsf{EID}}_1$ は $\\widehat{\\mathsf{ID}}_1$ の、$\\widetilde{\\mathsf{EID}}_1$ は $\\mathsf{ID}_1$ の保存拡大になる（注意7、p.9）。",
-      "順序数の定義は p.5 にある。$\\mathsf{EID}_1$ の作用素の式に自由述語を許さない場合、値は $\\varepsilon_{\\varepsilon_0}$ になる（Jäger–Strahm 1995 注意35）。"
+      "論文の順序数は、固定の述語 $U$ についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ で定義されている（p.5）。$\\widehat{\\mathsf{EID}}_1$ の論文の値は $\\varphi_{\\varepsilon_{\\varepsilon_0}}(0)$ で、$(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\varepsilon_{\\varepsilon_0}}$ とも証明論的に同等である。下界の証明では、作用素の式に $U$ が現れることが欠かせない（注意35、p.25）。",
+      "作用素の式には集合変数が入らないので、全ての集合 $X$ についての超限帰納法で測った WO の値は、これより小さい $\\varepsilon_{\\varepsilon_0}$ である。下界は $\\mathsf{ACA}$ を含むことによる。上界は、この一覧で導いた。不動点を固定した構造をとり、$X$ を含む式の証明からカットを除く。"
      ]
     }
    ],
@@ -27744,7 +27741,9 @@
      "formula": false,
      "content": [
       "公理は Jäger–Strahm 1995 pp.3–5、値は系41（p.27）、系55（p.31）、系62（p.33）。",
-      "数学的帰納法も制限した版は、順に $\\mathsf{PA}$、$\\widehat{\\mathsf{ID}}_1$、$\\mathsf{ID}_1$ と同等である（系6、p.8）。"
+      "数学的帰納法も制限した版は、順に $\\mathsf{PA}$、$\\widehat{\\mathsf{ID}}_1$、$\\mathsf{ID}_1$ と同等である（系6、p.8）。",
+      "論文の順序数は、固定の述語 $U$ についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ で定義されている（p.5）。$\\widehat{\\mathsf E}_\\Omega$ の論文の値は $\\varphi_{\\varepsilon_{\\varepsilon_0}}(0)$ で、$(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\varepsilon_{\\varepsilon_0}}$ とも証明論的に同等である。下界の証明では、作用素の式に $U$ が現れることが欠かせない（注意35、p.25）。",
+      "作用素の式には集合変数が入らないので、全ての集合 $X$ についての超限帰納法で測った WO の値は、これより小さい $\\varepsilon_{\\varepsilon_0}$ である。下界は $\\mathsf{ACA}$ を含むことによる。上界は、この一覧で導いた。順序数と、帰納的定義の段階を固定した構造をとり、$X$ を含む式の証明からカットを除く。"
      ]
     }
    ],
@@ -35762,7 +35761,7 @@
      "label": "言語",
      "formula": false,
      "content": [
-      "$\\mathcal L(\\mathsf{TON})\\cup\\{\\mu\\}$"
+      "$\\mathcal L(\\mathsf{TON})\\cup\\{\\mu,U,\\mathbf c_U\\}$"
      ]
     },
     {
@@ -35777,6 +35776,13 @@
      "formula": true,
      "content": [
       "$\\begin{aligned}&(f:N\\to N)\\leftrightarrow\\mu f\\in N\\\\&(f:N\\to N)\\land\\exists x\\in N\\,(fx=0)\\to f(\\mu f)=0\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "$U$ の特性関数",
+     "formula": true,
+     "content": [
+      "$\\forall x\\in N\\,\\big[(\\mathbf c_Ux=0\\lor\\mathbf c_Ux=1)\\land(U(x)\\leftrightarrow\\mathbf c_Ux=0)\\big]$"
      ]
     },
     {
@@ -35818,6 +35824,7 @@
      "label": "注",
      "formula": false,
      "content": [
+      "順序数は、$N$ の部分である自由な述語 $U$ についての超限帰納法で測る。そのために、$U$ の特性関数 $\\mathbf c_U$ を仮定する（Strahm 1996 p.67）。",
       "帰納法の形は Strahm 1996 §2 にある。",
       "結果は系109 と定理110（pp.82–83）で、関数の外延性の公理を加えても同じである。どれも、$\\mathsf{PA}^{\\mathrm r}_{\\Omega}+\\Sigma^{\\Omega}\\text{-}\\mathsf{IND}$ の理論や $(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ と証明論的に同等である。",
       "集合の帰納法や、全ての式の帰納法を加えた理論は $\\mathsf{TON}(\\mu)+\\mathsf{Set}\\text{-}\\mathsf{IND}$ にあり、同じ定理は、その値がそれぞれ $\\varepsilon_0$、$\\varphi_{\\varepsilon_0}(0)$ であることも述べている。"
