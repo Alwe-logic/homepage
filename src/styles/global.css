@@ -189,6 +189,10 @@ h1, h2, h3 { margin: 0; font-family: var(--mincho); font-weight: 400; line-heigh
 .reference-entry__link a { color: var(--accent); }
 .katex { font-size: 1.08em; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
+/* 狭い画面で折り返せるように組み直した数式（content-parts/ordinal-math/fit.js） */
+.math-fit .row { display: block; padding-left: 1.2em; text-indent: -1.2em; }
+.math-fit .row.cont { padding-left: 2.4em; }
+.math-fit .base { text-indent: 0; }
 
 /* ---------- 発表スライドのページ（SlidesLayout） ---------- */
 .site-shell { width: min(880px, calc(100% - 40px)); margin: 0 auto; }
