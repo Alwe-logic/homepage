@@ -1395,9 +1395,9 @@ Sato 2019 §1.2(4) は、原始再帰的な順序について、整列性によ�
 \item[補足] $\varphi$ は集合パラメータを含まない。$\mathsf{FP}\text{-}\mathsf{ACA}_0$ の帰納法は、集合についての公理だけである。
 \item[注] 公理は Jäger–Primo 1992 pp.1110–1111、値は定理7（p.1117）。
 
-順序数は、整列性を証明できない最小の順序数と定義されている（p.1110）。$\mathsf{FP}\text{-}\mathsf{ACA}_0$ は $\Sigma^1_1\text{-}\mathsf{AC}$ と証明論的に同等だが、順序数は一致しない（§4）。
+順序数は、整列性を証明できない最小の順序数と定義されている（p.1110）。$\mathsf{FP}\text{-}\mathsf{ACA}_0$ は \hyperref[def:B10]{$\Sigma^1_1\text{-}\mathsf{AC}$} と証明論的に同等で、同じ算術の文を証明するが、順序数は一致しない（§4）。整列性は、全ての集合 $X$ についての超限帰納法である。$\varphi$ には集合のパラメータを入れられないので、$\Sigma^1_1\text{-}\mathsf{AC}$ で証明できる整列性は、$\mathsf{FP}\text{-}\mathsf{ACA}_0$ では、一部の集合についての超限帰納法にしかならない（p.1118）。
 
-不動点の公理の $\varphi$ に集合パラメータを許すと、理論は強くなる（p.1118）。
+自由な関係記号 $R$ を言語に加え、$\varphi$ に使うことを許すと、$R$ についての超限帰納法は $\Sigma^1_1\text{-}\mathsf{AC}$ と同じところまで証明できる（p.1118）。$\varphi$ に集合パラメータを許すと、理論は強くなる（p.1118）。
 
 値は Arai 1998 定理6.1（p.151）にもあり、証明できる再帰的整列順序の順序型の上限として定義されている。同論文は、Kreisel の定理を使った別証明も与えている。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
@@ -1754,10 +1754,16 @@ Galvin–Prikry 型の定理とも同値である（Simpson 1982b 定理3.2、p.
 
 真の $\Sigma^1_1$ 文を加えても順序数が変わらないという定理6.2（p.151）から導かれている。
 
-順序数が $\mathsf{ACA}_0$、$\mathsf{ACA}$ と同じでも、証明論的にはずっと強い理論である（p.152）。同じ値は、Arai 1997 系6.1 にもある。
+同じ値は、Arai 1997 系6.1 にもある。
+
+順序数は \hyperref[def:B03]{$\mathsf{ACA}_0$}、\hyperref[def:B07]{$\mathsf{ACA}$} と同じでも、証明論的にはずっと強い理論である（p.152）。$n\geq 1$ なら、$\mathsf{FP}_n\text{-}\mathsf{ACA}_0$ は $\mathsf{ACA}_0$ の無矛盾性を証明する（p.151）。
+
+$\mathsf{FP}_n\text{-}\mathsf{ACA}_0$ が証明する算術の文は、\hyperref[def:C01]{$\widehat{\mathsf{ID}}_{n}$} と同じである（p.153）。それは、$\mathsf{PA}$ に、$a_n$ より小さい各順序数までの、算術の式についての超限帰納法を加えた理論とも一致する（定理6.3(1)、p.154）。ここで $a_0=\varepsilon_0$、$a_{n+1}=\varphi_{a_n}(0)$ である。$\mathsf{FP}_n\text{-}\mathsf{ACA}$ では、$a_0$ を $\varepsilon_{\varepsilon_0}$ に替える（同(3)）。
+
+WO の順序数が上がらないのは、WO が、全ての集合 $X$ についての超限帰納法を求めるからである。$(\mathsf{FP}_n)$ の作用素には集合のパラメータ $X$ を入れられないので、増えた超限帰納法は、任意の $X$ にまでは及ばない（$n=1$ については Jäger–Primo 1992 §4、p.1118）。集合のパラメータを許した $\mathsf{FP}_0$ は \hyperref[def:B11]{$\mathsf{ATR}_0$} と同値で（Avigad 1996 定理3.1）、WO の順序数も $\Gamma_0$ に上がる。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
-出典: \cite{Arai1998,Arai1997}
+出典: \cite{Arai1998,Arai1997,JagerPrimo1992,Avigad1996}
 
 \phantomsection\subsection*{$\mathsf{RCA}_0+$ Hilbert の基底定理 ／ $\mathsf{RCA}_0+$ Robson の基底定理}\label{def:B82}
 多項式の環のイデアルが有限個の元で生成されるという定理を、$\mathsf{RCA}_0$ に加えた理論である。
@@ -2089,10 +2095,16 @@ $\omega$ モデル反映を有限回ずつ繰り返した理論の全体を、�
 \item[基礎] \hyperref[def:B03]{$\mathsf{ACA}_0$}
 \item[不動点 $(\mathsf{FP}^{-})$] $\exists X\,\forall x\,[x\in X\leftrightarrow \varphi(X,x)]\quad(\varphi(U^{+},u)\text{ は }U\text{ が正に現れる算術的な式})$
 \item[補足] $\varphi$ の自由変数は、書いてあるものだけとする。集合のパラメータも数のパラメータも許さない。
-\item[注] 公理は Probst 2005b pp.81–83、値は定理II.2.39（p.87 以降）にある。
+\item[注] 公理は Probst 2005b pp.81–83 にある。Arai 1998 p.151 の $\mathsf{FP}\text{-}\mathsf{ACA}^{\prime}_0$ と同じ理論である。
+
+値は Arai 1998 定理6.1(1)（p.151）による。
+
+Probst 2005b は、値を $\varphi_{\varepsilon_0}(0)$ としている（定理II.2.39、p.90）。これは、全ての集合についての超限帰納法ではなく、関係記号 $U$ についての超限帰納法で測った値である。$\varepsilon_0$ の整列性を証明できないことは、Probst 2005b も書いている（注II.2.40、p.90）。二つの測り方がずれる理由は、\hyperref[def:B58]{$\mathsf{FP}\text{-}\mathsf{ACA}_0$} の注に書いた。
+
+算術の文については \hyperref[def:B10]{$\Sigma^1_1\text{-}\mathsf{AC}$} と一致する（Probst 2005b 定理II.2.39）。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
-出典: \cite{Probst2005b}
+出典: \cite{Probst2005b,Arai1998}
 
 \phantomsection\subsection*{$\mathsf{ACA}_0^{+}+\Sigma^1_1\text{-}\mathsf{AC}_0$}\label{def:K09}
 $\mathsf{ACA}_0^{+}$ に $\Sigma^1_1$ 選択公理を加えた理論である。
