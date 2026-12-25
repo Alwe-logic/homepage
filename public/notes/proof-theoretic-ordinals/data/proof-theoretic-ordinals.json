@@ -26255,7 +26255,7 @@
    "name": "$\\mathsf{EETJ}_0$ ／ $\\mathsf{EETJ}_0+(\\mathsf{ch})$",
    "field": "明示数学",
    "text": [
-    "初等的な型と直和を持つ明示数学に、型の帰納法を加えた理論である。規則 $(\\mathsf{ch})$ は、項 $u$ が型の名前に不動点を持つとき、その一つを選ぶ。"
+    "初等的な型と直和を持つ明示数学に、型の帰納法を加えた理論である。規則 $(\\mathsf{ch})$ は、項 $u$ が型の名前に不動点を持つとき、ある不動点と同じ型の名前を一つ選ぶ。"
    ],
    "items": [
     {
@@ -26332,7 +26332,7 @@
      "label": "選択の規則 $(\\mathsf{ch})$",
      "formula": true,
      "content": [
-      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)}$"
+      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
      ]
     },
     {
@@ -26346,6 +26346,7 @@
      "label": "注",
      "formula": false,
      "content": [
+      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
       "公理は Probst 2005b pp.29–31、規則は p.148。",
       "値は補題III.3.7（p.148）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
      ]
@@ -29829,7 +29830,7 @@
       "順序数の値は、論文の時点では知られていないとされる（p.252）。$\\mathsf{ATR}_0$ に $\\Sigma^1_1$ 式の数学的帰納法を加えた理論との一致は、Simpson 2002（公開稿 p.3）にも書かれている。",
       "Galvin–Prikry 型の定理とも同値である（Simpson 1982b 定理3.2、p.247）。",
       "値は出典に書かれておらず、この一覧で導いた。",
-      "下界は、次のように示す。$\\mathsf{ATR}_0$ では $\\mathrm{WO}(\\alpha)\\to\\mathrm{WO}(\\varphi_\\alpha(0))$ を証明できる（Pakhomov–Walsh 系7.3(2)）。$\\Sigma^1_1$ 式の数学的帰納法からは $\\Pi^1_1$ 式の数学的帰納法が出る。$d_0=\\Gamma_\\alpha+1$、$d_{n+1}=\\varphi_{d_n}(0)$ と置くと、$\\mathrm{WO}(\\Gamma_\\alpha)$ から、$n$ についての $\\Pi^1_1$ 式の帰納法で、全ての $\\mathrm{WO}(d_n)$ が得られる。$\\Gamma_{\\alpha+1}$ は $d_n$ の上限なので、$\\mathrm{WO}(\\Gamma_{\\alpha+1})$ となる。$\\Pi^1_1$ 式の帰納法は、各 $k$ について $\\omega^k$ に沿う超限帰納法に延ばせるので、$\\Gamma_{\\omega^k}$ の整列性を証明できる。$\\mathsf{ATR}_0$ だけでは、$\\mathrm{WO}(\\Gamma_\\alpha)\\to\\mathrm{WO}(\\Gamma_{\\alpha+1})$ は証明できない（$\\alpha=0$ が反例。同論文の定理5.16 による）。"
+      "下界は、次のように示す。$\\mathsf{ATR}_0$ では $\\mathrm{WO}(\\alpha)\\to\\mathrm{WO}(\\varphi_\\alpha(0))$ を証明できる（Pakhomov–Walsh 2023 系7.3(2)）。$\\Sigma^1_1$ 式の数学的帰納法からは $\\Pi^1_1$ 式の数学的帰納法が出る。$d_0=\\Gamma_\\alpha+1$、$d_{n+1}=\\varphi_{d_n}(0)$ と置くと、$\\mathrm{WO}(\\Gamma_\\alpha)$ から、$n$ についての $\\Pi^1_1$ 式の帰納法で、全ての $\\mathrm{WO}(d_n)$ が得られる。$\\Gamma_{\\alpha+1}$ は $d_n$ の上限なので、$\\mathrm{WO}(\\Gamma_{\\alpha+1})$ となる。$\\Pi^1_1$ 式の帰納法は、各 $k$ について $\\omega^k$ に沿う超限帰納法に延ばせるので、$\\Gamma_{\\omega^k}$ の整列性を証明できる。$\\mathsf{ATR}_0$ だけでは、$\\mathrm{WO}(\\Gamma_\\alpha)\\to\\mathrm{WO}(\\Gamma_{\\alpha+1})$ は証明できない（$\\alpha=0$ が反例。同論文の定理5.16 による）。"
      ]
     }
    ],
@@ -29842,6 +29843,7 @@
    ],
    "sources": [
     "Simpson1982b",
+    "PakhomovWalsh2023",
     "Simpson2002",
     "Strahm2000a"
    ],
