@@ -1,5 +1,6 @@
 // 順序数の記法と尺度のページ。katex、データ、一覧のページの URL を渡して呼ぶ
-const WO = { same: '', agrees: 'WO と一致', judged: 'WO と一致すると判断', unknown: 'WO との一致は未確認' };
+import { ui } from '../ordinal-en/ui.js';
+const WO = { same: '', agrees: ui('WO と一致'), judged: ui('WO と一致すると判断'), unknown: ui('WO との一致は未確認') };
 const VIEWS = ['notations', 'correspondence', 'scales'];
 
 export function initOrdinalNotations(katex, data, listUrl) {
@@ -30,8 +31,8 @@ export function initOrdinalNotations(katex, data, listUrl) {
     for (const k of n.terms) { const [t, d] = data.terms[k]; terms.append(el('dt', '', tx(t)), el('dd', '', ...paragraphs(d))); }
     const uses = n.source ? [] : data.used[n.terms[0]] || [];
     const card = el('article', 'card', el('h3', '', el('span', '', tx(n.tex)), n.source ? el('span', 'm', n.source) : null),
-      dl([['始めに含む', n.start && tx(n.start)], ['操作', n.close && tx(n.close)], ['値', n.value && tx(n.value)], ['引数の範囲', n.domain && tx(n.domain)]]),
-      fold('定義', terms), uses.length ? fold(`この記号を使う順序数　${uses.length} 個`, joined(uses.map(ordinal))) : null);
+      dl([[ui('始めに含む'), n.start && tx(n.start)], [ui('操作'), n.close && tx(n.close)], [ui('値'), n.value && tx(n.value)], [ui('引数の範囲'), n.domain && tx(n.domain)]]),
+      fold(ui('定義'), terms), uses.length ? fold(ui('この記号を使う順序数　{1} 個', uses.length), joined(uses.map(ordinal))) : null);
     if (!n.value) card.querySelector('details').open = true; // 表がないものは、定義の文を出しておく
     card.id = `n-${n.id}`; $('nl').append(card);
   }
@@ -41,12 +42,12 @@ export function initOrdinalNotations(katex, data, listUrl) {
   $('rel').append(pairs(data.relations)); $('dif').append(pairs(data.different));
   $('plus').append(tx('$\\vartheta^{+}$')); $('vth').append(tx('$\\vartheta$'));
   const heads = $('ct').tHead.rows[0].cells; heads[1].append(tx('$\\vartheta$')); heads[2].append(tx('$\\vartheta^{+}$'));
-  $('ct').tBodies[0].append(...data.table.map((x) => el('tr', '', el('td', '', ordinal(x.id), x.names ? el('span', 'ti', x.names.join('、')) : null), el('td', '', tx(x.theta)), el('td', '', x.plus ? tx(x.plus) : ''))));
+  $('ct').tBodies[0].append(...data.table.map((x) => el('tr', '', el('td', '', ordinal(x.id), x.names ? el('span', 'ti', x.names.join(ui('、'))) : null), el('td', '', tx(x.theta)), el('td', '', x.plus ? tx(x.plus) : ''))));
 
   // 尺度
   for (const s of data.scales) {
-    const groups = s.groups.map((g) => el('div', 'item', el('p', '', el('b', '', WO[g.wo]), '　', tx(g.reason.replace(/^(一致する|一致すると判断した|未確認)。/, ''))), joined(g.results.map((id) => link(`${listUrl}search/#${id}`, tx(data.names[id]))))));
-    const card = el('article', 'card', el('h3', '', el('span', '', tx(s.name)), el('span', 'm', `${s.count} 件`)), s.formula ? el('p', 'fm', tx(s.formula)) : null, ...paragraphs(s.text), groups.length ? fold('WO との関係と、その根拠', ...groups) : null);
+    const groups = s.groups.map((g) => el('div', 'item', el('p', '', el('b', '', WO[g.wo]), ui('　'), tx(g.reason.replace(ui.reason, ''))), joined(g.results.map((id) => link(`${listUrl}search/#${id}`, tx(data.names[id]))))));
+    const card = el('article', 'card', el('h3', '', el('span', '', tx(s.name)), el('span', 'm', ui('{1} 件', s.count))), s.formula ? el('p', 'fm', tx(s.formula)) : null, ...paragraphs(s.text), groups.length ? fold(ui('WO との関係と、その根拠'), ...groups) : null);
     card.id = `s-${s.id}`; $('sl').append(card);
   }
 

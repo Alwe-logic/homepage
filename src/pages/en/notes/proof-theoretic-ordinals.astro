@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import OrdinalGuide from '../../../components/OrdinalGuide.astro';
+import OrdinalEnglish from '../../../components/OrdinalEnglish.astro';
+import OrdinalNote from '../../../components/OrdinalNote.astro';
 ---
-<BaseLayout title="Proof-theoretic ordinals" description="A database of proof-theoretic ordinals from the literature, up to KPM, with definitions of the theories, relations between them, references and downloadable data." wide>
-  <OrdinalGuide />
+<BaseLayout title="Proof-theoretic ordinals" description="A list of the proof-theoretic ordinals of theories up to KPM, with sources and definitions." wide>
+  <OrdinalEnglish><OrdinalNote /></OrdinalEnglish>
 </BaseLayout>

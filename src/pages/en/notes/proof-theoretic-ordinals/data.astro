@@ -1,4 +1,8 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalData from '../../../../components/OrdinalData.astro';
 ---
-<DraftLayout title="Data of the proof-theoretic ordinals" to="notes/proof-theoretic-ordinals/#download" />
+<BaseLayout title="Data on proof-theoretic ordinals" description="The list of proof-theoretic ordinals as JSON, CSV, BibTeX and LaTeX files." wide>
+  <OrdinalEnglish><OrdinalData /></OrdinalEnglish>
+</BaseLayout>

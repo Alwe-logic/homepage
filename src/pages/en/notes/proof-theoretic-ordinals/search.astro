@@ -1,4 +1,15 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalSearch from '../../../../components/OrdinalSearch.astro';
 ---
-<DraftLayout title="Search the proof-theoretic ordinals" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Search the proof-theoretic ordinals" description="Find results in the list of proof-theoretic ordinals by theory, by ordinal or by reference." wide>
+  <OrdinalEnglish words={{ 順序数: 'Ordinals' }}><OrdinalSearch /></OrdinalEnglish>
+<script>
+import katex from 'katex';
+import data from '../../../../content-parts/ordinal-search/data.json?en';
+import { initOrdinalSearch } from '../../../../content-parts/ordinal-search/ordinal-search.js';
+
+initOrdinalSearch(katex, data, document.querySelector<HTMLElement>('.ordinal-search')?.dataset.list);
+</script>
+</BaseLayout>

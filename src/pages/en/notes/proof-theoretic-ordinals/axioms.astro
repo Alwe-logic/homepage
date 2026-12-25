@@ -1,4 +1,8 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalAxioms from '../../../../components/OrdinalAxioms.astro';
 ---
-<DraftLayout title="Names of axioms in the literature" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Names of axioms in the literature" description="How the axiom names used in the list correspond to the notation of the sources." wide>
+  <OrdinalEnglish><OrdinalAxioms /></OrdinalEnglish>
+</BaseLayout>

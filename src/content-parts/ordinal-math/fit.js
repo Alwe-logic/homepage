@@ -30,7 +30,7 @@ const groupEnd = (tex, i) => {
   return -1;
 };
 
-// 日本語を含む \text を、折り返してよい所で区切る
+// 日本語か、二つ以上の英単語を含む \text を、折り返してよい所で区切る
 const splitText = (s) => {
   const parts = [''];
   const cs = [...s];
@@ -47,7 +47,7 @@ export const breakText = (tex) => {
     const t = tokens(tex.slice(i, i + 40))[0];
     if (t === '\\text' && depth === 0 && tex[i + 5] === '{' && !/[_^]\s*$/.test(out)) {
       const end = groupEnd(tex, i + 5), s = tex.slice(i + 6, end - 1);
-      if (end > 0) { out += CJK.test(s) && !/[\\{}$]/.test(s) ? splitText(s) : tex.slice(i, end); i = end; continue; }
+      if (end > 0) { out += (CJK.test(s) || / [a-z]/.test(s)) && !/[\\{}$]/.test(s) ? splitText(s) : tex.slice(i, end); i = end; continue; }
     }
     if (t === '{') depth++; if (t === '}') depth--;
     out += t; i += t.length;

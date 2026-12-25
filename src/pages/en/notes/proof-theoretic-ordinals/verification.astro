@@ -1,4 +1,8 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalVerification from '../../../../components/OrdinalVerification.astro';
 ---
-<DraftLayout title="Verification of proofs" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Remarks on proofs" description="Gaps in proofs, problems with definitions and misprints found while reading the sources of the list." wide>
+  <OrdinalEnglish><OrdinalVerification /></OrdinalEnglish>
+</BaseLayout>

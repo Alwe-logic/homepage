@@ -2,7 +2,7 @@
 // 証明論的順序数の一覧と関連ページで共通のナビゲーション。current には、いまのページの path を渡す
 interface Props { current: string }
 const { current } = Astro.props;
-const base = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const base = `${import.meta.env.BASE_URL}${Astro.currentLocale === 'en' ? 'en/' : ''}notes/proof-theoretic-ordinals/`;
 const pages = [
   ['', '一覧'],
   ['search/', '検索'],

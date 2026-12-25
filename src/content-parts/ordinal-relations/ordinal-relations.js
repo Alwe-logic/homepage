@@ -1,7 +1,8 @@
 // 理論の関係と年表のページ。katex、データ、一覧のページの URL を渡して呼ぶ
+import { ui } from '../ordinal-en/ui.js';
 import { hit, norm, words } from '../ordinal-search/norm.js';
 
-const ROLE = { u: '上界の証明', l: '下界の証明', lu: '上界と下界の証明', '': '出典（上界と下界の別は書いていない）' };
+const ROLE = { u: ui('上界の証明|役割'), l: ui('下界の証明|役割'), lu: ui('上界と下界の証明'), '': ui('出典（上界と下界の別は書いていない）') };
 const LANDMARKS = { epsilon0: '$\\varepsilon_0$', 'phi-omega0': '$\\varphi_\\omega(0)$', gamma0: '$\\Gamma_0$', 'theta-omega-omega': '$\\vartheta(\\Omega^\\omega)$', bh: '$\\mathsf{BH}$', 'psi-omega1-omega-omega': '$\\psi_{\\Omega_1}(\\Omega_\\omega)$', 'psi-omega1-epsiloni-plus-1': '$\\psi_{\\Omega_1}(\\varepsilon_{I+1})$' };
 const SVG = 'http://www.w3.org/2000/svg';
 
@@ -25,7 +26,7 @@ export function initOrdinalRelations(katex, data, listUrl) {
   const link = (href, ...kids) => { const a = el('a', '', ...kids); if (/^(https?:|[#/])/.test(href)) a.href = href; return a; };
   const N = Object.fromEntries(data.nodes.map((x) => [x.id, x])), F = data.references;
   const reference = (k) => link(`${listUrl}search/#l-${k}`, F[k].label);
-  const joined = (xs) => { const s = el('span'); xs.forEach((x, i) => s.append(i ? '、' : '', x)); return s; };
+  const joined = (xs) => { const s = el('span'); xs.forEach((x, i) => s.append(i ? ui('、') : '', x)); return s; };
   const dialog = $('dlg');
   const show = (title, ...body) => {
     const h = el('h2', '', title); h.id = 'dt'; $('db').replaceChildren(h, ...body);
@@ -40,17 +41,17 @@ export function initOrdinalRelations(katex, data, listUrl) {
   // 親の理論から見て、子の理論が何に当たるか
   const role = (e, parent) => {
     const P = N[parent].tex, child = e.a !== parent; // 子が左側（保存拡大する側、含む側、解釈する側）
-    if (e.type === 'eq') return '同値';
+    if (e.type === 'eq') return ui('同値');
     if (e.type === 'str' || e.type === 'ord') return data.types[e.type];
-    if (e.type === 'same') return `同じ${e.scope[0] === '$' ? ' ' : ''}${e.scope}`;
-    if (e.type === 'incl') return child ? `${P} を含む` : `${P} に含まれる`;
-    if (e.type === 'interp') return e.scope === '互いに' ? '互いに解釈できる' : child ? `${P} を解釈できる` : `${P} の中で解釈できる`;
-    return child ? `${P} の保存拡大` : `${P} が保存拡大`;
+    if (e.type === 'same') return e.scope[0] === '$' ? ui('同じ {1}', e.scope) : ui('同じ{1}', e.scope);
+    if (e.type === 'incl') return child ? ui('{1} を含む', P) : ui('{1} に含まれる', P);
+    if (e.type === 'interp') return e.scope === ui('互いに') ? ui('互いに解釈できる') : child ? ui('{1} を解釈できる', P) : ui('{1} の中で解釈できる', P);
+    return child ? ui('{1} の保存拡大', P) : ui('{1} が保存拡大', P);
   };
-  const showEdge = (e) => show('関係',
-    dl([['理論', joined([tx(N[e.a].tex), tx(N[e.b].tex)])], ['種類', data.types[e.type]], ['向き', e.type === 'cons' ? joined([tx(`${N[e.a].tex} が、${N[e.b].tex} の保存拡大`)]) : e.type === 'incl' ? tx(`${N[e.a].tex} が ${N[e.b].tex} を含む`) : e.type === 'interp' && e.scope !== '互いに' ? tx(`${N[e.a].tex} が ${N[e.b].tex} を解釈`) : ''],
-      ['範囲', e.scope && e.scope !== '互いに' && e.type !== 'interp' ? tx(e.scope) : ''], ['一覧の文', tx(e.text)], ['出典', joined(e.sources.map(reference))]]),
-    el('p', 'more', link(`${listUrl}#${e.src}`, '公理と定義')));
+  const showEdge = (e) => show(ui('関係'),
+    dl([[ui('理論'), joined([tx(N[e.a].tex), tx(N[e.b].tex)])], [ui('種類'), data.types[e.type]], [ui('向き'), e.type === 'cons' ? joined([tx(ui('{1} が、{2} の保存拡大', N[e.a].tex, N[e.b].tex))]) : e.type === 'incl' ? tx(ui('{1} が {2} を含む', N[e.a].tex, N[e.b].tex)) : e.type === 'interp' && e.scope !== ui('互いに') ? tx(ui('{1} が {2} を解釈', N[e.a].tex, N[e.b].tex)) : ''],
+      [ui('範囲'), e.scope && e.scope !== ui('互いに') && e.type !== 'interp' ? tx(e.scope) : ''], [ui('一覧の文'), tx(e.text)], [ui('出典'), joined(e.sources.map(reference))]]),
+    el('p', 'more', link(`${listUrl}#${e.src}`, ui('公理と定義'))));
   const edgeButton = (e, parent) => { const b = button(`e ${e.type}`, () => showEdge(e), tx(role(e, parent))); b.title = data.types[e.type]; return b; };
   const card = (id, selected) => {
     const n = N[id], a = selected ? el('span', 'th', tx(n.tex)) : link(`#t-${id}`, tx(n.tex));
@@ -90,14 +91,14 @@ export function initOrdinalRelations(katex, data, listUrl) {
     }
     $('tree').replaceChildren(el('ul', 'tree', top.li));
     const rest = live.filter((e) => !used.has(e) && seen.has(e.a) && seen.has(e.b));
-    $('more').replaceChildren(...(rest.length ? [el('h3', '', '図の理論どうしの、ほかの関係'), el('ul', 'rest', ...rest.map((e) => el('li', '', el('span', '', tx(N[e.a].tex)), button(`e ${e.type}`, () => showEdge(e), data.types[e.type], e.scope && e.type === 'same' ? tx(`（${e.scope}）`) : null), el('span', '', tx(N[e.b].tex)))))] : []));
+    $('more').replaceChildren(...(rest.length ? [el('h3', '', ui('図の理論どうしの、ほかの関係')), el('ul', 'rest', ...rest.map((e) => el('li', '', el('span', '', tx(N[e.a].tex)), button(`e ${e.type}`, () => showEdge(e), data.types[e.type], e.scope && e.type === 'same' ? tx(ui('（{1}）', e.scope)) : null), el('span', '', tx(N[e.b].tex)))))] : []));
     for (const b of $('names').children) b.setAttribute('aria-pressed', b.dataset.id === current);
   };
   const names = data.nodes.map((n) => { const b = button('', () => { location.hash = `t-${n.id}`; }, tx(n.tex)); b.dataset.id = n.id; return { b, text: norm(n.tex) }; });
   const filterNames = () => {
     const ws = words($('tq').value); let k = 0;
     for (const x of names) { x.b.hidden = !hit(x.text, ws); k += !x.b.hidden; }
-    $('tn').textContent = `${k} 個`;
+    $('tn').textContent = ui('{1} 個|理論', k);
   };
   $('names').append(...names.map((x) => x.b));
   for (const [k, t] of Object.entries(data.types)) {
@@ -120,15 +121,15 @@ export function initOrdinalRelations(katex, data, listUrl) {
     c.items.push({ k, kind, rs }); cells.set(key, c);
   }
   const strongest = (c) => { const s = new Set(c.items.flatMap((x) => [...x.kind])); return s.has('l') && s.has('u') ? 'lu' : [...s][0] || ''; };
-  const showCell = (c) => show(`${c.year}年`, dl([['順序数', (() => { const a = link(`${listUrl}search/#o-${data.ordinals[c.o].id}`, tx(data.ordinals[c.o].tex)); a.className = 'val'; return a; })()]]),
-    ...c.items.map((x) => el('div', 'item', el('p', '', reference(x.k), el('span', 'ti', tx(F[x.k].title))), dl([['役割', ROLE[x.kind]], ['理論', joined(x.rs.map((r) => link(`${listUrl}search/#${r}`, tx(data.names[r]))))]]))));
+  const showCell = (c) => show(ui('{1}年', c.year), dl([[ui('順序数'), (() => { const a = link(`${listUrl}search/#o-${data.ordinals[c.o].id}`, tx(data.ordinals[c.o].tex)); a.className = 'val'; return a; })()]]),
+    ...c.items.map((x) => el('div', 'item', el('p', '', reference(x.k), el('span', 'ti', tx(F[x.k].title))), dl([[ui('役割'), ROLE[x.kind]], [ui('理論'), joined(x.rs.map((r) => link(`${listUrl}search/#${r}`, tx(data.names[r]))))]]))));
   let drawn = 0;
   const drawTimeline = () => {
     const box = $('plot'), W = Math.max(box.clientWidth, 640); if (drawn === W) return; drawn = W;
     const ys = Object.values(F).map((r) => r.year).filter(Boolean), y0 = 1960, y1 = Math.max(...data.points.map((p) => F[p[1]].year)) + 1;
     const L = 104, R = 12, T = 26, row = 11, n = data.ordinals.length, H = T + n * row + 30;
     const X = (y) => L + ((y - y0) / (y1 - y0)) * (W - L - R), Y = (o) => T + (n - 1 - o) * row + row / 2;
-    const s = svg('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `文献の年と順序数の散布図。${Math.min(...ys)}年から${y1 - 1}年まで` });
+    const s = svg('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': ui('文献の年と順序数の散布図。{1}年から{2}年まで', Math.min(...ys), y1 - 1) });
     for (let y = y0; y <= y1; y += 10) {
       s.append(svg('line', { x1: X(y), x2: X(y), y1: T, y2: H - 26, class: 'grid' }));
       for (const yy of [14, H - 8]) { const t = svg('text', { x: X(y), y: yy, 'text-anchor': 'middle' }); t.textContent = y; s.append(t); }
@@ -150,7 +151,7 @@ export function initOrdinalRelations(katex, data, listUrl) {
       near?.g.classList.remove('hot'); near = best; tip.hidden = !best; s.style.cursor = best ? 'pointer' : '';
       if (!best) return;
       best.g.classList.add('hot'); s.append(best.g);
-      tip.replaceChildren(el('b', '', tx(data.ordinals[best.o].tex)), el('span', '', `${best.year}年`), ...best.items.map((i) => el('span', '', `${F[i.k].label}${i.kind ? `：${ROLE[i.kind]}` : ''}`)));
+      tip.replaceChildren(el('b', '', tx(data.ordinals[best.o].tex)), el('span', '', ui('{1}年', best.year)), ...best.items.map((i) => el('span', '', F[i.k].label + (i.kind ? ui('：{1}', ROLE[i.kind]) : ''))));
       tip.style.top = `${best.y + 12}px`; tip.style.left = `${Math.min(Math.max(best.x - 110, 0), W - 250)}px`;
     };
     s.addEventListener('pointermove', pick); s.addEventListener('pointerleave', () => { near?.g.classList.remove('hot'); near = null; tip.hidden = true; });
@@ -161,7 +162,7 @@ export function initOrdinalRelations(katex, data, listUrl) {
   const drawTable = () => {
     if (tabled) return; tabled = true;
     const xs = [...data.points].sort((a, b) => F[a[1]].year - F[b[1]].year || F[a[1]].label.localeCompare(F[b[1]].label) || a[0] - b[0]);
-    $('pt').tBodies[0].append(...xs.map(([o, k, kind]) => el('tr', '', el('td', '', String(F[k].year)), el('td', '', reference(k)), el('td', '', tx(data.ordinals[o].tex)), el('td', 's', kind ? ROLE[kind] : '出典'))));
+    $('pt').tBodies[0].append(...xs.map(([o, k, kind]) => el('tr', '', el('td', '', String(F[k].year)), el('td', '', reference(k)), el('td', '', tx(data.ordinals[o].tex)), el('td', 's', kind ? ROLE[kind] : ui('出典|役割')))));
   };
   $('legend').append(...['lu', 'u', 'l', ''].map((k) => { const s = svg('svg', { width: 16, height: 16, 'aria-hidden': 'true' }); s.append(mark(k, 8, 8)); return el('span', '', s, ROLE[k]); }));
 

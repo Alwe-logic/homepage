@@ -1,4 +1,15 @@
 ---
-import DraftLayout from '../../../../layouts/DraftLayout.astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import OrdinalEnglish from '../../../../components/OrdinalEnglish.astro';
+import OrdinalCompare from '../../../../components/OrdinalCompare.astro';
 ---
-<DraftLayout title="Compare theories by proof-theoretic ordinals" to="notes/proof-theoretic-ordinals/" />
+<BaseLayout title="Comparing theories and axioms" description="Compare the axioms and proof-theoretic ordinals of theories side by side." wide>
+  <OrdinalEnglish><OrdinalCompare /></OrdinalEnglish>
+<script>
+import katex from 'katex';
+import data from '../../../../content-parts/ordinal-compare/data.json?en';
+import { initOrdinalCompare } from '../../../../content-parts/ordinal-compare/ordinal-compare.js';
+
+initOrdinalCompare(katex, data, document.querySelector<HTMLElement>('.ordinal-compare')?.dataset.search);
+</script>
+</BaseLayout>

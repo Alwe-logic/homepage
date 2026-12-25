@@ -3,7 +3,8 @@ import OrdinalNav from './OrdinalNav.astro';
 import '../content-parts/ordinal-search/ordinal-search.css';
 import '../content-parts/ordinal-compare/ordinal-compare.css';
 
-const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
+const isEnglish = Astro.currentLocale === 'en';
+const list = `${import.meta.env.BASE_URL}${isEnglish ? 'en/' : ''}notes/proof-theoretic-ordinals/`;
 ---
 <OrdinalNav current="compare/" />
 <div class="ordinal-search ordinal-compare" data-search={`${list}search/`}>
@@ -29,6 +30,7 @@ const list = `${import.meta.env.BASE_URL}notes/proof-theoretic-ordinals/`;
   </section>
   <dialog id="dlg" aria-labelledby="dt"><div class="bar"><button id="dx" type="button" aria-label="閉じる">×</button></div><div id="db"></div></dialog>
 </div>
+{!isEnglish && (
 <script>
 import katex from 'katex';
 import data from '../content-parts/ordinal-compare/data.json';
@@ -36,3 +38,4 @@ import { initOrdinalCompare } from '../content-parts/ordinal-compare/ordinal-com
 
 initOrdinalCompare(katex, data, document.querySelector<HTMLElement>('.ordinal-compare')?.dataset.search);
 </script>
+)}
