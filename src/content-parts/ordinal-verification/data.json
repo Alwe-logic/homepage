@@ -244,9 +244,9 @@
      "url": "https://math.stanford.edu/~feferman/papers/id-saga.pdf",
      "place": "制限した体系の強さの列（刊行版 p.15、公開稿 p.10）",
      "text": [
-      "$\\Sigma^1_2\\text{-}\\mathsf{AC}\\equiv\\mathsf{KPN}^r+\\mathsf{IND}_{\\mathbb N}\\equiv\\mathsf{KPI}^r+\\mathsf{IND}_{\\mathbb N}$ の中央の理論は、両側と強さが合わない。脚注によれば $\\mathsf{KPN}$ と $\\mathsf{KPI}$ は Jäger 1986 の $\\mathsf{KPu}$ と $\\mathsf{KPi}$ で、Jäger 1986 では $|\\mathsf{KPu}^r+\\mathsf{IND}_{\\mathbb N}|=\\varphi_{\\varepsilon_0}(0)<\\Gamma_0=|\\mathsf{KPi}^0|\\le|\\mathsf{KPi}^r+\\mathsf{IND}_{\\mathbb N}|$ となる。"
+      "$\\Sigma^1_2\\text{-}\\mathsf{AC}\\equiv\\mathsf{KPN}^r+\\mathsf{IND}\\equiv\\mathsf{KPI}^r+\\mathsf{IND}$ の中央の理論は、両側と強さが合わない。脚注によれば $\\mathsf{KPN}$ と $\\mathsf{KPI}$ は Jäger 1986 の $\\mathsf{KPu}$ と $\\mathsf{KPi}$ で、Jäger 1986 では $|\\mathsf{KPu}^r+\\mathsf{IND}|=\\varphi_{\\varepsilon_0}(0)<\\Gamma_0=|\\mathsf{KPi}^0|\\le|\\mathsf{KPi}^r+\\mathsf{IND}|$ となる。"
      ],
-     "effect": "両端の同等性には影響しない。中央を Jäger 1986 の $\\mathsf{KP}\\beta^r+\\mathsf{IND}_{\\mathbb N}$ とすれば強さは合うが、著者の意図は分からない。",
+     "effect": "両端の同等性には影響しない。中央を Jäger 1986 の $\\mathsf{KP}\\beta^r+\\mathsf{IND}$ とすれば強さは合うが、著者の意図は分からない。",
      "version": "刊行版と公開稿",
      "refs": []
     }

@@ -1,0 +1,20 @@
+/* 検索のページの部品（ordinal-search.css）に、公理の名前の分だけを足す */
+.ordinal-axioms .tool{margin-top:28px}
+.ordinal-axioms h2{margin-top:52px}
+.ordinal-axioms .ax:not(tr){margin-top:36px;scroll-margin-top:16px}
+.ordinal-axioms .ax h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin:0 0 8px;font-size:19px}
+.ordinal-axioms .ja{font-size:16px}
+.ordinal-axioms .f{overflow-x:auto;overflow-y:hidden;padding:8px 0}
+.ordinal-axioms .cond{margin:0 0 8px;font-size:14.5px}
+.ordinal-axioms table{table-layout:fixed;margin:10px 0 14px;border-top:1px solid var(--ink);font-size:15px}
+.ordinal-axioms td{overflow-wrap:anywhere}
+.ordinal-axioms td .m{display:block}
+.ordinal-axioms ul{max-width:none;margin:0;padding:0;list-style:none}.ordinal-axioms li{margin:0}
+.ordinal-axioms .more{margin:0}
+.ordinal-axioms .dif{margin-top:28px}.ordinal-axioms .dif h3{margin:0 0 6px}.ordinal-axioms .dif p{margin:0 0 6px}
+@media (max-width:640px){
+  .ordinal-axioms thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ordinal-axioms :is(table,tbody){display:block}
+  .ordinal-axioms tr:not([hidden]){display:grid;gap:2px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .ordinal-axioms td{padding:0;border:0;overflow-x:auto;overflow-y:hidden}
+}
