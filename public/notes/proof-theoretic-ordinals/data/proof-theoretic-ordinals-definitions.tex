@@ -3060,7 +3060,9 @@ $\widehat{\mathsf{ID}}_{<\omega}$ の基礎を、$\mathsf{PA}$ から $\mathsf{I
 
 帰納法を初等的な式に限ると、$\widehat{\mathsf{EID}}_1$ は $\widehat{\mathsf{ID}}_1$ の、$\widetilde{\mathsf{EID}}_1$ は $\mathsf{ID}_1$ の保存拡大になる（注意7、p.9）。
 
-順序数の定義は p.5 にある。$\mathsf{EID}_1$ の作用素の式に自由述語を許さない場合、値は $\varepsilon_{\varepsilon_0}$ になる（Jäger–Strahm 1995 注意35）。
+論文の順序数は、固定の述語 $U$ についての超限帰納法 $\mathsf{TI}(\prec,U)$ で定義されている（p.5）。$\widehat{\mathsf{EID}}_1$ の論文の値は $\varphi_{\varepsilon_{\varepsilon_0}}(0)$ で、$(\Pi^0_1\text{-}\mathsf{CA})_{<\varepsilon_{\varepsilon_0}}$ とも証明論的に同等である。下界の証明では、作用素の式に $U$ が現れることが欠かせない（注意35、p.25）。
+
+作用素の式には集合変数が入らないので、全ての集合 $X$ についての超限帰納法で測った WO の値は、これより小さい $\varepsilon_{\varepsilon_0}$ である。下界は $\mathsf{ACA}$ を含むことによる。上界は、この一覧で導いた。不動点を固定した構造をとり、$X$ を含む式の証明からカットを除く。
 \item[共通の公理と記法] \hyperref[def:ax-2]{一階算術と原始再帰関数}
 \end{description}
 出典: \cite{JagerStrahm1995}
@@ -3082,6 +3084,10 @@ $\widehat{\mathsf{ID}}_{<\omega}$ の基礎を、$\mathsf{PA}$ から $\mathsf{I
 \item[注] 公理は Jäger–Strahm 1995 pp.3–5、値は系41（p.27）、系55（p.31）、系62（p.33）。
 
 数学的帰納法も制限した版は、順に $\mathsf{PA}$、$\widehat{\mathsf{ID}}_1$、$\mathsf{ID}_1$ と同等である（系6、p.8）。
+
+論文の順序数は、固定の述語 $U$ についての超限帰納法 $\mathsf{TI}(\prec,U)$ で定義されている（p.5）。$\widehat{\mathsf E}_\Omega$ の論文の値は $\varphi_{\varepsilon_{\varepsilon_0}}(0)$ で、$(\Pi^0_1\text{-}\mathsf{CA})_{<\varepsilon_{\varepsilon_0}}$ とも証明論的に同等である。下界の証明では、作用素の式に $U$ が現れることが欠かせない（注意35、p.25）。
+
+作用素の式には集合変数が入らないので、全ての集合 $X$ についての超限帰納法で測った WO の値は、これより小さい $\varepsilon_{\varepsilon_0}$ である。下界は $\mathsf{ACA}$ を含むことによる。上界は、この一覧で導いた。順序数と、帰納的定義の段階を固定した構造をとり、$X$ を含む式の証明からカットを除く。
 \item[共通の公理と記法] \hyperref[def:ax-2]{一階算術と原始再帰関数}
 \end{description}
 出典: \cite{JagerStrahm1995}
@@ -5384,15 +5390,18 @@ Feferman の $\mathsf T_0$ に、初等的内包と直和で閉じた宇宙が�
 $\mathsf{TON}(\mu)+\mathsf{Set}\text{-}\mathsf{IND}$ の理論で、数の帰納法を、関数の値や正の式についてのものに替えた理論である。
 
 \begin{description}
-\item[言語] $\mathcal L(\mathsf{TON})\cup\{\mu\}$
+\item[言語] $\mathcal L(\mathsf{TON})\cup\{\mu,U,\mathbf c_U\}$
 \item[基礎] $\mathsf{TON}$
 \item[$\mu$ の公理] $\begin{aligned}&(f:N\to N)\leftrightarrow\mu f\in N\\&(f:N\to N)\land\exists x\in N\,(fx=0)\to f(\mu f)=0\end{aligned}$
+\item[$U$ の特性関数] $\forall x\in N\,\big[(\mathbf c_Ux=0\lor\mathbf c_Ux=1)\land(U(x)\leftrightarrow\mathbf c_Ux=0)\big]$
 \item[作用の帰納法 $\mathsf O\text{-}\mathsf{IND}$] $f0=0\land\forall x\in N\,(fx=0\to f(x^\prime)=0)\to\forall x\in N\,(fx=0)$
 \item[$N$ の帰納法 $\mathsf N\text{-}\mathsf{IND}$] $f0\in N\land\forall x\in N\,(fx\in N\to f(x^\prime)\in N)\to\forall x\in N\,(fx\in N)$
 \item[式を制限した帰納法] $\psi(0)\land\forall x\in N\,(\psi(x)\to \psi(x^\prime))\to\forall x\in N\,\psi(x)\quad(\psi\in\Sigma^{+}\text{ または }\psi\in\mathsf F^{+})$
 \item[補足] $\mathsf F^{+}$ は、$N$ が正に現れる式の全体、$\Sigma^{+}$ は、そのうち、全称量化の範囲を制限した式の全体である。$\mathsf{TON}$ の公理は $\mathsf{TON}+\mathsf{Set}\text{-}\mathsf{IND}$ の項目にある。
 \item[文献での書き方] $\mathsf{TON}(\mu)+\mathsf O\text{-}\mathsf{IND}$ は $\mathsf{TON}(\mu)+(\mathsf O\text{-}\mathsf I_N)$、$\mathsf{TON}(\mu)+\mathsf N\text{-}\mathsf{IND}$ は $\mathsf{TON}(\mu)+(\mathsf N\text{-}\mathsf I_N)$、$\mathsf{TON}(\mu)+\Sigma^{+}\text{-}\mathsf{IND}$ は $\mathsf{TON}(\mu)+(\Sigma^{+}\text{-}\mathsf I_N)$、$\mathsf{TON}(\mu)+\mathsf F^{+}\text{-}\mathsf{IND}$ は $\mathsf{TON}(\mu)+(\mathsf F^{+}\text{-}\mathsf I_N)$ と書かれている。
-\item[注] 帰納法の形は Strahm 1996 §2 にある。
+\item[注] 順序数は、$N$ の部分である自由な述語 $U$ についての超限帰納法で測る。そのために、$U$ の特性関数 $\mathbf c_U$ を仮定する（Strahm 1996 p.67）。
+
+帰納法の形は Strahm 1996 §2 にある。
 
 結果は系109 と定理110（pp.82–83）で、関数の外延性の公理を加えても同じである。どれも、\hyperref[def:C32]{$\mathsf{PA}^{\mathrm r}_{\Omega}+\Sigma^{\Omega}\text{-}\mathsf{IND}$} の理論や $(\Pi^0_1\text{-}\mathsf{CA})_{<\omega^\omega}$ と証明論的に同等である。
 

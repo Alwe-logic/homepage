@@ -3,10 +3,10 @@
     {
       "date": "2026-12-25", "count": 371,
       "rows": ["Schütte 1977 と Schütte 1952 の体系の4件を加えた。証明の長さを自律的に限った体系（$\\mathrm{EN}^{*}$ と $\\mathrm{EA}^{*}$、$\\mathrm{DA}^{*}$ と $\\mathrm{RA}^{*}$）、段が有限の分岐解析 $\\mathsf{RA}_{<\\omega}$、弱い式だけの二階算術 $\\mathrm{PA}_{\\omega}$"],
-      "values": ["Sato 2019 による11件の尺度を、「WO と一致すると判断」から「WO」に改めた。値は変えていない", "検索とデータで、$\\mathsf{BH}$ の区分を「非可述的」に直した", "WO でない尺度の値に、WO との関係とその根拠を書いた。確かめられないものは「未確認」とした", "$\\mathsf{FP}_0^{-}$ の値を、$\\varphi_{\\varepsilon_0}(0)$ から WO の値 $\\varepsilon_0$ に直した。前の値は、関係記号についての超限帰納法で測ったものだった", "$\\mathsf{KPu}^0+(\\mathcal U_n)$、$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$、$\\mathsf{UTN}_k$、$\\mathsf{UTN}_k+(\\mu)$ の値を、算術の文の強さに当たる $a_n$、$a_n$、$a_k$、$a_{k+1}$ から、WO の値 $\\varepsilon_0$、$\\varphi_{\\varepsilon_0}(0)$、$\\varepsilon_0$、$\\varepsilon_0$ に直した。初めの二つは値が違うので、行を分けた"],
-      "fixes": ["$\\vartheta$ の定義域を明記し、定義域の外にある $\\vartheta(\\varepsilon_{\\Omega+1})$ を別に定義した", "$\\mathsf{ID}_{<\\omega}$ の注で、Martin-Löf 1971 が挙げる段ごとの値は、$n=1,2,3$ について証明済みとされていることを書いた", "$\\Pi^1_1\\text{-}\\mathsf{CA}$ の注で、同等な理論が $\\mathsf{W}\\text{-}\\mathsf{ID}_\\nu$ の $\\nu=\\omega$ の場合であることを明記した", "$\\mathsf{PA}(X)$ の注で「証明は書かれていない」としていた、自律的な証明の長さの限界 $\\varphi_2(0)$ について、Schütte 1977 の定理23.6 に証明があることを書いた", "$\\Pi^1_1\\text{-}\\mathsf{CA}_0$ の下界の典拠に Schütte 1977 の定理29.10(a) を、$\\Delta^1_1\\text{-}\\mathsf{CA}$ の上界の典拠に Jäger–Schütte 1980 を加えた", "Cantini–Crosilla 2012 の題名を直した", "$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ と $\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ の注で、$\\mathsf{ACA}_0$ と順序数が同じでも証明論的に強い理由を説明した"],
+      "values": ["Sato 2019 による11件の尺度を、「WO と一致すると判断」から「WO」に改めた。値は変えていない", "検索とデータで、$\\mathsf{BH}$ の区分を「非可述的」に直した", "WO でない尺度の値に、WO との関係とその根拠を書いた。確かめられないものは「未確認」とした", "$\\mathsf{FP}_0^{-}$ の値を、$\\varphi_{\\varepsilon_0}(0)$ から WO の値 $\\varepsilon_0$ に直した。前の値は、関係記号についての超限帰納法で測ったものだった", "$\\mathsf{KPu}^0+(\\mathcal U_n)$、$\\mathsf{KPu}^0+\\mathsf{IND}+(\\mathcal U_{n-1})$、$\\mathsf{UTN}_k$、$\\mathsf{UTN}_k+(\\mu)$ の値を、算術の文の強さに当たる $a_n$、$a_n$、$a_k$、$a_{k+1}$ から、WO の値 $\\varepsilon_0$、$\\varphi_{\\varepsilon_0}(0)$、$\\varepsilon_0$、$\\varepsilon_0$ に直した。初めの二つは値が違うので、行を分けた", "$\\widehat{\\mathsf{EID}}_1$ と $\\widehat{\\mathsf E}_\\Omega$ の値を、WO の値 $\\varepsilon_{\\varepsilon_0}$ に直した。Jäger–Strahm 1995 の値 $\\varphi_{\\varepsilon_{\\varepsilon_0}}(0)$ は、作用素の式にも現れる固定の述語についての超限帰納法で測ったもの"],
+      "fixes": ["$\\vartheta$ の定義域を明記し、定義域の外にある $\\vartheta(\\varepsilon_{\\Omega+1})$ を別に定義した", "$\\mathsf{ID}_{<\\omega}$ の注で、Martin-Löf 1971 が挙げる段ごとの値は、$n=1,2,3$ について証明済みとされていることを書いた", "$\\Pi^1_1\\text{-}\\mathsf{CA}$ の注で、同等な理論が $\\mathsf{W}\\text{-}\\mathsf{ID}_\\nu$ の $\\nu=\\omega$ の場合であることを明記した", "$\\mathsf{PA}(X)$ の注で「証明は書かれていない」としていた、自律的な証明の長さの限界 $\\varphi_2(0)$ について、Schütte 1977 の定理23.6 に証明があることを書いた", "$\\Pi^1_1\\text{-}\\mathsf{CA}_0$ の下界の典拠に Schütte 1977 の定理29.10(a) を、$\\Delta^1_1\\text{-}\\mathsf{CA}$ の上界の典拠に Jäger–Schütte 1980 を加えた", "Cantini–Crosilla 2012 の題名を直した", "$\\mathsf{FP}_n\\text{-}\\mathsf{ACA}_0$ と $\\mathsf{FP}\\text{-}\\mathsf{ACA}_0$ の注で、$\\mathsf{ACA}_0$ と順序数が同じでも証明論的に強い理由を説明した", "$\\mathsf{TON}(\\mu)+\\mathsf N\\text{-}\\mathsf{IND}$ などの定義に、順序数を測るための自由な述語とその特性関数を加えた"],
       "pages": ["検索、理論の比較、関係と年表、記法と尺度、未解決と未確認、証明の検証、データの各ページを加えた", "結果ごとに URL を付けた", "バッハマン・ハワード順序数以上の結果に、上界と下界の根拠を加え、導出のもとの結果をたどれるようにした", "バッハマン・ハワード順序数より小さい結果などにも、上界と下界の根拠を加えた。確かめられないものは「未整理」のままにした", "同じ公理の名前と式の書き方をそろえ、文献での書き方を理論の定義に加えた。文献での名前との対応を「公理の名前」のページにまとめた", "Schütte 1977 の体系の名前（$\\mathrm{EN}$、$\\mathrm{EA}$、$\\mathrm{DA}$、$\\mathrm{GPA}$）を、対応する理論の定義に加え、名前で検索できるようにした"],
-      "pulls": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+      "pulls": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
     },
     {
       "date": "2026-12-24", "count": 366,
@@ -19,6 +19,7 @@
     { "date": "2026-12-22", "count": 159, "pages": ["一覧を公開した"], "pulls": [1] }
   ],
   "versions": [
+    ["2026-12-25T12:46+09:00", "19ed1614c8dff6e6f52e97e91395b208bb3c7fd6", "有限個の許容集合や宇宙を持つ理論の値を直した版"],
     ["2026-12-25T11:06+09:00", "49551e42a381f861955789f33d1d85590d99dcc1", "4件の値を WO との一致が未確認と改めた版"],
     ["2026-12-25T11:00+09:00", "08b0a7189e5a94f844bd38b8c7efe6d9de3657c5", "FP の説明を加え、値を直した版"],
     ["2026-12-25T09:41+09:00", "b68d9f4eacc2d15c3bd1c79fa489596c9f22224d", "Schütte の体系を加えた版"],
