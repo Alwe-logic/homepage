@@ -3078,7 +3078,7 @@ $\widehat{\mathsf{ID}}_{<\omega}$ の基礎を、$\mathsf{PA}$ から $\mathsf{I
 \item[不動点] $\forall x\,(\varphi(P_\varphi,x)\leftrightarrow P_\varphi(x))$
 \item[閉性] $\forall x\,(\varphi(P_\varphi,x)\to P_\varphi(x))$
 \item[最小性] $\forall x\,(\varphi(\psi,x)\to \psi(x))\to\forall x\,(P_\varphi(x)\to \psi(x))$
-\item[補足] 三つの理論は、帰納法と初等的内包を共通に持つ。$\widehat{\mathsf{EID}}_1$ には不動点の公理を、残りの二つには閉性と最小性を加える。最小性の $\psi$ は、$\widetilde{\mathsf{EID}}_1$ では束縛された集合変数を含まない式に限り、$\mathsf{EID}_1$ では $\mathcal L_2^{\mathrm{FP}}$ の任意の式とする。
+\item[補足] 作用素の式 $\varphi$ は、$X$ と $x$ の他に自由変数を持たず、固定の述語 $U$ を含んでよい。初等的内包の $\psi$ は、他の自由な集合変数を含んでよいが、新しく作る集合 $X$ を含まない。三つの理論は、帰納法と初等的内包を共通に持つ。$\widehat{\mathsf{EID}}_1$ には不動点の公理を、残りの二つには閉性と最小性を加える。最小性の $\psi$ は、$\widetilde{\mathsf{EID}}_1$ では束縛された集合変数を含まない式に限り、$\mathsf{EID}_1$ では $\mathcal L_2^{\mathrm{FP}}$ の任意の式とする。
 \item[注] 公理は Jäger–Strahm 1995 pp.8–9、値は系41（p.27）、系55（p.31）、系62（p.33）。
 
 帰納法を初等的な式に限ると、$\widehat{\mathsf{EID}}_1$ は $\widehat{\mathsf{ID}}_1$ の、$\widetilde{\mathsf{EID}}_1$ は $\mathsf{ID}_1$ の保存拡大になる（注意7、p.9）。
@@ -3103,7 +3103,7 @@ $\widehat{\mathsf{ID}}_{<\omega}$ の基礎を、$\mathsf{PA}$ から $\mathsf{I
 \item[初等的内包] $\exists X\,\forall x\,(x\in X\leftrightarrow \psi(x))\quad(\psi\text{ は束縛された集合変数を含まない})$
 \item[全ての式の数学的帰納法] $\psi(0)\land\forall x\,(\psi(x)\to \psi(x+1))\to\forall x\,\psi(x)$
 \item[順序数についての帰納法] $\forall\xi\,\big(\forall\eta<\xi\,\psi(\eta)\to \psi(\xi)\big)\to\forall\xi\,\psi(\xi)$
-\item[補足] 順序数についての帰納法は、$\mathsf E_\Omega$ では全ての式に認める。$\widetilde{\mathsf E}_\Omega$ では束縛された集合変数を含まない式に、$\widehat{\mathsf E}_\Omega$ では、順序数の量化が全て有界で集合変数を含まない式（$\Delta^{\Omega}_0$ 式）に限る。$\psi^{\xi}$ は、$\psi$ の有界でない順序数の量化を $\xi$ 未満に制限した式である。
+\item[補足] 作用素の式 $\varphi$ は、$X$ と $x$ の他に自由変数を持たず、固定の述語 $U$ を含んでよい。初等的内包の $\psi$ は、他の自由な集合変数を含んでよいが、新しく作る集合 $X$ を含まない。順序数についての帰納法は、$\mathsf E_\Omega$ では全ての式に認める。$\widetilde{\mathsf E}_\Omega$ では束縛された集合変数を含まない式に、$\widehat{\mathsf E}_\Omega$ では、順序数の量化が全て有界で集合変数を含まない式（$\Delta^{\Omega}_0$ 式）に限る。$\psi^{\xi}$ は、$\psi$ の有界でない順序数の量化を $\xi$ 未満に制限した式である。
 \item[注] 公理は Jäger–Strahm 1995 pp.3–5、値は系41（p.27）、系55（p.31）、系62（p.33）。
 
 数学的帰納法も制限した版は、順に $\mathsf{PA}$、$\widehat{\mathsf{ID}}_1$、$\mathsf{ID}_1$ と同等である（系6、p.8）。
@@ -3290,10 +3290,10 @@ Pohlers 2009 系12.7.4（p.331）で、$\mathsf{ATR}_0$ と合わせて、WO の
 \item[大域的収集を含む版] $\mathsf{KPi}_{1}=\mathsf{KPl}_{1}+\Delta_0\text{-}\mathsf{Coll}$
 \item[文献での書き方] $\mathsf{KPl}_{1}$ は $\mathsf{KPl}^{1}$、$\mathsf{KPi}_{1}$ は $\mathsf{KPi}^{1}$ と書かれている。
 \item[参照箇所] Bärtschi–Jäger 2020 定理17(2–3)
-\item[注] 証明できる算術文は、それぞれ $\mathsf{ATR}$、$\widehat{\mathsf{ID}}_{<\varepsilon_{0}}$ と一致する。
+\item[注] 証明できる算術文は、それぞれ $\mathsf{ATR}$、$\widehat{\mathsf{ID}}_{<\varepsilon_{0}}$ と一致する。Strahm 2000a（p.13）にも、同じ関係が書かれている。
 \item[共通の公理と記法] \hyperref[def:ax-20]{Bärtschi–Jäger 2020 の自然数を原子とする基礎理論}、\hyperref[def:ax-19]{集合論の基礎部分と反映先}、\hyperref[def:ax-14]{分出・収集・置換と集合帰納法}、\hyperref[def:ax-15]{KP・許容性・集合論の反映}
 \end{description}
-出典: \cite{BartschiJager2020}
+出典: \cite{BartschiJager2020,Strahm2000a}
 
 \phantomsection\subsection*{$\mathsf{KPl}$ ／ $\mathsf{KPi}$ [Bärtschi–Jäger 2020]}\label{def:D04}
 \hyperref[def:D03]{$\mathsf{KPl}_1$} に、制限のない集合帰納法を加える。
@@ -5411,7 +5411,7 @@ $\mathsf{Lim}$ を加えた理論の値は定理3（p.125）、$2\text{-}\mathsf
 \item[直和] $\Re(a)\land\forall x\mathrel{\dot\in}a\,\Re(fx)\to\Re(\mathbf j(a,f))\land\forall x\,\big(x\mathrel{\dot\in}\mathbf j(a,f)\leftrightarrow\exists y,z\,(x=(y,z)\land y\mathrel{\dot\in}a\land z\mathrel{\dot\in}fy)\big)$
 \item[略記（整礎な型）] $\mathfrak I(W):\!\iff\forall X\,\Big(\forall x\,\big(\forall y\,((y,x)\in W\to y\in X)\to x\in X\big)\to\forall x\,(x\in X)\Big)$
 \item[全ての式の超限帰納法 $(\mathcal L\text{-}\mathsf{TI})$] $\mathfrak I(W)\land\forall x\,\big(\forall y\,((y,x)\in W\to \varphi(y))\to \varphi(x)\big)\to\forall x\,\varphi(x)\quad(\varphi\text{ は任意の式})$
-\item[注] 公理は Sato 2015 定義4、7、8（pp.9–11）。原典では、集合の合併に当たる演算 $\mathbf{un}$ を使い、$\mathfrak I$ を基本の述語として、型の上の超限帰納法などの公理で定める。ここに書いた略記で $\mathfrak I$ を解釈すれば、基礎の理論の強さは変わらない（定義4 の後の説明）。$\mathsf{KP}$ と互いに解釈できる（定理12、定理59(ii$'$)、p.30）。
+\item[注] 公理は Sato 2015 定義4、7、8（pp.9–11）。原典では、集合の合併に当たる演算 $\mathbf{un}$ を使い、$\mathfrak I$ を基本の述語として、型の上の超限帰納法などの公理で定める。ここに書いた略記で $\mathfrak I$ を解釈すれば、基礎の理論の強さは変わらない（定義4 の後の説明）。証明できる算術文は $\mathsf{KP}$ と一致する。上界は、この理論を $\mathsf{KP}$ で解釈できることによる（定理12）。下界は、$\mathsf{KP}$ が、直和の公理を除いた理論の、$\Pi^1_1$ 文についての保存拡大であることによる（定理59(ii$'$)、p.30）。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
 \end{description}
 出典: \cite{Sato2015}
