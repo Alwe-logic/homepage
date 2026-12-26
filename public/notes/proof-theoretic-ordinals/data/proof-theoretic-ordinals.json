@@ -1974,7 +1974,7 @@
   {
    "id": "r-I42-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I42-1",
-   "theory": "$\\mathsf{EETJ}_0$、$\\mathsf{EETJ}_0+(\\mathsf{ch})$",
+   "theory": "$\\mathsf{EETJ}_0$",
    "value": "$\\varepsilon_{0}$",
    "ordinal": "epsilon0",
    "kind": "exact",
@@ -1987,6 +1987,36 @@
    "sources": [
     "Probst2005b"
    ]
+  },
+  {
+   "id": "r-I42-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I42-2",
+   "theory": "$\\mathsf{EETJ}_0+(\\mathsf{ch})$",
+   "value": "$\\varepsilon_{0}$",
+   "ordinal": "epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Probst2005b",
+    "locator": "§III.3.5"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-I42-1"
+    ]
+   },
+   "definitions": [
+    "I42"
+   ],
+   "sources": [
+    "Probst2005b"
+   ],
+   "note": "選択の規則を、定義の画面の形で置いた場合の値。Probst 2005b の証明を、この形の規則に当てはめた"
   },
   {
    "id": "r-B58-1",
@@ -3380,7 +3410,7 @@
   {
    "id": "r-I43-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I43-1",
-   "theory": "$\\mathsf{EETJ}_0+(\\mathsf{it}_N)$、$\\mathsf{EETJ}_0+(\\mathsf{it}_N)+(\\mathsf{ch})$",
+   "theory": "$\\mathsf{EETJ}_0+(\\mathsf{it}_N)$",
    "value": "$\\varphi_{\\omega}(0)$",
    "ordinal": "phi-omega0",
    "kind": "exact",
@@ -3393,6 +3423,36 @@
    "sources": [
     "Probst2005b"
    ]
+  },
+  {
+   "id": "r-I43-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I43-2",
+   "theory": "$\\mathsf{EETJ}_0+(\\mathsf{it}_N)+(\\mathsf{ch})$",
+   "value": "$\\varphi_{\\omega}(0)$",
+   "ordinal": "phi-omega0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Probst2005b",
+    "locator": "補題III.3.13"
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "これを含むこと",
+    "via": [
+     "r-I43-1"
+    ]
+   },
+   "definitions": [
+    "I43"
+   ],
+   "sources": [
+    "Probst2005b"
+   ],
+   "note": "選択の規則を、定義の画面の形で置いた場合の値。Probst 2005b の証明を、この形の規則に当てはめた"
   },
   {
    "id": "r-I45-1",
@@ -4786,9 +4846,8 @@
    "field": "明示数学",
    "wo": "same",
    "upper": {
-    "status": "cited",
-    "source": "Probst2005b",
-    "locator": "p.149"
+    "status": "derived",
+    "locator": "証明の検証のページ"
    },
    "lower": {
     "status": "cited",
@@ -4801,7 +4860,7 @@
    "sources": [
     "Probst2005b"
    ],
-   "note": "$\\mathsf{ATR}_0$ と同じ値になることは、同論文では他の文献の引用"
+   "note": "$\\mathsf{ATR}_0$ と同じ値になることは、同論文では他の文献の引用。上界の証明を、証明の検証のページに書いた"
   },
   {
    "id": "r-J18-1",
@@ -6525,13 +6584,13 @@
    "value": "$\\varphi(\\omega,0,0)$",
    "ordinal": "phi-omega-0-0",
    "kind": "exact",
-   "basis": "定理",
+   "basis": "導出",
    "field": "明示数学",
    "wo": "same",
    "upper": {
-    "status": "proof",
+    "status": "derived",
     "source": "Probst2005b",
-    "locator": "補題III.3.9"
+    "locator": "定理III.3.10"
    },
    "lower": {
     "status": "derived",
@@ -6546,7 +6605,8 @@
    ],
    "sources": [
     "Probst2005b"
-   ]
+   ],
+   "note": "選択の規則を、定義の画面の形で置いた場合の値。Probst 2005b の証明を、この形の規則に当てはめた"
   },
   {
    "id": "r-I11-1",
@@ -25028,7 +25088,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\chi$ はこの言語の任意の式とする。最小不動点の作用素は一階算術の式で、第 $m$ 段の不動点の作用素は、一つ前の段までの述語を使った式で書く。"
+      "$\\chi$ はこの言語の任意の式とする。作用素を表す式 $\\varphi(P,x)$ では、$P$ は正にだけ現れる。最小不動点の作用素は一階算術の式で、第 $m$ 段の不動点の作用素は、一つ前の段までの述語を使った式で書く。前の段の述語は、負に現れてもよい。"
      ]
     },
     {
@@ -25322,14 +25382,14 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "論理結合子は $\\land,\\lor,\\exists$ だけで、シークエントで書く。$\\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。述語についての公理は $\\mathcal U_1(\\mathsf{NFA})$ のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。"
+      "論理結合子は $\\land,\\lor,\\exists$ だけで、シークエントで書く。$\\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\\mathcal U_0$ の言語の式だけで書かれたものに限る。述語についての公理は $\\mathcal U_1(\\mathsf{NFA})$ のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\\mathsf f$ は、公理を置かない新しい定数である。$\\prec$ は、値が $0$ か $1$ であると $\\mathcal U_0(\\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\\mathcal U_0(\\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。"
      ]
     },
     {
      "label": "参照箇所",
      "formula": false,
      "content": [
-      "Feferman–Strahm 2010 定理21（p.35）"
+      "Feferman–Strahm 2010 pp.23–24、28–30、定理21（p.35）"
      ]
     },
     {
@@ -25442,7 +25502,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "部分項の論理で書く。代入規則の前提 $\\varphi(P)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。"
+      "部分項の論理で書く。代入規則の前提 $\\varphi(P)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\\varphi$ を作る式 $\\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。"
      ]
     },
     {
@@ -26349,7 +26409,8 @@
      "content": [
       "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
       "公理は Probst 2005b pp.29–31、規則は p.148。",
-      "値は補題III.3.7（p.148）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
+      "値は補題III.3.7（p.148）。後者の値は、この一覧の形の規則について、同論文の §III.3.5 の証明を当てはめて導いた。名前を作る各段で、$\\mathbf{ch}\\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。",
+      "同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
      ]
     }
    ],
@@ -26432,7 +26493,8 @@
      "content": [
       "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
       "規則は Probst 2005b p.148、階層の定義は pp.140–141、$\\mathbf{hier}$ は補題III.3.1（p.143）。",
-      "値は補題III.3.8（p.149）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
+      "値は補題III.3.8（p.149）。後者の値は、この一覧の形の規則について、同論文の補題III.3.13 の証明を当てはめて導いた。名前を作る各段で、$\\mathbf{ch}\\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。",
+      "同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
      ]
     }
    ],
@@ -26519,7 +26581,8 @@
       "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
       "公理は Probst 2005b p.149、階層の定義は pp.140–141。",
       "値は補題III.3.9（p.149）。",
-      "左の理論の値は、本文では他の文献を引いて述べられている。",
+      "左の理論の値は、本文では他の文献を引いて述べられている。上界の証明を「証明の検証」に書いた。",
+      "右の理論の値は、この一覧の形の規則について、同論文の定理III.3.10 の証明を当てはめて導いた。名前を作る各段で、$\\mathbf{ch}\\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。",
       "右の理論の下界は、$\\Sigma^1_1\\text{-}\\mathsf{TDC}$ を含むことによる。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
      ]
     }
@@ -26963,7 +27026,7 @@
      "label": "極小な宇宙",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&(\\psi(X)\\leftrightarrow \\varphi(X))\\land\\exists D\\,(\\varphi(D)\\land\\mathsf U(D))\\\\&\\to\\exists D\\,\\big[\\varphi(D)\\land\\mathsf U(D)\\land\\forall X\\mathrel{\\dot\\in}D\\,(\\mathsf U(X)\\to\\neg \\varphi(X))\\big]\\\\&(\\varphi\\in\\mathrm{rel}\\text{-}\\Sigma^1_1(\\mathsf U),\\ \\psi\\in\\mathrm{rel}\\text{-}\\Pi^1_1(\\mathsf U))\\end{aligned}$"
+      "$\\begin{aligned}&\\forall X\\,(\\psi(X)\\leftrightarrow \\varphi(X))\\land\\exists D\\,(\\varphi(D)\\land\\mathsf U(D))\\\\&\\to\\exists D\\,\\big[\\varphi(D)\\land\\mathsf U(D)\\land\\forall X\\mathrel{\\dot\\in}D\\,(\\mathsf U(X)\\to\\neg \\varphi(X))\\big]\\\\&(\\varphi\\in\\mathrm{rel}\\text{-}\\Sigma^1_1(\\mathsf U),\\ \\psi\\in\\mathrm{rel}\\text{-}\\Pi^1_1(\\mathsf U))\\end{aligned}$"
      ]
     },
     {
@@ -26992,6 +27055,7 @@
      "formula": false,
      "content": [
       "公理は Rüede 2000 p.21。",
+      "極小な宇宙の公理は、出典では、前件の同値に $\\forall X$ を付けずに書かれている。この一覧では、$\\mathrm{rel}\\text{-}\\Delta^1_1(\\mathsf U)$ 式について極小であるという p.23 の説明に合わせて、$\\forall X$ を付けた。どちらの形でも値は変わらない。証明は「証明の検証」に書いた。",
       "値は定理90（p.120）。",
       "線形性を強めた $\\mathsf{MUT}^{=}_0$ と $\\mathsf{MUT}^{=}$ も、それぞれ同じ値を持つことが、証明の中で示される（p.121）。",
       "順序数の定義は p.17 にある。"
@@ -28958,7 +29022,7 @@
      "label": "前順序",
      "formula": true,
      "content": [
-      "$\\mathrm{PRWO}(X):\\!\\iff X\\text{ は、}\\preceq_X\\text{ とその狭義の部分 }\\prec_X\\text{ の組を表す整礎な前順序である}$"
+      "$\\begin{aligned}\\mathrm{PRWO}(X):\\!\\iff{}&\\forall x,y\\,\\big(x\\preceq_Xy\\leftrightarrow x\\preceq_Xx\\land(y\\preceq_Xy\\to\\neg(y\\prec_Xx))\\big)\\\\&\\land\\forall x,y\\,\\big(x\\prec_Xy\\leftrightarrow x\\preceq_Xy\\land\\neg(y\\preceq_Xx)\\big)\\\\&\\land{\\preceq_X}\\text{ と }{\\prec_X}\\text{ は推移的}\\land{\\prec_X}\\text{ は整礎}\\end{aligned}$"
      ]
     },
     {
@@ -28979,7 +29043,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\varphi$ は $X$ について正でなくてもよい。$X$ の表す前順序は、帰納的定義の段階の順序である。"
+      "$\\varphi$ は $X$ について正でなくてもよい。$X$ は二つの関係 $\\preceq_X$ と $\\prec_X$ の組を表し、段階の順序に当たる。$x\\preceq_Xx$ となるのは、$x$ が帰納的定義の閉包に入るときだけである。閉包に入らない $y$ については、閉包の全ての元 $x$ で $x\\prec_Xy$ となるが、$y\\preceq_Xy$ は成り立たない。"
      ]
     },
     {
@@ -34343,6 +34407,7 @@
      "label": "注",
      "formula": false,
      "content": [
+      "有限段の理論 $p_2^{\\,n+2}(\\mathsf{ACA}_0)$ の値は、出典では $\\varphi$ の引数の $0$ が一つ足りないと考えられる（$\\mathsf{ACA}_0+\\Pi^1_2\\text{-}\\omega\\mathsf{RFN}(\\Sigma^1_1\\text{-}\\mathsf{TDC}_0)$ の注）。全体の値は変わらない。",
       "下界は Probst 2017 例II.5.21(xvi) にある。",
       "上界は、$\\Pi^1_3$ 反映の理論 $\\Pi^1_2\\text{-}\\mathsf{BI}_0$に含まれることによる。"
      ]
@@ -34359,7 +34424,8 @@
     "Probst2017"
    ],
    "links": [
-    "B03"
+    "B03",
+    "B20"
    ]
   },
   {
@@ -34481,14 +34547,14 @@
      "label": "不動点（$\\mathsf{FP}_0$）",
      "formula": true,
      "content": [
-      "$\\exists X\\,\\forall x\\,(x\\in X\\leftrightarrow \\varphi(X,x))$"
+      "$\\exists X\\,\\forall x\\,(x\\in X\\leftrightarrow \\chi(X,x,\\vec y,\\vec Y))\\quad(\\chi\\in\\mathrm{Ar},\\ X\\text{ は正に現れる})$"
      ]
     },
     {
      "label": "補足",
      "formula": false,
      "content": [
-      "$P_\\varphi$ は、作用素 $\\varphi$ の最小の不動点を表す記号である。$\\mathsf{LFP}$ の式 $\\varphi$ に、集合パラメータはない。"
+      "$P_\\varphi$ は、作用素 $\\varphi$ の最小の不動点を表す記号である。$\\mathsf{LFP}$ の式 $\\varphi$ に、集合パラメータはない。不動点の公理の式 $\\chi$ には、集合パラメータ $\\vec Y$ を許す。許さない形は $\\mathsf{LFP}$ から出るので、理論は強くならない。"
      ]
     },
     {

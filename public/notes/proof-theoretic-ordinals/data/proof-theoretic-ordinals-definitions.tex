@@ -1511,11 +1511,13 @@ $\Sigma^1_2$ の従属選択公理か選択公理に、\hyperref[def:B59]{$\Sigm
 \item[宇宙の閉包（選択）] $\begin{aligned}\mathsf U(D)\land\vec Z\mathrel{\dot\in}D\to{}&\forall x\,\exists Y\mathrel{\dot\in}D\,\exists X\mathrel{\dot\in}D\,\varphi(x,\vec z,X,Y,\vec Z)\\&\to\exists Y\mathrel{\dot\in}D\,\forall x\,\exists X\mathrel{\dot\in}D\,\varphi(x,\vec z,X,(Y)_x,\vec Z)\quad(\varphi\in\mathrm{rel}\text{-}\Pi^1_0(\mathsf U))\end{aligned}$
 \item[極限] $\exists D\,(X\mathrel{\dot\in}D\land\mathsf U(D))$
 \item[宇宙の線形性] $\mathsf U(D)\land\mathsf U(E)\to D\mathrel{\dot\in}E\lor D\mathrel{\dot=}E\lor E\mathrel{\dot\in}D$
-\item[極小な宇宙] $\begin{aligned}&(\psi(X)\leftrightarrow \varphi(X))\land\exists D\,(\varphi(D)\land\mathsf U(D))\\&\to\exists D\,\big[\varphi(D)\land\mathsf U(D)\land\forall X\mathrel{\dot\in}D\,(\mathsf U(X)\to\neg \varphi(X))\big]\\&(\varphi\in\mathrm{rel}\text{-}\Sigma^1_1(\mathsf U),\ \psi\in\mathrm{rel}\text{-}\Pi^1_1(\mathsf U))\end{aligned}$
+\item[極小な宇宙] $\begin{aligned}&\forall X\,(\psi(X)\leftrightarrow \varphi(X))\land\exists D\,(\varphi(D)\land\mathsf U(D))\\&\to\exists D\,\big[\varphi(D)\land\mathsf U(D)\land\forall X\mathrel{\dot\in}D\,(\mathsf U(X)\to\neg \varphi(X))\big]\\&(\varphi\in\mathrm{rel}\text{-}\Sigma^1_1(\mathsf U),\ \psi\in\mathrm{rel}\text{-}\Pi^1_1(\mathsf U))\end{aligned}$
 \item[集合に対する帰納法] $0\in X\land\forall x\,(x\in X\to x+1\in X)\to\forall x\,(x\in X)$
 \item[全ての式の数学的帰納法] $\varphi(0)\land\forall n\,(\varphi(n)\to \varphi(n+1))\to\forall n\,\varphi(n)\quad(\varphi\in\mathrm{Fm}(\mathcal L_2(\mathsf U)))$
 \item[補足] $\mathsf U(D)$ は「$D$ は宇宙である」と読む。$\mathrm{rel}\text{-}\Pi^1_0(\mathsf U)$ は、集合の量化を、宇宙や集合の射影についての有界な量化（$\forall X\mathrel{\dot\in}D$、$\exists X\mathrel{\dot\in}D$）に限った式の集まりで、$\mathrm{rel}\text{-}\Sigma^1_1(\mathsf U)$ は、その前に集合の存在量化を付けることを許した式の集まりである。$D\mathrel{\dot=}E$ は、二つの集合の射影が全体として一致することを表す。添字 $0$ の付く理論では、帰納法を集合に限る。付かない理論では、全ての式について認める。
 \item[注] 公理は Rüede 2000 p.21。
+
+極小な宇宙の公理は、出典では、前件の同値に $\forall X$ を付けずに書かれている。この一覧では、$\mathrm{rel}\text{-}\Delta^1_1(\mathsf U)$ 式について極小であるという p.23 の説明に合わせて、$\forall X$ を付けた。どちらの形でも値は変わらない。証明は「証明の検証」に書いた。
 
 値は定理90（p.120）。
 
@@ -1663,10 +1665,10 @@ $\Pi^0_1$ 式の定める、単調とは限らない作用素の帰納的定義�
 \begin{description}
 \item[言語] $\mathcal L_2$
 \item[基礎] \hyperref[def:B03]{$\mathsf{ACA}_0$}
-\item[前順序] $\mathrm{PRWO}(X):\!\iff X\text{ は、}\preceq_X\text{ とその狭義の部分 }\prec_X\text{ の組を表す整礎な前順序である}$
+\item[前順序] $\begin{aligned}\mathrm{PRWO}(X):\!\iff{}&\forall x,y\,\big(x\preceq_Xy\leftrightarrow x\preceq_Xx\land(y\preceq_Xy\to\neg(y\prec_Xx))\big)\\&\land\forall x,y\,\big(x\prec_Xy\leftrightarrow x\preceq_Xy\land\neg(y\preceq_Xx)\big)\\&\land{\preceq_X}\text{ と }{\prec_X}\text{ は推移的}\land{\prec_X}\text{ は整礎}\end{aligned}$
 \item[不動点] $\mathrm{FXP}_\varphi(X):\!\iff\mathrm{PRWO}(X)\land\forall x,y\,\big(x\preceq_Xy\leftrightarrow x\prec_Xy\lor \varphi(\{z\mid z\prec_Xy\},x)\big)$
 \item[不動点の公理] $\exists X\,\mathrm{FXP}_\varphi(X)\quad(\varphi(X,x)\in\Pi^0_1,\ \text{集合変数は }X\text{ だけ})$
-\item[補足] $\varphi$ は $X$ について正でなくてもよい。$X$ の表す前順序は、帰納的定義の段階の順序である。
+\item[補足] $\varphi$ は $X$ について正でなくてもよい。$X$ は二つの関係 $\preceq_X$ と $\prec_X$ の組を表し、段階の順序に当たる。$x\preceq_Xx$ となるのは、$x$ が帰納的定義の閉包に入るときだけである。閉包に入らない $y$ については、閉包の全ての元 $x$ で $x\prec_Xy$ となるが、$y\preceq_Xy$ は成り立たない。
 \item[注] 定義は Pohlers 2009 定義13.3.1（pp.341–342）、値は定理13.5.7（p.351）。
 
 元の論文は Pohlers 2008 で、値は p.166 にある。
@@ -2178,7 +2180,9 @@ $\omega$ モデルへの $\Pi^1_2$ 反映を、有限回ずつ重ねた理論を
 \item[最初の段] $p_2^{1}(\mathsf{ACA}_0)\equiv\Sigma^1_1\text{-}\mathsf{DC}_0$
 \item[次の段] $\begin{aligned}p_2^{\,n+2}(\mathsf{ACA}_0)=\mathsf{ACA}_0+{}&\big\{\forall Z\,\big[\forall X\,\exists Y\,\varphi(X,Y,Z)\\&\to\exists M\,\big(Z\mathrel{\dot\in}M\land M\models p_2^{\,n+1}(\mathsf{ACA}_0)\land\forall X\mathrel{\dot\in}M\,\exists Y\mathrel{\dot\in}M\,\varphi(X,Y,Z)\big)\big]:\varphi\in\mathrm{Ar}\big\}\end{aligned}$
 \item[補足] $M$ は、集合の可算な列で表した $\omega$ モデルである。$n$ は標準的な自然数を動く。
-\item[注] 下界は Probst 2017 例II.5.21(xvi) にある。
+\item[注] 有限段の理論 $p_2^{\,n+2}(\mathsf{ACA}_0)$ の値は、出典では $\varphi$ の引数の $0$ が一つ足りないと考えられる（\hyperref[def:B20]{$\mathsf{ACA}_0+\Pi^1_2\text{-}\omega\mathsf{RFN}(\Sigma^1_1\text{-}\mathsf{TDC}_0)$} の注）。全体の値は変わらない。
+
+下界は Probst 2017 例II.5.21(xvi) にある。
 
 上界は、$\Pi^1_3$ 反映の理論 $\Pi^1_2\text{-}\mathsf{BI}_0$に含まれることによる。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-17]{Probst のモデル反映演算}、\hyperref[def:ax-11]{符号化された $\omega$ モデル}
@@ -2209,8 +2213,8 @@ $\omega$ モデルへの $\Pi^1_2$ 反映を、有限回ずつ重ねた理論を
 \item[初等的内包（$\mathsf{ACA}^{\bullet}_0$）] $\exists X\,\forall x\,(x\in X\leftrightarrow \psi(x))\quad(\psi\text{ は束縛された集合変数を含まない }\mathcal L_2^{\bullet}\text{ の式})$
 \item[最小の不動点 $\mathsf{LFP}$] $\exists X\,\big[\forall x\,(\varphi(X,x)\to x\in X)\land\forall Y\,\big(\forall x\,(\varphi(Y,x)\to x\in Y)\to X\subseteq Y\big)\big]$
 \item[超限再帰（$\mathsf{ATR}_0$）] $\forall R\,(\mathrm{WO}(R)\to\exists Z\,H_\psi(R,Z))\quad(\psi\in\mathrm{Ar})$
-\item[不動点（$\mathsf{FP}_0$）] $\exists X\,\forall x\,(x\in X\leftrightarrow \varphi(X,x))$
-\item[補足] $P_\varphi$ は、作用素 $\varphi$ の最小の不動点を表す記号である。$\mathsf{LFP}$ の式 $\varphi$ に、集合パラメータはない。
+\item[不動点（$\mathsf{FP}_0$）] $\exists X\,\forall x\,(x\in X\leftrightarrow \chi(X,x,\vec y,\vec Y))\quad(\chi\in\mathrm{Ar},\ X\text{ は正に現れる})$
+\item[補足] $P_\varphi$ は、作用素 $\varphi$ の最小の不動点を表す記号である。$\mathsf{LFP}$ の式 $\varphi$ に、集合パラメータはない。不動点の公理の式 $\chi$ には、集合パラメータ $\vec Y$ を許す。許さない形は $\mathsf{LFP}$ から出るので、理論は強くならない。
 \item[文献での書き方] $\mathsf{ACA}_0+\mathsf{LFP}$ は $\mathsf{ACA}_0+(\mathsf{LFP})$、$\mathsf{ATR}_0+\mathsf{LFP}$ は $\mathsf{ATR}_0+(\mathsf{LFP})$、$\mathsf{FP}_0+\mathsf{LFP}$ は $\mathsf{FP}_0+(\mathsf{LFP})$ と書かれている。
 \item[注] 公理は Buchholtz 他 2016 pp.7–8。$\mathsf T^{\bullet}$ は $\mathsf T+\mathsf{LFP}$ の保存拡大である（定理9）。$\mathsf{ACA}^{\bullet}_0$ が $\mathsf{ID}_1$ の保存拡大であることは p.8 に、易しい演習として書かれている。$\mathsf{ATR}^{\bullet}_0$ と $\mathsf{FP}^{\bullet}_0$ は \hyperref[def:B56]{$\mathsf{ATR}_0^{\bullet}$} にある。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
@@ -3025,7 +3029,7 @@ $\widehat{\mathsf{ID}}_{<\omega}$ の基礎を、$\mathsf{PA}$ から $\mathsf{I
 \item[数学的帰納法] $\chi(0)\land\forall x\,(\chi(x)\to \chi(x+1))\to\forall x\,\chi(x)$
 \item[最小不動点] $\forall x\,(\varphi(P_\varphi,x)\to P_\varphi(x)),\qquad\forall x\,(\varphi(\chi,x)\to \chi(x))\to\forall x\,(P_\varphi(x)\to \chi(x))$
 \item[各段の不動点] $\forall x\,(P^{(m)}_{\varphi}(x)\leftrightarrow \varphi(P^{(m)}_{\varphi},x))\quad(m\ge1)$
-\item[補足] $\chi$ はこの言語の任意の式とする。最小不動点の作用素は一階算術の式で、第 $m$ 段の不動点の作用素は、一つ前の段までの述語を使った式で書く。
+\item[補足] $\chi$ はこの言語の任意の式とする。作用素を表す式 $\varphi(P,x)$ では、$P$ は正にだけ現れる。最小不動点の作用素は一階算術の式で、第 $m$ 段の不動点の作用素は、一つ前の段までの述語を使った式で書く。前の段の述語は、負に現れてもよい。
 \item[参照箇所] Buchholtz 他 2016 §6
 \item[注] 値は系30（p.26）。
 
@@ -5006,8 +5010,8 @@ $\mathcal U(\mathsf{FA})$ の基になる $\mathsf{FA}$ に、バー帰納法を
 \item[規則の代入] $\dfrac{\Sigma_1,\ldots,\Sigma_n\Rightarrow\Sigma}{\Sigma_1[\vec \varphi/\vec P],\ldots,\Sigma_n[\vec \varphi/\vec P]\Rightarrow\Sigma[\vec \varphi/\vec P]}$
 \item[無限下降列がないこと] $\dfrac{u\in N\to\mathsf fu\in N\qquad u\in N,\mathsf fu\ne0\to\mathsf f(u^\prime)\prec\mathsf fu\qquad u\in N,\mathsf fu=0\to\mathsf f(u^\prime)=0}{\exists x\in N\,(\mathsf fx=0)}$
 \item[バー規則（入れ子が一段の形）] $\dfrac{\text{上の規則が導ける}\qquad x\in N\to\vec s\in N\qquad x\in N,\bigwedge_i(s_i\prec x\supset P(s_i))\to P(x)}{x\in N\to P(x)}$
-\item[補足] 論理結合子は $\land,\lor,\exists$ だけで、シークエントで書く。$\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。述語についての公理は \hyperref[def:I28]{$\mathcal U_1(\mathsf{NFA})$} のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。
-\item[参照箇所] Feferman–Strahm 2010 定理21（p.35）
+\item[補足] 論理結合子は $\land,\lor,\exists$ だけで、シークエントで書く。$\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\mathcal U_0$ の言語の式だけで書かれたものに限る。述語についての公理は \hyperref[def:I28]{$\mathcal U_1(\mathsf{NFA})$} のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\mathsf f$ は、公理を置かない新しい定数である。$\prec$ は、値が $0$ か $1$ であると $\mathcal U_0(\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\mathcal U_0(\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。
+\item[参照箇所] Feferman–Strahm 2010 pp.23–24、28–30、定理21（p.35）
 \item[注] $\mathcal U_0$、$\mathcal U_1$ の版も同等である。出典に順序数は書かれていない。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
 \end{description}
@@ -5028,7 +5032,7 @@ $\mathsf{ID}_1$ から、認めるべき演算と述語を取り出した理論�
 \item[帰納的集合の符号] $\Pi(\mathbf i_\varphi)\land\forall x\,(x\in\mathbf i_\varphi\leftrightarrow P_\varphi(x))$
 \item[直和] $\Pi(a)\land\forall y\in a\,\Pi(fy)\to\Pi(\mathbf{join}(f,a))\land\forall x\,(x\in\mathbf{join}(f,a)\leftrightarrow\exists y,z\,(x=(y,z)\land y\in a\land z\in fy))$
 \item[代入規則] $\dfrac{\vdash \varphi(P)}{\vdash \varphi(\{x:\chi(x)\})}$
-\item[補足] 部分項の論理で書く。代入規則の前提 $\varphi(P)$ は、述語を対象として扱わない $\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。
+\item[補足] 部分項の論理で書く。代入規則の前提 $\varphi(P)$ は、述語を対象として扱わない $\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\varphi$ を作る式 $\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。
 \item[参照箇所] Buchholtz 他 2016 §4
 \item[注] 値は系30（p.26）。
 
@@ -5135,7 +5139,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 
 公理は Probst 2005b pp.29–31、規則は p.148。
 
-値は補題III.3.7（p.148）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
+値は補題III.3.7（p.148）。後者の値は、この一覧の形の規則について、同論文の §III.3.5 の証明を当てはめて導いた。名前を作る各段で、$\mathbf{ch}\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。
+
+同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
 \end{description}
 出典: \cite{Probst2005b}
@@ -5156,7 +5162,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 
 規則は Probst 2005b p.148、階層の定義は pp.140–141、$\mathbf{hier}$ は補題III.3.1（p.143）。
 
-値は補題III.3.8（p.149）。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
+値は補題III.3.8（p.149）。後者の値は、この一覧の形の規則について、同論文の補題III.3.13 の証明を当てはめて導いた。名前を作る各段で、$\mathbf{ch}\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。
+
+同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
 \end{description}
 出典: \cite{Probst2005b}
@@ -5179,7 +5187,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 
 値は補題III.3.9（p.149）。
 
-左の理論の値は、本文では他の文献を引いて述べられている。
+左の理論の値は、本文では他の文献を引いて述べられている。上界の証明を「証明の検証」に書いた。
+
+右の理論の値は、この一覧の形の規則について、同論文の定理III.3.10 の証明を当てはめて導いた。名前を作る各段で、$\mathbf{ch}\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。
 
 右の理論の下界は、$\Sigma^1_1\text{-}\mathsf{TDC}$ を含むことによる。同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
