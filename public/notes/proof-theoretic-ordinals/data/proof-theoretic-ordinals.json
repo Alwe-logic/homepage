@@ -1604,7 +1604,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "Strahm1996",
@@ -1944,7 +1944,7 @@
     "Jager1980",
     "Jager1986"
    ],
-   "note": "Jäger 1984a の値 $a_n$ は、算術の文の強さに当たる（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）"
+   "note": "Jäger 1984a の主定理(a)は、順序数を $a_n$ と書いている（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）。ここの値は、自由な集合についての整列性で、この一覧で測り直したもの"
   },
   {
    "id": "r-E39-1",
@@ -3371,7 +3371,7 @@
    "field": "明示数学",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "definitions": [
     "I92"
    ],
@@ -3464,7 +3464,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerStrahm1996",
@@ -3578,7 +3578,7 @@
    "field": "明示数学",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "JagerStrahm1996",
@@ -3611,7 +3611,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerStrahm1996",
@@ -3963,7 +3963,7 @@
     "Jager1980",
     "Jager1986"
    ],
-   "note": "Jäger 1984a の値 $a_n$ は、算術の文の強さに当たる（$a_0=\\varepsilon_0$、$a_{n+1}=\\varphi_{a_n}(0)$）"
+   "note": "Jäger 1984a の主定理(a)により、$\\mathsf{KPu}^0+(\\mathcal U_n)$ と同じ算術の文を証明する。ここの値は、自由な集合についての整列性で、この一覧で測り直したもの"
   },
   {
    "id": "r-I85-4",
@@ -4040,7 +4040,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "Strahm1996",
@@ -4348,7 +4348,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "Feferman1982",
@@ -4851,7 +4851,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "AvigadSommer1999",
@@ -5516,7 +5516,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerEtAl1999",
@@ -5714,7 +5714,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerEtAl1999",
@@ -5808,7 +5808,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerEtAl1999",
@@ -5988,7 +5988,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerEtAl1999",
@@ -6086,7 +6086,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerEtAl1999",
@@ -6176,7 +6176,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。左の理論では、集合変数を持たない理論での WO の決め方と同じ測り方である。$\\mathsf{FTR}_0$ は集合変数を持つので、自由述語 $U$ を集合変数に替えて全称量化すれば、整列性を表す文になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "Strahm2000a",
@@ -6211,9 +6211,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "真理の理論",
-   "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
+   "measure": "自由述語についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ を証明できる、原始再帰的な順序 $\\prec$ の順序型の上限（Fujimoto 2011 p.918）",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。Fujimoto 2011 は、原始再帰的な順序についての $\\mathsf{TI}(\\prec,U)$ を使って、この順序数を定義している。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。",
    "upper": {
     "status": "derived",
     "source": "Fujimoto2011",
@@ -6249,7 +6249,7 @@
    "field": "集合論",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "cited",
     "source": "Strahm2000a",
@@ -6281,7 +6281,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持つ理論なので、自由述語 $U$ を集合変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "sketch",
     "source": "Strahm2000a",
@@ -6311,7 +6311,7 @@
    "field": "集合論",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "sketch",
     "source": "Strahm2000a",
@@ -6343,7 +6343,7 @@
    "field": "集合論",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "stated",
     "source": "Strahm2000a",
@@ -6372,7 +6372,7 @@
    "field": "明示数学",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "cited",
     "source": "Strahm2002",
@@ -6649,7 +6649,7 @@
    "field": "集合論",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerStrahm2001",
@@ -6713,7 +6713,7 @@
    "field": "集合論",
    "measure": "整列性を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。整列性を証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。整列性を証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "JagerProbst2004a",
@@ -6870,7 +6870,7 @@
    "field": "集合論",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合や型を扱う理論なので、自由述語 $U$ を、自然数の集合や型を動く変数に替えて全称量化すれば、整列性を表す文になり、WO と同じ測り方になる。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "sketch",
     "source": "JagerStrahm2001",
@@ -7557,7 +7557,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "JagerStrahm1995",
@@ -7758,7 +7758,7 @@
    "kind": "exact",
    "basis": "定理",
    "field": "集合論",
-   "measure": "証明できる文が $L_\\alpha$ で真になる、最小の高さ $\\alpha$。$\\Pi_2$ 文を $L_{\\omega_1^{\\mathrm{CK}}}$ に相対化して測る約束による値（Arai 2012 定義1）。$\\mathsf{KP}\\omega$ では、相対化しないで測る",
+   "measure": "証明できる文が $L_\\alpha$ で真になる、最小の高さ $\\alpha$。相対化しない $\\Pi_2$ 文で測った値（Arai 2012 定義1）",
    "wo": "agrees",
    "woReason": "一致する。WO の値も同じ順序数であることが、Arai 2023a の補題1.5、定理1.24、定理1.25 で示されている。",
    "upper": {
@@ -7778,7 +7778,7 @@
     "Arai2012",
     "Takaki2002"
    ],
-   "note": "$\\Pi_2$ 文を $L_{\\omega_1^{\\mathrm{CK}}}$ に相対化して測った値。$\\psi_{\\Omega}(\\varepsilon_{\\Omega+1})$ = $\\mathsf{BH}$"
+   "note": "相対化しない $\\Pi_2$ 文で測った値。$\\psi_{\\Omega}(\\varepsilon_{\\Omega+1})$ = $\\mathsf{BH}$"
   },
   {
    "id": "r-E03-1",
@@ -9023,7 +9023,7 @@
     "Mollerfeld2002",
     "Jager1986"
    ],
-   "note": "反映の型を $2$ とした理論である。$\\mathsf{KPl}^r$ と二階算術の同じ文を証明すること（Möllerfeld 2002 定理8.14、p.111）から導いた"
+   "note": "反映の型を $2$ とした理論である。$\\mathsf{KPl}^r$ と同じ強さであること（Möllerfeld 2002 定理8.14 と、p.111 の強さの列）から導いた"
   },
   {
    "id": "r-N05-1",
@@ -9867,9 +9867,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "真理の理論",
-   "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
+   "measure": "自由述語についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ を証明できる、原始再帰的な順序 $\\prec$ の順序型の上限（Fujimoto 2011 p.918）",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。Fujimoto 2011 は、原始再帰的な順序についての $\\mathsf{TI}(\\prec,U)$ を使って、この順序数を定義している。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。",
    "definitions": [
     "T27"
    ],
@@ -10037,7 +10037,7 @@
     "Cantini1986",
     "Rathjen2010"
    ],
-   "note": "$(\\Pi^1_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ の、$\\Pi^1_3$ 文についての保存拡大である"
+   "note": "$(\\Pi^1_1\\text{-}\\mathsf{CA}_0)_{<\\omega^\\omega}$ の、$\\Pi^1_3$ 文についての保存拡大である"
   },
   {
    "id": "r-N50-2",
@@ -10631,9 +10631,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "真理の理論",
-   "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
+   "measure": "自由述語についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ を証明できる、原始再帰的な順序 $\\prec$ の順序型の上限（Fujimoto 2011 p.918）",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。Fujimoto 2011 は、原始再帰的な順序についての $\\mathsf{TI}(\\prec,U)$ を使って、この順序数を定義している。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。",
    "upper": {
     "status": "derived",
     "source": "Fujimoto2011",
@@ -11772,9 +11772,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "真理の理論",
-   "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
+   "measure": "自由述語についての超限帰納法 $\\mathsf{TI}(\\prec,U)$ を証明できる、原始再帰的な順序 $\\prec$ の順序型の上限（Fujimoto 2011 p.918）",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。Fujimoto 2011 は、原始再帰的な順序についての $\\mathsf{TI}(\\prec,U)$ を使って、この順序数を定義している。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。",
    "upper": {
     "status": "derived",
     "source": "Fujimoto2011",
@@ -11810,7 +11810,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "derived",
     "source": "JagerEtAl1999",
@@ -11840,7 +11840,7 @@
    "field": "帰納的定義と不動点",
    "measure": "自由述語についての超限帰納法を証明できない、最小の順序型",
    "wo": "agrees",
-   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
+   "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は、始切片を取ることと、最大元を一つ付け加えることについて閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
     "source": "JagerProbst2015",
@@ -13503,7 +13503,7 @@
      "content": [
       "$\\mathsf{ATR}_{0}$ はこの原理を証明しない。",
       "順序数が大きい理論が、小さい理論の公理を全て証明するとは限らない。$\\Sigma^1_1$ 式に限った従属選択の理論が、$\\omega^\\omega$ 未満の段までのジャンプの反復と同じ $\\Pi^1_2$ 文を証明するという結果が、Friedman 1976（定理5、p.559）に証明なしで告知されている。",
-      "$(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ の、$\\Pi^1_2$ 文についての保存拡大である（Cantini 1986 定理 B、p.362）。値は同 p.372 にもある。"
+      "帰納法を集合に限った $(\\Pi^0_1\\text{-}\\mathsf{CA}_0)_{<\\omega^\\omega}$ の、$\\Pi^1_2$ 文についての保存拡大である（Cantini 1986 定理 B、p.362）。値は同 p.372 にもある。"
      ]
     }
    ],
@@ -16534,7 +16534,7 @@
       "バー帰納法の制限には、帰納法の式に課す方法と、整列順序の指定に課す方法がある。",
       "$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}(\\mathrm{impl}\\text{-}\\Sigma^1_2)$ は後者である。",
       "値は Cantini 1986 p.372 にあり、$\\vartheta\\Omega_{\\omega^\\omega}0$ と書かれている。",
-      "$(\\Pi^1_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ の、$\\Pi^1_3$ 文についての保存拡大である（同 定理 B、p.362）。同論文は、この理論を $\\Sigma^1_2\\text{-}\\mathsf{DC}{\\upharpoonright}$ と書いている。",
+      "帰納法を集合に限った $(\\Pi^1_1\\text{-}\\mathsf{CA}_0)_{<\\omega^\\omega}$ の、$\\Pi^1_3$ 文についての保存拡大である（同 定理 B、p.362）。同論文は、この理論を $\\Sigma^1_2\\text{-}\\mathsf{DC}{\\upharpoonright}$ と書いている。",
       "強さについては、$(\\Pi^1_2\\text{-}\\mathsf{BI})\\subseteq\\Sigma^1_2\\text{-}\\mathsf{DC}_0\\subseteq\\Delta^1_2\\text{-}\\mathsf{CA}$ であることも知られている（Rathjen 2010（公開稿） 定理6.13）。"
      ]
     }
@@ -17080,7 +17080,7 @@
      "label": "言語",
      "formula": false,
      "content": [
-      "$\\mathcal L_H=\\mathcal L_1(P_\\varphi)_{\\varphi}\\ ;\\ \\mathcal L_2$"
+      "$\\mathcal L_H=\\mathcal L_1(P^{\\varphi,\\prec})_{\\varphi,\\prec}\\ ;\\ \\mathcal L_2$"
      ]
     },
     {
@@ -17115,7 +17115,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "左は、原始再帰的な線形順序 $\\prec$ と自由述語 $U$ についての二つの規則である。右の $\\varphi$ は数と集合のパラメータを含んでよい。現在の列は正に現れるものとし、それより前の部分は $H_{R\\restriction a}=\\{\\langle x,b\\rangle:bRa\\land x\\in H_b\\}$ である。"
+      "左は、原始再帰的な順序 $\\prec$ と自由述語 $U$ についての二つの規則である。$\\prec$ が線形順序であることは $\\mathsf{PA}$ で証明できるものとし、作用素と順序の組ごとに述語 $P^{\\varphi,\\prec}$ を置く（Strahm 2000a p.5）。右の $\\varphi$ は数と集合のパラメータを含んでよい。現在の列は正に現れるものとし、それより前の部分は $H_{R\\restriction a}=\\{\\langle x,b\\rangle:bRa\\land x\\in H_b\\}$ である。"
      ]
     },
     {
@@ -23140,7 +23140,14 @@
      "label": "集合公理",
      "formula": true,
      "content": [
-      "$\\mathrm{Ext}+\\mathrm{Pair}_w+\\mathrm{Union}_w+\\mathrm{Inf}$"
+      "$\\mathrm{Ext}+\\mathrm{Pair}_w+\\mathrm{Union}_w$"
+     ]
+    },
+    {
+     "label": "無限",
+     "formula": true,
+     "content": [
+      "$\\exists x\\,\\big(\\exists z\\in x\\,(z\\in x)\\land\\forall y\\in x\\,\\exists z\\in x\\,(y\\in z)\\big)$"
      ]
     },
     {
@@ -24187,10 +24194,10 @@
      ]
     },
     {
-     "label": "クラス外延性",
+     "label": "クラスの等号（略記）",
      "formula": true,
      "content": [
-      "$\\forall x\\,(x\\in X\\leftrightarrow x\\in Y)\\to X=Y$"
+      "$X=Y:\\!\\iff\\forall x\\,(x\\in X\\leftrightarrow x\\in Y)$"
      ]
     },
     {
@@ -25259,7 +25266,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\sigma,\\tau,\\rho$ は順序数を表す変数で、$\\psi^{\\sigma}$ は、$\\psi$ の順序数の量化子を $\\sigma$ より小さい範囲に制限した式である。$\\Delta^{\\Omega}_0$ 式では、順序数の量化子は全て有界である。"
+      "$\\sigma,\\tau,\\rho$ は順序数を表す変数で、$\\psi^{\\sigma}$ は、$\\psi$ の順序数の量化子のうち、有界でないものだけを、$\\sigma$ より小さい範囲に制限した式である。$\\Delta^{\\Omega}_0$ 式では、順序数の量化子は全て有界である。"
      ]
     },
     {
@@ -25325,6 +25332,13 @@
      ]
     },
     {
+     "label": "自然数の演算",
+     "formula": true,
+     "content": [
+      "$0\\in N\\land\\forall x\\in N\\,\\big(x^\\prime\\in N\\land\\mathbf{sc}\\,x=x^\\prime\\land\\mathbf{pd}\\,x=\\mathrm{Pd}(x)\\big)$"
+     ]
+    },
+    {
      "label": "組合せ子",
      "formula": true,
      "content": [
@@ -25370,7 +25384,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "部分項の論理で書く。代入規則の前提 $\\varphi(P)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$\\mathcal U_1(\\mathsf{NFA})$ は、$\\mathcal U(\\mathsf{NFA})$ から直和の公理を除いた理論である。"
+      "部分項の論理で書く。代入規則の結論は、$\\varphi$ の中の $P(t)$ を、全て $\\exists x\\,(t\\simeq x\\land\\psi(x))$ に替えた式である。代入規則の前提 $\\varphi(P)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$\\mathcal U_1(\\mathsf{NFA})$ は、$\\mathcal U(\\mathsf{NFA})$ から直和の公理を除いた理論である。"
      ]
     },
     {
@@ -26159,10 +26173,24 @@
      ]
     },
     {
+     "label": "自律的な反復の規則（$\\operatorname{Aut}(\\Pi^1_1)$）",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\mathrm{WO}(\\prec)}{\\vdash\\forall X\\,\\exists Y\\,\\mathrm H_\\prec(X,Y)}$"
+     ]
+    },
+    {
+     "label": "反復の列",
+     "formula": true,
+     "content": [
+      "$\\mathrm H_\\prec(X,Y):\\!\\iff Y_0=X\\land\\forall b\\,\\big(Y_{b+1}=\\{n:P_1(Y_b,n)\\}\\big)\\land\\forall b\\,\\big(b\\text{ が極限}\\to Y_b=\\{\\langle n,a\\rangle:a\\prec b\\land n\\in Y_a\\}\\big)$"
+     ]
+    },
+    {
      "label": "補足",
      "formula": false,
      "content": [
-      "バー規則の $\\prec$ は、自由なパラメータを含まない再帰的な順序である。"
+      "バー規則の $\\prec$ は、自由なパラメータを含まない再帰的な順序である。$\\operatorname{Aut}(\\Pi^1_1)$ には、選択の公理を置かず、バー規則と、自律的な反復の規則を置く。この規則の $\\prec$ は、$0$ を最小元とする原始再帰的な整列順序、$b+1$ は $\\prec$ での $b$ の次の元、$P_1$ は完全な $\\Pi^1_1$ 述語である（Feferman–Jäger 1983 pp.64–65）。"
      ]
     },
     {
@@ -26179,7 +26207,7 @@
       "証明は Feferman–Jäger（1983）を引用している。",
       "比較の相手は、その体系で証明できた順序数の分だけ反復を延ばしていく体系であり、任意の整列順序に沿う反復を公理とする $\\Pi^1_1\\text{-}\\mathsf{TR}$ とは別に扱う。",
       "値は、Feferman–Jäger 1983 定理1(2) と系（p.65）にあり、$\\bar\\theta\\Omega_{\\Omega_1}0$ と書かれている。この一覧では、同じ値を持つ $\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}$ に合わせて書いた。出典の記法と、この一覧の $\\psi$ の記法との換算は、確かめていない。$\\operatorname{Aut}(\\Pi^1_1)$ は、整列性を証明できた順序に沿って $\\Pi^1_1$ 内包を反復する理論である。",
-      "最初の二つの理論は、$\\operatorname{Aut}(\\Pi^1_1)$ の、$\\Pi^1_3$ 文についての保存拡大である。$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BR}$ は $\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}$ と同じ理論で、その値は Buchholz–Schütte 1988 の定理35.5(f)（p.117）で、$\\psi$ の記法のまま証明されている。"
+      "最初の二つの理論は、$\\operatorname{Aut}(\\Pi^1_1)$ の、$\\Pi^1_3$ 文についての保存拡大である。$\\Sigma^1_2\\text{-}\\mathsf{AC}$ は $\\Delta^1_2\\text{-}\\mathsf{CA}$ と同値で、バー規則の二つの形も同じ定理を与えるので、$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BR}$ は $\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}$ と同じ理論になる。その値は Buchholz–Schütte 1988 の定理35.5(f)（p.117）で、$\\psi$ の記法のまま証明されている。"
      ]
     }
    ],
@@ -27621,7 +27649,7 @@
    "name": "$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}$ ／ $\\Pi^1_2\\text{ 分離公理}+\\mathsf{BR}$",
    "field": "二階算術",
    "text": [
-    "整列性が証明された順序に限って、任意の式の超限帰納法を認める規則を加えた理論である。"
+    "自由な集合変数を持つ算術の式を証明できたら、その変数に任意の式を代入してよいという規則を加えた理論である。"
    ],
    "items": [
     {
@@ -27663,21 +27691,21 @@
      "label": "バー規則",
      "formula": true,
      "content": [
-      "$\\dfrac{\\vdash\\mathrm{WF}(\\prec)}{\\vdash\\mathrm{TI}(\\prec,\\psi)}\\quad(\\prec\\in\\mathrm{PR},\\ \\psi\\in\\mathrm{Fm}(\\mathcal L_2))$"
+      "$\\dfrac{\\vdash\\varphi(U)}{\\vdash\\varphi(\\{x:\\psi(x)\\})}\\quad(\\varphi\\in\\mathrm{Ar},\\ U\\text{ は自由な集合変数、}\\psi\\in\\mathrm{Fm}(\\mathcal L_2))$"
      ]
     },
     {
      "label": "補足",
      "formula": false,
      "content": [
-      "一つ目の理論には内包図式とバー規則を、二つ目の理論には $\\Pi^1_2$ 分離公理とバー規則を置く。どちらも、帰納法は全ての式について認める。"
+      "一つ目の理論には内包図式とバー規則を、二つ目の理論には $\\Pi^1_2$ 分離公理とバー規則を置く。どちらも、帰納法は全ての式について認める。整列性を証明できた順序について、任意の式の超限帰納法を認める規則は、このバー規則の特別な場合である。逆に、算術の式 $\\varphi(U)$ が全ての $U$ で成り立つことは、原始再帰的な木の整礎性に言い換えられるので、超限帰納法の規則からも、このバー規則が出る。"
      ]
     },
     {
      "label": "注",
      "formula": false,
      "content": [
-      "値は Buchholz–Schütte 1988 定理35.5（p.117）。",
+      "バー規則は Buchholz–Schütte 1988 p.35、値は定理35.5（p.117）にある。",
       "上界は定理26.6、下界は定理33.4 による。",
       "順序数の定義は p.114 にある。"
      ]
@@ -28196,7 +28224,7 @@
      "label": "言語",
      "formula": false,
      "content": [
-      "$\\mathcal L_\\in(\\mathrm{Ad})$"
+      "$\\mathcal L_\\in(\\omega,\\mathrm{Ad})$"
      ]
     },
     {
@@ -28210,14 +28238,14 @@
      "label": "外延性と無限",
      "formula": true,
      "content": [
-      "$\\forall x\\,(x\\in a\\leftrightarrow x\\in b)\\to a=b,\\qquad\\omega\\text{ は集合である}$"
+      "$\\forall x\\,(x\\in a\\leftrightarrow x\\in b)\\to a=b,\\qquad\\varnothing\\in\\omega\\land\\forall x\\in\\omega\\,(x=\\varnothing\\lor\\exists y\\in\\omega\\,(x=y\\cup\\{y\\}))$"
      ]
     },
     {
      "label": "$\\omega$ についての帰納法",
      "formula": true,
      "content": [
-      "$0\\in a\\land\\forall x\\in\\omega\\,(x\\in a\\to x+1\\in a)\\to\\omega\\subseteq a$"
+      "$\\forall x\\in\\omega\\,(\\forall y\\in x\\,(y\\in a)\\to x\\in a)\\to\\forall x\\in\\omega\\,(x\\in a)$"
      ]
     },
     {
@@ -28890,7 +28918,7 @@
      "label": "集合の数学的帰納法",
      "formula": true,
      "content": [
-      "$\\forall u\\,\\big(\\forall x\\,(\\forall y\\,(y<_{\\mathbb N}x\\to y\\in u)\\to x\\in u)\\to\\forall x\\in\\omega\\,(x\\in u)\\big)$"
+      "$\\forall u\\,\\big(\\forall x\\in\\omega\\,(\\forall y\\,(y<_{\\mathbb N}x\\to y\\in u)\\to x\\in u)\\to\\forall x\\in\\omega\\,(x\\in u)\\big)$"
      ]
     },
     {
@@ -28911,7 +28939,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathsf{KP}\\omega^{0}$ では、正則性の図式を集合の数学的帰納法 $(\\mathsf{Ind})_\\omega$ に置き換える。$\\mathsf{KP}\\omega^{r}$ では、集合の正則性に置き換える。全ての式の数学的帰納法 $\\mathsf{IND}$ は、最後の理論だけに加える。推移閉包の公理は、正則性を制限すると和集合の公理だけでは導けないので加える。"
+      "$\\mathsf{KP}\\omega^{0}$ では、正則性の図式を集合の数学的帰納法 $(\\mathsf{Ind})_\\omega$ に置き換える。その仮定の $x$ は、$\\omega$ の元を動くものとして書いた（Pohlers 2009 p.261 の式では、範囲が省かれている）。$\\mathsf{KP}\\omega^{r}$ では、集合の正則性に置き換える。全ての式の数学的帰納法 $\\mathsf{IND}$ は、最後の理論だけに加える。推移閉包の公理は、正則性を制限すると和集合の公理だけでは導けないので加える。"
      ]
     },
     {
@@ -28953,14 +28981,14 @@
      "label": "言語",
      "formula": false,
      "content": [
-      "$\\mathcal L_\\in\\cup\\{\\mathrm{Ad},\\mathbb A_0,\\ldots,\\mathbb A_n\\}$"
+      "$\\mathcal L_\\in\\cup\\{\\varnothing,\\mathrm{Ad},\\mathbb A_0,\\ldots,\\mathbb A_n\\}$"
      ]
     },
     {
      "label": "基礎",
      "formula": false,
      "content": [
-      "$\\mathsf B_{\\in}+\\Delta_0\\text{-}\\mathsf{Coll}$"
+      "$\\{\\mathrm{Ext},\\mathrm{Pair},\\mathrm{Union}\\}+\\Delta_0\\text{-}\\mathsf{Sep}+\\Delta_0\\text{-}\\mathsf{Coll}$"
      ]
     },
     {
@@ -28981,7 +29009,7 @@
      "label": "許容集合の列",
      "formula": true,
      "content": [
-      "$\\textstyle\\bigwedge_{i\\le n}\\mathrm{Ad}(\\mathbb A_i)\\land\\varnothing\\in\\mathbb A_0\\land\\bigwedge_{i<n}\\mathbb A_i\\in\\mathbb A_{i+1}$"
+      "$\\textstyle\\bigwedge_{i\\le n}\\mathrm{Ad}(\\mathbb A_i)\\land\\forall x\\,(x\\notin\\varnothing)\\land\\varnothing\\in\\mathbb A_0\\land\\bigwedge_{i<n}\\mathbb A_i\\in\\mathbb A_{i+1}$"
      ]
     },
     {
@@ -28995,7 +29023,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathbb A_0$ は $\\omega$ の代わりをする最小の許容集合である。正則性の公理は、$\\mathbb A_0$ についてのものだけを置く。"
+      "標準的な解釈では、$\\mathbb A_0$ は $L_\\omega$ で、$\\omega$ の代わりをする。最小の許容集合であることは、公理には含まれない。正則性の公理は、$\\mathbb A_0$ についてのものだけを置く。"
      ]
     },
     {
@@ -29522,7 +29550,7 @@
    "name": "SCT の健全性 ／ SCT の判定基準",
    "field": "二階算術・反映と組合せ原理",
    "text": [
-    "前者は、SCT の組合せ的な条件を満たすプログラムが全て停止するという主張である。後者は、SCT の条件と、有限個の計算で確かめられる条件とが同値であるという主張である。"
+    "前者は、SCT の条件を満たすプログラムが全て停止するという主張である。条件には、呼出しの無限の列についての条件 MSCT と、有限個の計算で確かめられる条件 ISCT がある。後者は、この二つの条件が同値であるという主張である。"
    ],
    "items": [
     {
@@ -29540,10 +29568,31 @@
      ]
     },
     {
+     "label": "ISCT",
+     "formula": true,
+     "content": [
+      "$\\forall g\\in\\mathrm{cl}(G)\\,\\big(g\\circ g=g\\to\\exists x\\,(x\\xrightarrow{\\downarrow}x\\text{ が }g\\text{ の辺})\\big)$"
+     ]
+    },
+    {
+     "label": "健全性（ISCT の場合）",
+     "formula": true,
+     "content": [
+      "$\\forall P\\,\\forall G\\,\\big(G\\text{ は }P\\text{ の呼出しの正しい記述}\\land\\mathrm{ISCT}(G)\\to P\\text{ は停止する}\\big)$"
+     ]
+    },
+    {
+     "label": "判定基準",
+     "formula": true,
+     "content": [
+      "$\\forall G\\,\\big(\\mathrm{MSCT}(G)\\leftrightarrow\\mathrm{ISCT}(G)\\big)$"
+     ]
+    },
+    {
      "label": "補足",
      "formula": false,
      "content": [
-      "SCT（size-change termination）は、再帰的なプログラムの停止性を、呼出しの際の引数の大小の変化から判定する方法である。"
+      "SCT（size-change termination）は、再帰的なプログラムの停止性を、呼出しの際の引数の大小の変化から判定する方法である。$G$ は、呼出しごとの大小の変化を表すグラフの有限集合で、$\\mathrm{cl}(G)$ は、$G$ のグラフの合成で得られるもの全体を表す。$x\\xrightarrow{\\downarrow}x$ は、引数 $x$ が前の値より真に小さくなることを表す辺である。MSCT は、$G$ のグラフの、つながる無限の列のどれについても、途中から先の辺をたどり、真に小さくなる辺を無限回通る道がある、という条件である（Frittaion 他 2018 定義1.1、2.9）。"
      ]
     },
     {
@@ -29551,8 +29600,8 @@
      "formula": false,
      "content": [
       "健全性の結果は Frittaion 他 2018 の主定理（p.3）による。",
-      "同値なのは、有限個の計算で確かめられる条件についての健全性である。",
-      "元の条件についての健全性は、$\\mathsf{RCA}_0$ に $\\Sigma^0_2$ 式の数学的帰納法を加えた理論の上では同値だが、$\\mathsf{RCA}_0$ の上で分かっているのは、$\\mathsf{WO}(\\omega^\\omega)$ より真に強いことまでである。",
+      "同値なのは、有限個の計算で確かめられる条件 ISCT についての健全性である。",
+      "元の条件 MSCT についての健全性は、$\\mathsf{RCA}_0$ に $\\Sigma^0_2$ 式の数学的帰納法を加えた理論の上では同値だが、$\\mathsf{RCA}_0$ の上で分かっているのは、$\\mathsf{WO}(\\omega^\\omega)$ より真に強いことまでである。",
       "判定基準の結果は Frittaion 他 2017 の主定理。$\\mathsf{WO}(\\omega^{\\omega^{\\omega}})$ は、$\\mathsf{RCA}_0$ 上で、全ての $k$ について $\\mathbb N^k$ の有限な下方閉集合の全体が包含関係で wpo になることとも同値である（Pelupessy 2018 定理2）。",
       "一覧の値は、$\\mathsf{RCA}_0+\\mathsf{WO}(\\alpha)$ の値 $\\alpha^\\omega$ に代入して得た。"
      ]
@@ -29899,7 +29948,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "$\\mathsf{ACA}_0$ 上で $\\Sigma^1_1\\text{-}\\mathsf{DC}_0$ と同値である。$\\Sigma^1_1$ 式についての $\\omega$ モデル反映とも同値である。",
+      "$\\mathsf{ACA}_0$ 上で $\\Sigma^1_1\\text{-}\\mathsf{DC}_0$ と同値である。$\\Sigma^1_3$ 式についての $\\omega$ モデル反映とも同値である。",
       "順序数の値は、$\\Sigma^1_1\\text{-}\\mathsf{DC}_0$ の値から導いた。"
      ]
     }
@@ -30009,7 +30058,7 @@
      "label": "言語",
      "formula": false,
      "content": [
-      "$\\mathcal L_\\in(N,\\mathrm{Ad})$"
+      "$\\mathcal L_1(N,U,S,\\in,\\mathrm{Ad})$"
      ]
     },
     {
@@ -30017,6 +30066,41 @@
      "formula": false,
      "content": [
       "$\\text{自然数を原子とする }\\mathsf{KP}\\text{ から }\\in\\text{ 帰納法を除いた理論}$"
+     ]
+    },
+    {
+     "label": "原子と集合",
+     "formula": true,
+     "content": [
+      "$U(a)\\leftrightarrow\\neg S(a),\\quad U(a)\\leftrightarrow a\\in N,\\quad a\\in b\\to S(b),\\quad\\mathrm{Ad}(a)\\to S(a)\\land N\\in a\\land\\mathrm{Tran}(a)$"
+     ]
+    },
+    {
+     "label": "等号",
+     "formula": true,
+     "content": [
+      "$a=b:\\!\\iff\\big(U(a)\\land U(b)\\land a=_{\\mathbb N}b\\big)\\lor\\big(S(a)\\land S(b)\\land\\forall x\\in a\\,(x\\in b)\\land\\forall x\\in b\\,(x\\in a)\\big)$"
+     ]
+    },
+    {
+     "label": "算術",
+     "formula": true,
+     "content": [
+      "$\\forall\\vec x\\in N\\,\\varphi^{N}(\\vec x)\\quad(\\varphi\\text{ は }\\mathsf{PA}\\text{ の公理})$"
+     ]
+    },
+    {
+     "label": "集合の公理",
+     "formula": true,
+     "content": [
+      "$\\exists z\\,(a\\in z\\land b\\in z),\\quad\\exists z\\,(\\textstyle\\bigcup a\\subseteq z),\\quad\\exists z\\,(a\\subseteq z\\land\\mathrm{Tran}(z)),\\quad\\Delta_0\\text{-}\\mathsf{Sep}+\\Delta_0\\text{-}\\mathsf{Coll}$"
+     ]
+    },
+    {
+     "label": "許容集合",
+     "formula": true,
+     "content": [
+      "$\\mathrm{Ad}(a)\\land\\mathrm{Ad}(b)\\to a\\in b\\lor a=b\\lor b\\in a,\\qquad\\mathrm{Ad}(a)\\to\\forall\\vec x\\in a\\,\\varphi^{a}(\\vec x)\\quad(\\varphi\\text{ は集合の公理})$"
      ]
     },
     {
@@ -30037,7 +30121,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathsf{KPu}^0$ では、数学的帰納法を $\\Delta_0$ 式に限る。Jäger 1984a は、$(\\mathcal U_n)$ を、定数 $d_0,\\ldots,d_{n-1}$ についての公理として書いている。"
+      "公理は Jäger 1984a §2（p.869）にある。$U(a)$ は $a$ が原子であること、$S(a)$ は $a$ が集合であることを表す。$\\mathsf{KPu}^0$ では、数学的帰納法を $\\Delta_0$ 式に限る。Jäger 1984a は、$(\\mathcal U_n)$ を、定数 $d_0,\\ldots,d_{n-1}$ についての公理として書いている。"
      ]
     },
     {
@@ -30244,7 +30328,7 @@
      "label": "各段の超評価の公理（$a\\in\\mathrm{fd}(\\prec)$）",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&T_a\\ulcorner \\varphi(\\dot x)\\urcorner\\to \\varphi(x)\\\\&\\forall y\\,T_a(x[\\dot y/v])\\to T_a(\\dot\\forall v.x)\\\\&T_a(x\\dot\\to y)\\to(T_a(x)\\to T_a(y))\\end{aligned}$"
+      "$\\begin{aligned}&T_a\\ulcorner \\varphi(\\dot x)\\urcorner\\to \\varphi(x)\\\\&\\mathrm{Sent}(\\dot\\forall v.x)\\to\\big(\\forall y\\,T_a(x[\\dot y/v])\\to T_a(\\dot\\forall v.x)\\big)\\\\&\\mathrm{Sent}(x)\\land\\mathrm{Sent}(y)\\to\\big(T_a(x\\dot\\to y)\\to(T_a(x)\\to T_a(y))\\big)\\end{aligned}$"
      ]
     },
     {
@@ -30265,7 +30349,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\prec$ は原始再帰的な線形順序である。他に、算術の原子文と低い段の真理についての節と、論理の公理が $T_a$ で真であるという公理を置く。"
+      "$\\prec$ は原始再帰的な線形順序である。$\\mathrm{Sent}(x)$ は、$x$ が文の符号であることを表す。他に、算術の原子文についての節と、値が $a$ より低い段の真理についての節と、論理の公理が $T_a$ で真であるという公理を置く（Fujimoto 2011 定義36、p.936）。"
      ]
     },
     {
@@ -30309,10 +30393,31 @@
      ]
     },
     {
+     "label": "段階の比較",
+     "formula": true,
+     "content": [
+      "$u\\prec_Rv:\\!\\iff u\\mathrel Rv\\land\\neg(v\\mathrel Ru)$"
+     ]
+    },
+    {
+     "label": "不動点の公理",
+     "formula": true,
+     "content": [
+      "$\\mathrm{IGF}(R):\\quad\\mathrm{PWO}(R)\\land\\forall x\\,\\forall y\\,\\big(y\\mathrel Rx\\leftrightarrow y\\prec_Rx\\lor\\varphi(y,\\{z:z\\prec_Rx\\})\\big)\\quad(R=\\sigma xX.\\varphi)$"
+     ]
+    },
+    {
+     "label": "$\\varphi$ の範囲",
+     "formula": false,
+     "content": [
+      "$\\mathsf{Ind}(\\Sigma^0_n)$ では、$x$ と $X$ の他に自由変数を持たない $\\Sigma^0_n$ 式。$\\mathsf{Ind}(r)$ では、$r$ の表す型の式で、パラメータを含んでよい。"
+     ]
+    },
+    {
      "label": "補足",
      "formula": false,
      "content": [
-      "非単調な $\\sigma$ 計算の部分理論で、公理の式はここには書いていない。$r$ は反映の型を表す有限の記号列である。$\\mathsf{Ind}(\\Sigma^0_n)$ は、$\\Sigma^0_n$ 式が定める作用素の非単調な帰納的定義を認める。"
+      "非単調な $\\sigma$ 計算の部分理論である。項 $\\sigma xX.\\varphi$ は、$\\varphi$ が定める作用素で要素を加えていくときの、加わる段階を比べる二項関係を表す。$\\mathrm{PWO}(R)$ は、$R$ が前整列順序であることを表す。$r$ は反映の型を表す有限の記号列で、$\\mathsf{Ind}(n)$ は、$\\mathsf{Ind}(\\Sigma^0_n)$ でパラメータを許したものに当たる。"
      ]
     },
     {
@@ -30320,7 +30425,7 @@
      "formula": false,
      "content": [
       "定義は Möllerfeld 2002 pp.18–19 と p.55、比較は定理8.13、8.14（p.105）。",
-      "頁は、学位論文の頁である。$\\mathsf{Ind}(\\Sigma^0_2)$ は $\\mathsf{ID}_1$ とも、$\\mathsf{Ind}(2)$ は $\\mathsf{KPl}^r$ とも、二階算術の同じ文を証明する（定理8.13、定理8.14、p.111）。一覧の値は、これらの理論の値から導いた。"
+      "頁は、学位論文の頁である。$\\mathsf{Ind}(\\Sigma^0_2)$ は $\\mathsf{ID}_1$ と二階算術の同じ文を証明する（定理8.13）。$\\mathsf{Ind}(2)$ は、$\\Pi_2$ 反映に当たる集合論 $\\mathsf{Ref}(2)$ と二階算術の同じ文を証明し（定理8.14）、p.111 の強さの列では、$\\mathsf{KPl}^r$ と同じ強さとされている。$\\mathsf{KPl}^r$ の二階算術の定理が $\\mathsf{Ind}(2)$ で証明できることは、命題7.32 と命題7.33 から出る。一覧の値は、これらの理論の値から導いた。"
      ]
     }
    ],
@@ -30509,14 +30614,14 @@
      "label": "従属選択の規則",
      "formula": true,
      "content": [
-      "$\\dfrac{\\vdash\\forall n\\,\\forall X\\,\\exists Y\\,\\varphi(n,X,Y)}{\\vdash\\forall X\\,\\exists Z\\,\\big(Z_0=X\\land\\forall n\\,\\varphi(n,Z_n,Z_{n+1})\\big)}\\quad(\\varphi\\in\\Sigma^1_{2})$"
+      "$\\dfrac{\\vdash\\forall n\\,\\forall X\\,\\exists Y\\,\\varphi(n,X,Y)}{\\vdash\\forall X\\,\\exists Z\\,\\big(Z_0=X\\land\\forall n\\,\\varphi(n,Z_n,Z_{n+1})\\big)}\\quad(\\varphi\\text{ は本質的に }\\Pi^1_1\\text{ の式})$"
      ]
     },
     {
      "label": "補足",
      "formula": false,
      "content": [
-      "規則は、仮定なしで証明できた文だけに使う。"
+      "規則は、仮定なしで証明できた文だけに使う。本質的に $\\Pi^1_1$ の式とは、原子式から、$\\land$、$\\lor$、数の量化、集合の全称量化で作られる式である（Cantini 1986 §1.4、p.363）。"
      ]
     },
     {
@@ -31628,7 +31733,14 @@
      "label": "分出",
      "formula": true,
      "content": [
-      "$\\forall y\\in X\\,\\big(y\\in\\{x\\in X:\\varphi(x)\\}\\leftrightarrow \\varphi(y)\\big)$"
+      "$\\{x\\in X:\\varphi(x)\\}\\subseteq X\\land\\forall y\\in X\\,\\big(y\\in\\{x\\in X:\\varphi(x)\\}\\leftrightarrow \\varphi(y)\\big)$"
+     ]
+    },
+    {
+     "label": "型の代入規則",
+     "formula": true,
+     "content": [
+      "$\\dfrac{\\vdash\\varphi(X)}{\\vdash\\varphi(T)}\\quad(X\\text{ は型の変数、}T\\text{ は型の項})$"
      ]
     },
     {
@@ -31653,6 +31765,13 @@
      ]
     },
     {
+     "label": "$\\mathsf{Res}\\text{-}\\mathsf{VT}$ の帰納法",
+     "formula": true,
+     "content": [
+      "$c\\in S(N)\\land0\\mathrel{\\varepsilon}c\\land\\forall n\\,(n\\mathrel{\\varepsilon}c\\to n^\\prime\\mathrel{\\varepsilon}c)\\to\\forall n\\,(n\\mathrel{\\varepsilon}c)$"
+     ]
+    },
+    {
      "label": "最小化作用素 $(\\mu)$",
      "formula": true,
      "content": [
@@ -31670,7 +31789,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$X$ は型の変数、$N$ は自然数の型、$N_1$ は $N$ から $N$ への関数の型である。$S(Z)$ は、型 $Z$ の上の $0$ と $1$ の値だけを取る関数の型で、$x\\mathrel{\\varepsilon}c$ は $cx=0$ を表す。$\\mathsf{Res}$ の付いた理論では、帰納法をこのような関数で表される集合に限り、再帰も $X=N$ の場合に限る。"
+      "$X$ は型の変数、$N$ は自然数の型、$N_1$ は $N$ から $N$ への関数の型である。$S(Z)$ は、型 $Z$ の上の $0$ と $1$ の値だけを取る関数の型で、$x\\mathrel{\\varepsilon}c$ は $cx=0$ を表す。$\\mathsf{Res}$ の付いた理論では、帰納法を、このような関数で表される集合についての式に替え、再帰も $X=N$ の場合に限る。型の変数には量化しない。"
      ]
     },
     {
@@ -32484,14 +32603,14 @@
      "label": "全ての集合の Lebesgue 測度 $(\\lambda)$",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&\\lambda(\\varnothing)=0,\\qquad\\lambda(S)\\ge0,\\qquad\\lambda([\\sigma])=2^{-|\\sigma|}\\\\&\\forall i<j\\,(S_i\\cap S_j=\\varnothing)\\to\\lambda\\Big(\\bigcup_{i\\in\\mathbb N}S_i\\Big)=\\sum_{i\\in\\mathbb N}\\lambda(S_i)\\end{aligned}$"
+      "$\\begin{aligned}\\exists\\lambda^3\\,\\Big(&\\forall X^2\\,\\big(\\lambda(X)\\ge0\\land(\\forall Y^1\\,(X(Y)\\ne0)\\to\\lambda(X)=0)\\big)\\\\&\\land\\forall(X_i)_i\\,\\Big(\\lambda\\Big(\\bigcup_{i\\in\\mathbb N}X_i^\\prime\\Big)=\\sum_{i\\in\\mathbb N}\\lambda(X_i^\\prime)\\Big)\\land\\forall s^0\\,\\big(\\lambda([s])=2^{-|s|}\\big)\\\\&\\land\\forall X^2\\,\\big(\\lambda(\\lambda f^1.\\,\\mathrm{sg}(Xf))=\\lambda(\\lambda f^1.\\,X(\\lambda x^0.\\,\\mathrm{sg}(fx)))=\\lambda(X)\\big)\\Big)\\end{aligned}$"
      ]
     },
     {
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathsf{RCA}_0^{\\omega}$ は、$\\mathsf{RCA}_0$ を全ての有限型に広げた理論で、$\\Sigma^0_1$ 帰納法、外延性と、量化子のない式の選択 $\\mathsf{QF}\\text{-}\\mathsf{AC}^{1,0}$ を持つ。$X\\in\\mathcal U$ は $\\mathcal U(X)=0$ の略記、$\\overline X$ は $X$ の補集合である。$S$ は Cantor 空間 $2^{\\mathbb N}$ の任意の部分集合、$[\\sigma]$ は有限列 $\\sigma$ で始まる列の全体、$|\\sigma|$ は $\\sigma$ の長さである。測度の公理は、原典の一つの式を、内容に合わせて分けて書いた。"
+      "$\\mathsf{RCA}_0^{\\omega}$ は、$\\mathsf{RCA}_0$ を全ての有限型に広げた理論で、$\\Sigma^0_1$ 帰納法、外延性と、量化子のない式の選択 $\\mathsf{QF}\\text{-}\\mathsf{AC}^{1,0}$ を持つ。$X\\in\\mathcal U$ は $\\mathcal U(X)=0$ の略記、$\\overline X$ は $X$ の補集合である。測度の公理では、型 $2$ の対象 $X$ が、Cantor 空間 $2^{\\mathbb N}$ の部分集合を表し、$X(Y)=0$ は $Y$ が属することを表す。$X_i^\\prime$ は $X_i\\setminus\\bigcup_{j<i}X_j^\\prime$、$[s]$ は有限列 $s$ で始まる列の全体、$|s|$ は $s$ の長さである。$\\mathrm{sg}$ は、$0$ を $0$ に、正の数を $1$ に移す関数で、最後の行は、測度が集合の表し方によらないことを表す。公理は Kreuzer 2015（公開稿 p.5）にある。"
      ]
     },
     {
@@ -33044,7 +33163,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "名前の関係は $\\Re(\\text{名前},\\text{型})$ の順に書く。$s\\mathrel{\\dot\\in}t$ は、$t$ を名前とする型に $s$ が属することを表す。全ての式の帰納法は後者だけに加える。"
+      "名前の関係は $\\Re(\\text{名前},\\text{型})$ の順に書く。$s\\mathrel{\\dot\\in}t$ は、$t$ を名前とする型に $s$ が属することを表す。生成子の一意性の公理の $r_0,r_1$ は異なる生成子を、$s,t$ は任意の生成子を表す。全ての式の帰納法は後者だけに加える。"
      ]
     },
     {
@@ -33132,7 +33251,7 @@
      "label": "論理の作用（$\\mathsf{OST}^{-}$）",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&\\mathbf{el}(x,y)=\\mathbf t\\leftrightarrow x\\in y,\\qquad x\\in\\mathbf B\\to(\\mathbf{non}(x)=\\mathbf t\\leftrightarrow x=\\mathbf f)\\\\&x,y\\in\\mathbf B\\to(\\mathbf{dis}(x,y)=\\mathbf t\\leftrightarrow x=\\mathbf t\\lor y=\\mathbf t)\\\\&(f:a\\to\\mathbf B)\\to(\\mathbf e(f,a)=\\mathbf t\\leftrightarrow\\exists x\\in a\\,(fx=\\mathbf t))\\end{aligned}$"
+      "$\\begin{aligned}&\\mathbf t\\ne\\mathbf f,\\qquad\\mathbf{el}(x,y)\\in\\mathbf B\\land(\\mathbf{el}(x,y)=\\mathbf t\\leftrightarrow x\\in y)\\\\&x\\in\\mathbf B\\to\\mathbf{non}(x)\\in\\mathbf B\\land(\\mathbf{non}(x)=\\mathbf t\\leftrightarrow x=\\mathbf f)\\\\&x,y\\in\\mathbf B\\to\\mathbf{dis}(x,y)\\in\\mathbf B\\land(\\mathbf{dis}(x,y)=\\mathbf t\\leftrightarrow x=\\mathbf t\\lor y=\\mathbf t)\\\\&(f:a\\to\\mathbf B)\\to\\mathbf e(f,a)\\in\\mathbf B\\land(\\mathbf e(f,a)=\\mathbf t\\leftrightarrow\\exists x\\in a\\,(fx=\\mathbf t))\\end{aligned}$"
      ]
     },
     {
@@ -33701,7 +33820,7 @@
      "label": "外延性（$\\mathsf{PRS}\\omega$）",
      "formula": true,
      "content": [
-      "$x=y\\to(x\\in w\\to y\\in w)$"
+      "$\\forall z\\,(z\\in x\\leftrightarrow z\\in y)\\to x=y$"
      ]
     },
     {
@@ -33729,7 +33848,7 @@
      "label": "初期関数（$\\mathsf{PRS}\\omega$）",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&p_{n,i}(x_1,\\ldots,x_n)=x_i,\\qquad m(x,y)=x\\cup\\{y\\}\\\\&u\\in v\\to c(x,y,u,v)=x,\\qquad u\\notin v\\to c(x,y,u,v)=y\\end{aligned}$"
+      "$\\begin{aligned}&p_{n,i}(x_1,\\ldots,x_n)=x_i,\\qquad z_n(x_1,\\ldots,x_n)=\\varnothing,\\qquad m(x,y)=x\\cup\\{y\\}\\\\&u\\in v\\to c(x,y,u,v)=x,\\qquad u\\notin v\\to c(x,y,u,v)=y\\end{aligned}$"
      ]
     },
     {
@@ -33744,13 +33863,6 @@
      "formula": true,
      "content": [
       "$\\begin{aligned}&\\omega\\text{ は推移的で、}\\in\\text{ により線形に並ぶ}\\\\&\\varnothing\\in\\omega\\land\\forall x\\in\\omega\\,(x\\cup\\{x\\}\\in\\omega)\\\\&\\forall y\\in\\omega\\,\\neg\\big(\\varnothing\\in y\\land\\forall x\\in y\\,(x\\cup\\{x\\}\\in y)\\big)\\end{aligned}$"
-     ]
-    },
-    {
-     "label": "最小元（$\\mathsf{PRS}\\omega$）",
-     "formula": true,
-     "content": [
-      "$y\\in x\\to\\mu(x)\\in x\\land y\\notin\\mu(x)$"
      ]
     },
     {
@@ -33827,7 +33939,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "双模倣は Frittaion–Genovesi 2026 定義2.4。$\\mathsf{PRS}\\omega+(\\beta)$ は、$\\mathsf C$（$\\mathsf B$）に定義で記号を加えた拡大である（系7.17）。$\\mathsf B$ の上で、双模倣の公理は $\\Delta_0$ 式に沿う超限再帰と同値で（系4.2）、$\\mathsf B+$双模倣の公理の中で $\\mathsf C$ を解釈できる（定理5.1）。",
+      "双模倣は Frittaion–Genovesi 2026 定義2.4、$\\mathsf{PRS}\\omega$ の公理は定義7.1 と定義7.3 にある。$\\mathsf{PRS}\\omega+(\\beta)$ は、$\\mathsf C$（$\\mathsf B$）に定義で記号を加えた拡大である（系7.17）。$\\mathsf B$ の上で、双模倣の公理は $\\Delta_0$ 式に沿う超限再帰と同値で（系4.2）、$\\mathsf B+$双模倣の公理の中で $\\mathsf C$ を解釈できる（§2 の末、p.6）。",
       "論文に順序数は書かれていない。"
      ]
     }
@@ -34079,7 +34191,7 @@
      "label": "合成式の真理",
      "formula": true,
      "content": [
-      "$\\begin{aligned}a\\prec\\alpha\\to{}&[T_a(\\dot\\neg f)\\leftrightarrow F_a(f)]\\land[F_a(\\dot\\neg f)\\leftrightarrow T_a(f)]\\quad(f\\text{ は原子式})\\\\&\\land[T_a(f\\dot\\land g)\\leftrightarrow T_a(f)\\land T_a(g)]\\land[F_a(f\\dot\\land g)\\leftrightarrow F_a(f)\\lor F_a(g)]\\\\&\\land[T_a(\\dot\\forall vf)\\leftrightarrow\\forall x\\,T_a(f(\\dot x))]\\land[F_a(\\dot\\forall vf)\\leftrightarrow\\exists x\\,F_a(f(\\dot x))]\\end{aligned}$"
+      "$\\begin{aligned}\\mathrm{Atm}(f,a)\\land a\\prec\\alpha\\to{}&[T_a(\\dot\\neg f)\\leftrightarrow F_a(f)]\\land[F_a(\\dot\\neg f)\\leftrightarrow T_a(f)]\\\\\\mathrm{Sen}(f,a)\\land\\mathrm{Sen}(g,a)\\land a\\prec\\alpha\\to{}&[T_a(f\\dot\\land g)\\leftrightarrow T_a(f)\\land T_a(g)]\\land[F_a(f\\dot\\land g)\\leftrightarrow F_a(f)\\lor F_a(g)]\\\\\\mathrm{Sen}(\\dot\\forall vf,a)\\land a\\prec\\alpha\\to{}&[T_a(\\dot\\forall vf)\\leftrightarrow\\forall x\\,T_a(f(\\dot x))]\\land[F_a(\\dot\\forall vf)\\leftrightarrow\\exists x\\,F_a(f(\\dot x))]\\end{aligned}$"
      ]
     },
     {
@@ -34093,7 +34205,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "前の二つでは $\\alpha=\\omega^\\omega,\\varepsilon_0$ とし、$\\varphi$ は $P^\\varphi_a$ が正に現れる式である。真理の公理は $\\mathsf{SRT}_\\alpha$ だけに置く。選言と存在の公理は、連言と全称の公理の双対なので省いた。$\\mathrm{CTerm}(x)$ は、$x$ が閉項の符号であることを表す。"
+      "前の二つでは $\\alpha=\\omega^\\omega,\\varepsilon_0$ とし、$\\varphi$ は $P^\\varphi_a$ が正に現れる式である。真理の公理は $\\mathsf{SRT}_\\alpha$ だけに置く。選言と存在の公理は、連言と全称の公理の双対なので省いた。$\\mathrm{CTerm}(x)$ は、$x$ が閉項の符号であることを表す。$\\mathrm{Atm}(f,a)$ と $\\mathrm{Sen}(f,a)$ は、$f$ が、段 $a$ の言語の原子式と文の符号であることを表す。段 $a$ の言語では、$T$ と $F$ の段として、値が $a$ 以下の閉項だけを使う。"
      ]
     },
     {
@@ -34777,6 +34889,13 @@
      ]
     },
     {
+     "label": "再帰子",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\forall\\vec x\\in N\\,(g(\\vec x)\\in N)\\land\\forall\\vec x,y,z\\in N\\,(f(\\vec x,y,z)\\in N)\\\\&\\quad\\to\\forall\\vec x,y\\in N\\,\\big(\\mathbf r_N(f,g)(\\vec x,y)\\in N\\land\\mathbf r_N(f,g)(\\vec x,0)=g(\\vec x)\\\\&\\qquad\\qquad\\land\\mathbf r_N(f,g)(\\vec x,y^\\prime)=f(\\vec x,y,\\mathbf r_N(f,g)(\\vec x,y))\\big)\\end{aligned}$"
+     ]
+    },
+    {
      "label": "略記",
      "formula": true,
      "content": [
@@ -34836,7 +34955,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "公理は Sato 2015 定義6から定義8。$\\mathsf{KP}$ と互いに解釈できる（定理12、定理59(ii′)、p.30）。"
+      "公理は Sato 2015 定義4、7、8（pp.9–11）。原典では、集合の合併に当たる演算 $\\mathbf{un}$ を使い、$\\mathfrak I$ を基本の述語として、型の上の超限帰納法などの公理で定める。ここに書いた略記で $\\mathfrak I$ を解釈すれば、基礎の理論の強さは変わらない（定義4 の後の説明）。$\\mathsf{KP}$ と互いに解釈できる（定理12、定理59(ii′)、p.30）。"
      ]
     }
    ],
@@ -34896,7 +35015,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "三つの理論は、それぞれ一つの公理か規則だけを加える。弱い式とは、算術の式から、命題結合子、数の量化、$\\forall X\\,\\varphi(X)$（$\\varphi(U)$ は弱い式で、$U$ の中には他の集合の量化が掛からない）で作られる式で、パラメータなしの反復した $\\Pi^1_1$ 式に当たる。同書の $\\Pi^1_2$ 式と $\\Sigma^1_2$ 式も、弱い式から作る広い形で定めてあるが、公理の強さは普通の形と変わらない（p.58）。"
+      "三つの理論は、それぞれ一つの公理か規則だけを加える。弱い式とは、算術の式から、命題結合子、数の量化、$\\forall X\\,\\varphi(X)$（$\\varphi(U)$ は弱い式で、$U$ は $\\varphi(U)$ の中の集合の量化の範囲に現れない）で作られる式である。他の自由な集合変数は含んでよく、例えば $\\forall X\\,\\forall n\\,(X(n)\\to Y(n))$ は弱い式である。同書の $\\Pi^1_2$ 式と $\\Sigma^1_2$ 式も、弱い式から作る広い形で定めてあるが、公理の強さは普通の形と変わらない（p.58）。"
      ]
     },
     {
@@ -35141,7 +35260,7 @@
      "label": "論理の作用（$\\mathsf{OST}^{-}$）",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&\\mathbf{el}(x,y)=\\mathbf t\\leftrightarrow x\\in y,\\qquad x\\in\\mathbf B\\to(\\mathbf{non}(x)=\\mathbf t\\leftrightarrow x=\\mathbf f)\\\\&x,y\\in\\mathbf B\\to(\\mathbf{dis}(x,y)=\\mathbf t\\leftrightarrow x=\\mathbf t\\lor y=\\mathbf t)\\\\&(f:a\\to\\mathbf B)\\to(\\mathbf e(f,a)=\\mathbf t\\leftrightarrow\\exists x\\in a\\,(fx=\\mathbf t))\\end{aligned}$"
+      "$\\begin{aligned}&\\mathbf t\\ne\\mathbf f,\\qquad\\mathbf{el}(x,y)\\in\\mathbf B\\land(\\mathbf{el}(x,y)=\\mathbf t\\leftrightarrow x\\in y)\\\\&x\\in\\mathbf B\\to\\mathbf{non}(x)\\in\\mathbf B\\land(\\mathbf{non}(x)=\\mathbf t\\leftrightarrow x=\\mathbf f)\\\\&x,y\\in\\mathbf B\\to\\mathbf{dis}(x,y)\\in\\mathbf B\\land(\\mathbf{dis}(x,y)=\\mathbf t\\leftrightarrow x=\\mathbf t\\lor y=\\mathbf t)\\\\&(f:a\\to\\mathbf B)\\to\\mathbf e(f,a)\\in\\mathbf B\\land(\\mathbf e(f,a)=\\mathbf t\\leftrightarrow\\exists x\\in a\\,(fx=\\mathbf t))\\end{aligned}$"
      ]
     },
     {
@@ -35623,7 +35742,21 @@
      "label": "集合の項",
      "formula": true,
      "content": [
-      "$m\\in\\{n\\mid \\varphi(n)\\}\\leftrightarrow \\varphi(m),\\quad\\{n\\mid n\\in X\\}=X,\\quad X=Y\\to\\{n\\mid \\varphi(n,X)\\}=\\{n\\mid \\varphi(n,Y)\\}\\quad(\\varphi\\in\\Delta^{0+}_0)$"
+      "$\\begin{aligned}&m\\in\\{n\\mid \\varphi(n)\\}\\leftrightarrow \\varphi(m),\\quad\\{n\\mid n\\in X\\}=X,\\quad X=Y\\to\\{n\\mid \\varphi(n,X)\\}=\\{n\\mid \\varphi(n,Y)\\}\\\\&\\{n\\mid\\varphi(n)[\\{m\\mid\\psi(m)\\}/X]\\}=\\{n\\mid\\varphi(n)[\\psi(m)/m\\in X]\\}\\\\&\\chi\\to\\{n\\mid\\varphi(n)\\land\\chi\\}=\\{n\\mid\\varphi(n)\\}\\\\&\\{n\\mid\\varphi(n)\\}=\\{n\\mid\\psi(n)\\}\\quad(\\mathrm{QB}\\vdash\\varphi(n)\\leftrightarrow\\psi(n))\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "$\\Sigma^{0+}_1$ 式の標準形",
+     "formula": true,
+     "content": [
+      "$\\exists X\\,\\forall n\\,\\big(\\varphi(n)\\leftrightarrow\\exists m\\,(\\langle n,m\\rangle\\in X)\\big)\\quad(\\varphi\\in\\Sigma^{0+}_1)$"
+     ]
+    },
+    {
+     "label": "関数とグラフ",
+     "formula": true,
+     "content": [
+      "$F(n)=m\\leftrightarrow\\langle n,m\\rangle\\in\\mathrm{gr}(F),\\quad\\forall n\\,\\exists!m\\,(\\langle n,m\\rangle\\in X)\\to\\exists F\\,(\\mathrm{gr}(F)=X),\\quad\\mathrm{gr}(F)=\\mathrm{gr}(G)\\leftrightarrow F=G$"
      ]
     },
     {
@@ -35637,7 +35770,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\Sigma^{0+}_1$ 式と $\\Delta^{0+}_0$ 式は、否定を使わずに作った $\\Sigma^0_1$ 式と有界な式である。関数を表す変数もあり、関数はそのグラフにあたる集合と同一視する。集合の項については、代入の順序や、同値な式から作った項が等しいことなどの公理もある（Sato 2009 定義3.7）。その式は、ここには書いていない。"
+      "$\\Sigma^{0+}_1$ 式と $\\Delta^{0+}_0$ 式は、否定を使わずに作った $\\Sigma^0_1$ 式と有界な式である。関数を表す変数もあり、関数はそのグラフにあたる集合と同一視する。集合の項を作る式は、集合の項と集合の等号を含まない $\\Delta^{0+}_0$ 式に限る。集合の項の公理の $\\chi$ は、$n$ を含まない式である。$\\mathrm{QB}$ は、自然数の基本の公理と、関数のグラフ、対、有限列についての公理からなる体系である。"
      ]
     },
     {
@@ -35709,6 +35842,20 @@
      ]
     },
     {
+     "label": "定数関数（${}^{*}\\mathsf{RCA}_0$）",
+     "formula": true,
+     "content": [
+      "$\\forall n\\,\\exists f\\,\\forall k\\,(f(k)=n)$"
+     ]
+    },
+    {
+     "label": "$\\Delta^0_1$ の標準部分の原理（${}^{*}\\mathsf{RCA}_0$）",
+     "formula": true,
+     "content": [
+      "$\\mathrm{sl}(x)\\land\\textstyle\\bigwedge_i\\mathrm{sl}(y_i)\\land x\\le_{\\Delta}\\vec y\\land\\exists\\vec Y\\,(\\vec Y=\\mathrm{st}(\\vec y))\\to\\exists X\\,(X=\\mathrm{st}(x))$"
+     ]
+    },
+    {
      "label": "$S$ 算術的内包（${}^{*}\\mathsf{ACA}_0$）",
      "formula": true,
      "content": [
@@ -35740,7 +35887,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$m,n$ は標準的な自然数を、$x,y,z$ は超自然数を動く。$S(x)$ は $\\exists n\\,(x=n)$ の略記、$(x)_n$ は $n$ 番目の素数が $x$ を割り切る回数である。$\\Delta^{S}_0$ 式は、有界な量化だけを使う式である。$S$ 算術的な式は、標準的な自然数の上の量化と有界な量化だけを使う式である。${}^{*}\\!\\varphi$ は、$\\varphi$ の束縛変数を全て超自然数の変数に替えた式である。$\\Sigma^{*}_1$ 式と $\\Pi^{*}_1$ 式は、$S$ 算術的な式の前に、超自然数の上の量化 $\\exists x$、$\\forall x$ を一つ付けた式である。${}^{*}\\mathsf{RCA}_0$ では、標準部分の原理のうち、超自然数から集合を作る向きを、$\\Delta^0_1$ 定義可能な場合だけに弱める。"
+      "$m,n$ は標準的な自然数を、$x,y,z$ は超自然数を動く。$S(x)$ は $\\exists n\\,(x=n)$ の略記、$(x)_n$ は $n$ 番目の素数が $x$ を割り切る回数である。$\\Delta^{S}_0$ 式は、有界な量化だけを使う式である。標準的な自然数を動く変数の有界な量化では、上限の項も標準的な自然数を表すものに限る（Keisler 2006 定義3.1）。$S$ 算術的な式は、標準的な自然数の上の量化と有界な量化だけを使う式である。${}^{*}\\!\\varphi$ は、$\\varphi$ の束縛変数を全て超自然数の変数に替えた式である。$\\Sigma^{*}_1$ 式と $\\Pi^{*}_1$ 式は、$S$ 算術的な式の前に、超自然数の上の量化 $\\exists x$、$\\forall x$ を一つ付けた式である。${}^{*}\\mathsf{RCA}_0$ では、標準部分の原理のうち、集合から超自然数を作る向きはそのまま置き、超自然数から集合を作る向きを、上の二つの公理に替える。$\\mathrm{sl}(x)$ は $\\forall m\\,((x)_m<2)$ を、$x\\le_{\\Delta}\\vec y$ は、$(x)_m>0$ であることが、$\\vec y$ の有限の始まりの部分から $\\Delta^0_1$ 式で定義できることを表す。"
      ]
     },
     {
@@ -35831,7 +35978,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$m,n$ は標準的な自然数を、$x,y,z$ は超自然数を動く。$S(x)$ は $\\exists n\\,(x=n)$ の略記、$(x)_n$ は $n$ 番目の素数が $x$ を割り切る回数である。$\\Delta^{S}_0$ 式は、有界な量化だけを使う式である。$S$ 算術的な式は、標準的な自然数の上の量化と有界な量化だけを使う式である。${}^{*}\\!\\varphi$ は、$\\varphi$ の束縛変数を全て超自然数の変数に替えた式である。$\\Sigma^{*}_k$ 式は、$S$ 算術的な式の前に、超自然数の上の量化を、$\\exists$ から始めて交互に $k$ 個付けた式である。"
+      "$m,n$ は標準的な自然数を、$x,y,z$ は超自然数を動く。$S(x)$ は $\\exists n\\,(x=n)$ の略記、$(x)_n$ は $n$ 番目の素数が $x$ を割り切る回数である。$\\Delta^{S}_0$ 式は、有界な量化だけを使う式である。標準的な自然数を動く変数の有界な量化では、上限の項も標準的な自然数を表すものに限る（Keisler 2006 定義3.1）。$S$ 算術的な式は、標準的な自然数の上の量化と有界な量化だけを使う式である。${}^{*}\\!\\varphi$ は、$\\varphi$ の束縛変数を全て超自然数の変数に替えた式である。従属飽和の図式の $\\varphi$ は、$x,y$ の他に、固定したパラメータを含んでよい。$\\Sigma^{*}_k$ 式は、$S$ 算術的な式の前に、超自然数の上の量化を、$\\exists$ から始めて交互に $k$ 個付けた式である。"
      ]
     },
     {
@@ -35935,7 +36082,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\sigma,\\tau$ は順序数を表す変数である。$\\psi^{\\sigma}$ は、$\\psi$ の順序数の量化を全て $\\sigma$ より小さい範囲に制限した式、$\\Delta^{\\Omega}_0$ 式は、順序数の量化が有界なものだけの式である。"
+      "$\\sigma,\\tau$ は順序数を表す変数である。$\\psi^{\\sigma}$ は、$\\psi$ の順序数の量化のうち、有界でないものだけを $\\sigma$ より小さい範囲に制限した式、$\\Delta^{\\Omega}_0$ 式は、順序数の量化が有界なものだけの式である。"
      ]
     },
     {
@@ -36105,7 +36252,7 @@
      "formula": false,
      "content": [
       "後者は $\\mathsf{ATR}$ と、前者は $\\mathsf{ATR}_0$ と、同じ $\\Pi^1_1$ 文を証明する。",
-      "後者の結果は、Friedman によるとされる。"
+      "どちらの結果も、Friedman によるとされる。順序数は、Jäger の未刊のノート（1980年）から引用されている。"
      ]
     }
    ],
@@ -36165,7 +36312,7 @@
      "formula": false,
      "content": [
       "Arai 1991 p.24 の注意。",
-      "$(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ の、$\\Pi^1_2$ 文についての保存拡大である。",
+      "帰納法を集合に限った $(\\Pi^0_1\\text{-}\\mathsf{CA}_0)_{<\\omega^\\omega}$ の、$\\Pi^1_2$ 文についての保存拡大である。",
       "すぐ前の証明から容易に分かる、と書かれている。",
       "順序数は、この理論の値から導いた。"
      ]
@@ -36687,7 +36834,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "公理は Feferman 1991 定義3.2.1、3.3.1、3.3.2、結果は定理4.1、5.1.1 にある。",
+      "公理は Feferman 1991 定義3.2.1、3.3.1、3.3.2、結果は定理4.1.1、5.1.1 にある。",
       "前者は $\\mathsf{RA}_{<\\varepsilon_0}$ と同じ算術の文を、後者は $\\mathsf{RA}_{<\\Gamma_0}$ と同じ $\\Pi^1_1$ 文を証明する。",
       "順序数は、これらの理論の値から導いた。",
       "前者は $\\mathsf{KF}$、後者は $\\mathsf{KF}^{*}$ の元の形である。"
@@ -38934,7 +39081,7 @@
      "label": "列挙の条件",
      "formula": true,
      "content": [
-      "$\\mathrm{Enum}(t,f;\\psi):=\\mathrm{Fun}(f)\\land\\operatorname{dom}f=t\\land\\forall a<t\\,[\\psi(f(a))\\land\\{f(b):b<a\\}=\\{y\\in f(a):\\psi(y)\\}]$"
+      "$\\mathrm{Enum}(t,f;\\psi):=\\mathrm{Fun}(f)\\land\\operatorname{dom}f=\\{a\\in\\mathrm T:a\\triangleleft t\\}\\land\\forall a\\triangleleft t\\,[\\psi(f(a))\\land\\{f(b):b\\triangleleft a\\}=\\{y\\in f(a):\\psi(y)\\}]$"
      ]
     },
     {
@@ -38948,7 +39095,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$S(x)$ は、$x$ が集合であることを表す述語である。$\\mathcal L_1$ は、数の定数と、原始再帰関数のグラフを表す関係記号、数の等号 $=_{\\mathbb N}$ だけを持ち、関数記号を持たない。$J$ はこれらの関係記号を表し、一般の等号 $=$ は含まない。分出で作るものは集合、つまり $S(y)$ を満たす $y$ とする。$\\mathsf{KPl}^r$ の主な公理は、許容集合の極限、許容集合、許容集合の比較の三つである。ここでの $\\mathrm{Ad}$ は基本述語である。$K$ は、自然数を原子とする、局所的な公理の一群である。Eq と Ur は、上に書いた等号と原子の公理を指す。Fujimoto 2015 §9.1.1。列挙の式の等号は、要素ごとの同値と読む。添字の範囲は、記法で表した始切片とする。"
+      "$S(x)$ は、$x$ が集合であることを表す述語である。$\\mathcal L_1$ は、数の定数と、原始再帰関数のグラフを表す関係記号、数の等号 $=_{\\mathbb N}$ だけを持ち、関数記号を持たない。$J$ はこれらの関係記号を表し、一般の等号 $=$ は含まない。分出で作るものは集合、つまり $S(y)$ を満たす $y$ とする。$\\mathsf{KPl}^r$ の主な公理は、許容集合の極限、許容集合、許容集合の比較の三つである。ここでの $\\mathrm{Ad}$ は基本述語である。$K$ は、自然数を原子とする、局所的な公理の一群である。Eq と Ur は、上に書いた等号と原子の公理を指す。Fujimoto 2015 §9.1.1。列挙の式の等号は、要素ごとの同値と読む。$\\mathrm T$ は順序数の記法の全体、$\\triangleleft$ はその順序で、添字の $t,a,b$ は $\\mathrm T$ の元とする。"
      ]
     }
    ]
