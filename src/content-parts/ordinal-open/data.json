@@ -336,6 +336,38 @@
    "text": "文献の尺度が書かれていないか、整列性で測った値との関係を確かめていません。値の証明も確かめられていないものは、上の表にも載せています。",
    "rows": [
     {
+     "id": "r-G24-1",
+     "name": "$\\mathsf{MLS}$（W 型なし）",
+     "value": "$\\varphi(1,\\Gamma_{0},0)$",
+     "left": "超宇宙に属する命題の族についての帰納法と、算術の文の証明の長さで測った値。",
+     "sources": [
+      "Rathjen 2000a",
+      "Rathjen 2001a"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-G25-1",
+     "name": "$\\mathsf T^S$",
+     "value": "$\\varphi(1,\\Gamma_{0},0)$",
+     "left": "固定した述語を含む算術の文の証明の長さで測った値。",
+     "sources": [
+      "Rathjen 2000a",
+      "Rathjen 2001a"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
+     "id": "r-E27-1",
+     "name": "$\\mathsf{KP}\\omega^{-}+\\Pi_{n+1}\\text{-}\\mathsf{Foundation}+\\mathsf{IND}$、$n\\geq 1$",
+     "value": "$\\theta_{H_{n}(\\varepsilon_{0})}(0)$",
+     "left": "証明できる文が $L_\\alpha$ で真になる、最小の高さ $\\alpha$。相対化しない $\\Pi_2$ 文で測った値（Rathjen 1993（公開稿） 定義1.1）。",
+     "sources": [
+      "Rathjen 1993（公開稿）"
+     ],
+     "updated": "2026-12-25"
+    },
+    {
      "id": "r-B52-1",
      "name": "$\\mathsf{RCA}_0+\\Pi^1_2\\text{-}\\omega\\mathsf{RFN}(\\mathsf{BI})$",
      "value": "$\\vartheta(\\varphi_2(\\Omega+1))$",
@@ -532,6 +564,8 @@
   "Pohlers 2009": "https://doi.org/10.1007/978-3-540-69319-2",
   "Ranzi 2015": "https://home.inf.unibe.ch/ltg/publications/2015/ran15.pdf",
   "Rathjen 1993（公開稿）": "https://www.academia.edu/130323921/Fragments_of_Kripke_Platek_set_theory_with_infinity",
+  "Rathjen 2000a": "https://doi.org/10.1007/s001530050001",
+  "Rathjen 2001a": "https://doi.org/10.1007/s001530000051",
   "Rathjen 2005": "https://doi.org/10.1016/j.apal.2005.05.010",
   "Rathjen 2010（公開稿）": "https://eprints.whiterose.ac.uk/76751/1/Diss.pdf",
   "Rathjen–Valencia Vizcaíno 2015": "https://arxiv.org/pdf/1405.4485",
