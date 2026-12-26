@@ -4024,7 +4024,7 @@
    "sources": [
     "Pohlers2009"
    ],
-   "note": "下界の証明は概略だけが書かれている"
+   "note": "上界は定理12.6.16（p.327）による。下界の証明は、注意12.6.17（p.328）に概略だけが書かれている"
   },
   {
    "id": "r-J17-1",
@@ -5607,7 +5607,7 @@
    "sources": [
     "JagerStrahm2000"
    ],
-   "note": "$\\mathsf{ATR}_{0}+\\Sigma^{1}_{1}\\text{-}\\mathsf{DC}$ と同じ強さであることから導いた"
+   "note": "$\\mathsf{ATR}_{0}+\\Sigma^{1}_{1}\\text{-}\\mathsf{DC}$ と同じ定理を証明することから導いた"
   },
   {
    "id": "r-C03-1",
@@ -5798,7 +5798,7 @@
    "sources": [
     "JagerStrahm2000"
    ],
-   "note": "$\\mathsf{ATR}+\\Sigma^{1}_{1}\\text{-}\\mathsf{DC}$ と同じ強さであることから導いた"
+   "note": "$\\mathsf{ATR}+\\Sigma^{1}_{1}\\text{-}\\mathsf{DC}$ と同じ定理を証明することから導いた"
   },
   {
    "id": "r-K12-2",
@@ -7790,7 +7790,7 @@
    "sources": [
     "Arai2020a"
    ],
-   "note": "$\\mathsf{ID}_1$ と同じ強さであることから導いた"
+   "note": "$\\mathsf{ACA}_0+(\\Pi^1_1\\text{-}\\mathsf{CA})^{-}$ の $\\Pi^1_2$ 文についての保存拡大であることから導いた"
   },
   {
    "id": "r-K24-1",
@@ -25382,7 +25382,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "論理結合子は $\\land,\\lor,\\exists$ だけで、シークエントで書く。$\\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\\mathcal U_0$ の言語の式だけで書かれたものに限る。述語についての公理は $\\mathcal U_1(\\mathsf{NFA})$ のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\\mathsf f$ は、公理を置かない新しい定数である。$\\prec$ は、値が $0$ か $1$ であると $\\mathcal U_0(\\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\\mathcal U_0(\\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。"
+      "論理結合子は $\\land,\\lor,\\exists$ だけで、シークエントで書く。$\\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\\mathcal U_0$ の言語の式だけで書かれたものに限る。前提が一つもない規則、つまりシークエントそのものにも代入できる。代入する式には、拡大した言語の式を使ってよい。述語についての公理は $\\mathcal U_1(\\mathsf{NFA})$ のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\\mathsf f$ は、公理を置かない新しい定数である。$\\prec$ は、値が $0$ か $1$ であると $\\mathcal U_0(\\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\\mathcal U_0(\\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。"
      ]
     },
     {
@@ -25439,7 +25439,7 @@
      "label": "算術（$N$ に制限）",
      "formula": true,
      "content": [
-      "$x^\\prime\\ne0,\\quad\\mathrm{Pd}(x^\\prime)=x,\\quad P(0)\\land\\forall x\\,(P(x)\\to P(x^\\prime))\\to\\forall x\\,P(x)$"
+      "$x^\\prime\\ne0,\\quad\\mathrm{Pd}(x^\\prime)=x,\\quad R(0)\\land\\forall x\\,(R(x)\\to R(x^\\prime))\\to\\forall x\\,R(x)$"
      ]
     },
     {
@@ -25467,7 +25467,7 @@
      "label": "基本の述語",
      "formula": true,
      "content": [
-      "$\\Pi(\\mathbf{nat})\\land\\forall x\\,(x\\in\\mathbf{nat}\\leftrightarrow N(x)),\\quad\\Pi(\\mathbf{eq})\\land\\forall x\\,(x\\in\\mathbf{eq}\\leftrightarrow\\exists y\\,(x=(y,y))),\\quad\\Pi(\\mathbf{pr}_P)\\land\\forall x\\,(x\\in\\mathbf{pr}_P\\leftrightarrow P(x))$"
+      "$\\Pi(\\mathbf{nat})\\land\\forall x\\,(x\\in\\mathbf{nat}\\leftrightarrow N(x)),\\quad\\Pi(\\mathbf{eq})\\land\\forall x\\,(x\\in\\mathbf{eq}\\leftrightarrow\\exists y\\,(x=(y,y))),\\quad\\Pi(\\mathbf{pr}_R)\\land\\forall x\\,(x\\in\\mathbf{pr}_R\\leftrightarrow R(x))$"
      ]
     },
     {
@@ -25495,14 +25495,14 @@
      "label": "代入規則",
      "formula": true,
      "content": [
-      "$\\dfrac{\\vdash \\varphi(P)}{\\vdash \\varphi(\\{x:\\chi(x)\\})}$"
+      "$\\dfrac{\\vdash \\psi(R)}{\\vdash \\psi(\\{x:\\chi(x)\\})}$"
      ]
     },
     {
      "label": "補足",
      "formula": false,
      "content": [
-      "部分項の論理で書く。代入規則の前提 $\\varphi(P)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\\varphi$ を作る式 $\\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。"
+      "部分項の論理で書く。代入規則の前提 $\\psi(R)$ は、述語を対象として扱わない $\\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\\varphi$ を作る式 $\\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。"
      ]
     },
     {
@@ -26393,7 +26393,7 @@
      "label": "選択の規則 $(\\mathsf{ch})$",
      "formula": true,
      "content": [
-      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
+      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x\\land\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
      ]
     },
     {
@@ -26407,7 +26407,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
+      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\\mathrel{\\dot=}$ は外延だけを比べるので、$ux$ と $\\mathbf{ch}\\,u$ が名前であることも書いた。",
       "公理は Probst 2005b pp.29–31、規則は p.148。",
       "値は補題III.3.7（p.148）。後者の値は、この一覧の形の規則について、同論文の §III.3.5 の証明を当てはめて導いた。名前を作る各段で、$\\mathbf{ch}\\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。",
       "同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
@@ -26477,7 +26477,7 @@
      "label": "選択の規則 $(\\mathsf{ch})$",
      "formula": true,
      "content": [
-      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
+      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x\\land\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
      ]
     },
     {
@@ -26491,7 +26491,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
+      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\\mathrel{\\dot=}$ は外延だけを比べるので、$ux$ と $\\mathbf{ch}\\,u$ が名前であることも書いた。",
       "規則は Probst 2005b p.148、階層の定義は pp.140–141、$\\mathbf{hier}$ は補題III.3.1（p.143）。",
       "値は補題III.3.8（p.149）。後者の値は、この一覧の形の規則について、同論文の補題III.3.13 の証明を当てはめて導いた。名前を作る各段で、$\\mathbf{ch}\\,u$ を、前の段までに現れた不動点のうち番号が最小のものと同じ型の名前とし、その後は変えない。",
       "同論文 p.41 によると、扱う全ての理論で、順序数の四つの定義が一致する。"
@@ -26564,7 +26564,7 @@
      "label": "選択の規則 $(\\mathsf{ch})$",
      "formula": true,
      "content": [
-      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land ux\\mathrel{\\dot=}x\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
+      "$\\dfrac{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x)}{\\Gamma,\\ \\exists x\\,(\\Re(x)\\land\\Re(ux)\\land ux\\mathrel{\\dot=}x\\land\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}x)}$"
      ]
     },
     {
@@ -26578,7 +26578,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。",
+      "選択の規則は、Probst 2005b p.148 では、結論が $\\Re(\\mathbf{ch}\\,u)\\land\\mathbf{ch}\\,u\\mathrel{\\dot=}u(\\mathbf{ch}\\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\\mathbf{ch}\\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\\mathrel{\\dot=}$ は外延だけを比べるので、$ux$ と $\\mathbf{ch}\\,u$ が名前であることも書いた。",
       "公理は Probst 2005b p.149、階層の定義は pp.140–141。",
       "値は補題III.3.9（p.149）。",
       "左の理論の値は、本文では他の文献を引いて述べられている。上界の証明を「証明の検証」に書いた。",
@@ -29050,8 +29050,8 @@
      "label": "注",
      "formula": false,
      "content": [
-      "定義は Pohlers 2009 定義13.3.1（pp.341–342）、値は定理13.5.7（p.351）。",
-      "元の論文は Pohlers 2008 で、値は p.166 にある。"
+      "定義は Pohlers 2008 定義3.2（p.162）、値は p.166。",
+      "Pohlers 2009 にも、定義13.3.1（pp.341–342）と定理13.5.7（p.351）がある。"
      ]
     }
    ],
@@ -33910,7 +33910,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "前者は $\\mathsf{ATR}_0+\\Sigma^1_1\\text{-}\\mathsf{DC}$ と、後者は $\\mathsf{ATR}+\\Sigma^1_1\\text{-}\\mathsf{DC}$ と同じ強さである。$\\mathsf{ACA}_0$ 上で、$\\Pi^1_1$ 式の超限帰納法は $\\Sigma^1_1\\text{-}\\mathsf{DC}$ と同値であり、$\\Sigma^1_1$ 式の超限帰納法は $\\mathsf{ATR}_0$ に $\\Sigma^1_1$ 式の数学的帰納法を加えたものと同値である（$\\Pi^1_1\\text{-}\\mathsf{BI}_0$、$\\Sigma^1_1\\text{-}\\mathsf{BI}_0$）。"
+      "前者は $\\mathsf{ATR}_0+\\Sigma^1_1\\text{-}\\mathsf{DC}$ と、後者は $\\mathsf{ATR}+\\Sigma^1_1\\text{-}\\mathsf{DC}$ と、証明できる文が一致する。$\\mathsf{ACA}_0$ 上で、$\\Pi^1_1$ 式の超限帰納法は $\\Sigma^1_1\\text{-}\\mathsf{DC}$ と同値であり、$\\Sigma^1_1$ 式の超限帰納法は $\\mathsf{ATR}_0$ に $\\Sigma^1_1$ 式の数学的帰納法を加えたものと同値である。この帰納法は、$\\Pi^1_1$ 式の超限帰納法からも出る（$\\Pi^1_1\\text{-}\\mathsf{BI}_0$、$\\Sigma^1_1\\text{-}\\mathsf{BI}_0$）。"
      ]
     }
    ],
@@ -34468,7 +34468,7 @@
      "label": "注",
      "formula": false,
      "content": [
-      "Arai 2020a 演習6.5（p.285、解答 p.307）。$\\mathsf{ID}_1$ と同じ強さである。"
+      "Arai 2020a 演習6.5（p.285、解答 p.307）。$\\mathsf{ACA}_0+(\\Pi^1_1\\text{-}\\mathsf{CA})^{-}$ の $\\Pi^1_2$ 文についての保存拡大である。"
      ]
     }
    ],

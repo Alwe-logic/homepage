@@ -1669,9 +1669,9 @@ $\Pi^0_1$ 式の定める、単調とは限らない作用素の帰納的定義�
 \item[不動点] $\mathrm{FXP}_\varphi(X):\!\iff\mathrm{PRWO}(X)\land\forall x,y\,\big(x\preceq_Xy\leftrightarrow x\prec_Xy\lor \varphi(\{z\mid z\prec_Xy\},x)\big)$
 \item[不動点の公理] $\exists X\,\mathrm{FXP}_\varphi(X)\quad(\varphi(X,x)\in\Pi^0_1,\ \text{集合変数は }X\text{ だけ})$
 \item[補足] $\varphi$ は $X$ について正でなくてもよい。$X$ は二つの関係 $\preceq_X$ と $\prec_X$ の組を表し、段階の順序に当たる。$x\preceq_Xx$ となるのは、$x$ が帰納的定義の閉包に入るときだけである。閉包に入らない $y$ については、閉包の全ての元 $x$ で $x\prec_Xy$ となるが、$y\preceq_Xy$ は成り立たない。
-\item[注] 定義は Pohlers 2009 定義13.3.1（pp.341–342）、値は定理13.5.7（p.351）。
+\item[注] 定義は Pohlers 2008 定義3.2（p.162）、値は p.166。
 
-元の論文は Pohlers 2008 で、値は p.166 にある。
+Pohlers 2009 にも、定義13.3.1（pp.341–342）と定理13.5.7（p.351）がある。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
 出典: \cite{Pohlers2009,Pohlers2008}
@@ -2150,7 +2150,7 @@ $\mathsf{ACA}_0^{+}$ に $\Sigma^1_1$ 選択公理を加えた理論である。
 \item[補足] $\prec$ は、集合が表す任意の順序である。
 \item[文献での書き方] $\Pi^1_1\text{-}\mathsf{BI}_0+\Sigma^1_1\text{-}\mathsf{BI}_0$ は $\Pi^1_1\text{-}\mathsf{TI}_0+\Sigma^1_1\text{-}\mathsf{TI}_0$、$\Pi^1_1\text{-}\mathsf{BI}+\Sigma^1_1\text{-}\mathsf{BI}$ は $\Pi^1_1\text{-}\mathsf{TI}+\Sigma^1_1\text{-}\mathsf{TI}$ と書かれている。
 \item[参照箇所] Jäger–Strahm 2000 系16、定理17（p.13）
-\item[注] 前者は $\mathsf{ATR}_0+\Sigma^1_1\text{-}\mathsf{DC}$ と、後者は $\mathsf{ATR}+\Sigma^1_1\text{-}\mathsf{DC}$ と同じ強さである。$\mathsf{ACA}_0$ 上で、$\Pi^1_1$ 式の超限帰納法は $\Sigma^1_1\text{-}\mathsf{DC}$ と同値であり、$\Sigma^1_1$ 式の超限帰納法は $\mathsf{ATR}_0$ に $\Sigma^1_1$ 式の数学的帰納法を加えたものと同値である（\hyperref[def:B79]{$\Pi^1_1\text{-}\mathsf{BI}_0$}、\hyperref[def:B80]{$\Sigma^1_1\text{-}\mathsf{BI}_0$}）。
+\item[注] 前者は $\mathsf{ATR}_0+\Sigma^1_1\text{-}\mathsf{DC}$ と、後者は $\mathsf{ATR}+\Sigma^1_1\text{-}\mathsf{DC}$ と、証明できる文が一致する。$\mathsf{ACA}_0$ 上で、$\Pi^1_1$ 式の超限帰納法は $\Sigma^1_1\text{-}\mathsf{DC}$ と同値であり、$\Sigma^1_1$ 式の超限帰納法は $\mathsf{ATR}_0$ に $\Sigma^1_1$ 式の数学的帰納法を加えたものと同値である。この帰納法は、$\Pi^1_1$ 式の超限帰納法からも出る（\hyperref[def:B79]{$\Pi^1_1\text{-}\mathsf{BI}_0$}、\hyperref[def:B80]{$\Sigma^1_1\text{-}\mathsf{BI}_0$}）。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
 出典: \cite{JagerStrahm2000,Simpson1982b}
@@ -2197,7 +2197,7 @@ $\omega$ モデルへの $\Pi^1_2$ 反映を、有限回ずつ重ねた理論を
 \item[基礎] \hyperref[def:B03]{$\mathsf{ACA}_0$}
 \item[$\Sigma^1_1$ 選択] $\forall n\,\exists X\,\varphi(n,X)\to\exists Y\,\forall n\,\varphi(n,Y_n)\quad(\varphi\in\Sigma^1_1)$
 \item[パラメータのない $\Pi^1_1$ 内包] $\exists Y\,\forall n\,(n\in Y\leftrightarrow \varphi(n))\quad(\varphi\in\Pi^1_1,\ \mathrm{FV}_{\rm set}(\varphi)=\varnothing)$
-\item[注] Arai 2020a 演習6.5（p.285、解答 p.307）。$\mathsf{ID}_1$ と同じ強さである。
+\item[注] Arai 2020a 演習6.5（p.285、解答 p.307）。$\mathsf{ACA}_0+(\Pi^1_1\text{-}\mathsf{CA})^{-}$ の $\Pi^1_2$ 文についての保存拡大である。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
 出典: \cite{Arai2020a}
@@ -5010,7 +5010,7 @@ $\mathcal U(\mathsf{FA})$ の基になる $\mathsf{FA}$ に、バー帰納法を
 \item[規則の代入] $\dfrac{\Sigma_1,\ldots,\Sigma_n\Rightarrow\Sigma}{\Sigma_1[\vec \varphi/\vec P],\ldots,\Sigma_n[\vec \varphi/\vec P]\Rightarrow\Sigma[\vec \varphi/\vec P]}$
 \item[無限下降列がないこと] $\dfrac{u\in N\to\mathsf fu\in N\qquad u\in N,\mathsf fu\ne0\to\mathsf f(u^\prime)\prec\mathsf fu\qquad u\in N,\mathsf fu=0\to\mathsf f(u^\prime)=0}{\exists x\in N\,(\mathsf fx=0)}$
 \item[バー規則（入れ子が一段の形）] $\dfrac{\text{上の規則が導ける}\qquad x\in N\to\vec s\in N\qquad x\in N,\bigwedge_i(s_i\prec x\supset P(s_i))\to P(x)}{x\in N\to P(x)}$
-\item[補足] 論理結合子は $\land,\lor,\exists$ だけで、シークエントで書く。$\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\mathcal U_0$ の言語の式だけで書かれたものに限る。述語についての公理は \hyperref[def:I28]{$\mathcal U_1(\mathsf{NFA})$} のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\mathsf f$ は、公理を置かない新しい定数である。$\prec$ は、値が $0$ か $1$ であると $\mathcal U_0(\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\mathcal U_0(\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。
+\item[補足] 論理結合子は $\land,\lor,\exists$ だけで、シークエントで書く。$\Sigma_i$ はシークエントを表す。導ける規則の述語に式を代入したものも、新しい規則として使える。ただし、代入する前の規則は、述語を対象として扱わない $\mathcal U_0$ の言語の式だけで書かれたものに限る。前提が一つもない規則、つまりシークエントそのものにも代入できる。代入する式には、拡大した言語の式を使ってよい。述語についての公理は \hyperref[def:I28]{$\mathcal U_1(\mathsf{NFA})$} のものをシークエントで書き直し、否定と全称量化の代わりに選言と存在量化を使う。前提の「上の規則」は、一つ前に書いた無限下降列がないことの規則である。$\mathsf f$ は、公理を置かない新しい定数である。$\prec$ は、値が $0$ か $1$ であると $\mathcal U_0(\mathsf{FA})$ で証明できる閉項で表され、$0$ を最小の元とする線形順序であることも $\mathcal U_0(\mathsf{FA})$ で証明できるものに限る。出典のバー規則は、入れ子の段数とパラメータの数を任意とする形で書かれている。
 \item[参照箇所] Feferman–Strahm 2010 pp.23–24、28–30、定理21（p.35）
 \item[注] $\mathcal U_0$、$\mathcal U_1$ の版も同等である。出典に順序数は書かれていない。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-44]{一階論理と部分項の論理}
@@ -5023,16 +5023,16 @@ $\mathsf{ID}_1$ から、認めるべき演算と述語を取り出した理論�
 \begin{description}
 \item[言語] $\mathcal L(\mathcal U(\mathsf{ID}_1))$
 \item[基礎] $\mathrm{CL}_{\downarrow}$
-\item[算術（$N$ に制限）] $x^\prime\ne0,\quad\mathrm{Pd}(x^\prime)=x,\quad P(0)\land\forall x\,(P(x)\to P(x^\prime))\to\forall x\,P(x)$
+\item[算術（$N$ に制限）] $x^\prime\ne0,\quad\mathrm{Pd}(x^\prime)=x,\quad R(0)\land\forall x\,(R(x)\to R(x^\prime))\to\forall x\,R(x)$
 \item[最小不動点（$N$ に制限）] $\forall a\,(\varphi(P_\varphi,a)\to P_\varphi(a)),\qquad\forall a\,(\varphi(R,a)\to R(a))\to\forall a\,(P_\varphi(a)\to R(a))$
 \item[組合せ子] $\mathbf kab=a,\quad\mathbf sab\downarrow\land\mathbf sabc\simeq ac(bc),\quad\mathbf p_0(a,b)=a\land\mathbf p_1(a,b)=b,\quad\mathbf dab\,\mathsf{tt}=a\land\mathbf dab\,\mathsf{ff}=b$
 \item[数の等号] $\forall x,y\in N\,\big[(\mathbf exy=\mathsf{tt}\lor\mathbf exy=\mathsf{ff})\land(\mathbf exy=\mathsf{tt}\leftrightarrow x=y)\big]$
-\item[基本の述語] $\Pi(\mathbf{nat})\land\forall x\,(x\in\mathbf{nat}\leftrightarrow N(x)),\quad\Pi(\mathbf{eq})\land\forall x\,(x\in\mathbf{eq}\leftrightarrow\exists y\,(x=(y,y))),\quad\Pi(\mathbf{pr}_P)\land\forall x\,(x\in\mathbf{pr}_P\leftrightarrow P(x))$
+\item[基本の述語] $\Pi(\mathbf{nat})\land\forall x\,(x\in\mathbf{nat}\leftrightarrow N(x)),\quad\Pi(\mathbf{eq})\land\forall x\,(x\in\mathbf{eq}\leftrightarrow\exists y\,(x=(y,y))),\quad\Pi(\mathbf{pr}_R)\land\forall x\,(x\in\mathbf{pr}_R\leftrightarrow R(x))$
 \item[述語の演算] $\begin{aligned}&\Pi(a)\to\Pi(\mathbf{inv}(a,f))\land\forall x\,(x\in\mathbf{inv}(a,f)\leftrightarrow fx\in a)\\&\Pi(a)\to\Pi(\mathbf{neg}(a))\land\forall x\,(x\in\mathbf{neg}(a)\leftrightarrow x\notin a)\\&\Pi(a)\land\Pi(b)\to\Pi(\mathbf{conj}(a,b))\land\forall x\,(x\in\mathbf{conj}(a,b)\leftrightarrow x\in a\land x\in b)\\&\Pi(a)\to\Pi(\mathbf{un}(a))\land\forall x\,(x\in\mathbf{un}(a)\leftrightarrow\forall y\in N\,((x,y)\in a))\end{aligned}$
 \item[帰納的集合の符号] $\Pi(\mathbf i_\varphi)\land\forall x\,(x\in\mathbf i_\varphi\leftrightarrow P_\varphi(x))$
 \item[直和] $\Pi(a)\land\forall y\in a\,\Pi(fy)\to\Pi(\mathbf{join}(f,a))\land\forall x\,(x\in\mathbf{join}(f,a)\leftrightarrow\exists y,z\,(x=(y,z)\land y\in a\land z\in fy))$
-\item[代入規則] $\dfrac{\vdash \varphi(P)}{\vdash \varphi(\{x:\chi(x)\})}$
-\item[補足] 部分項の論理で書く。代入規則の前提 $\varphi(P)$ は、述語を対象として扱わない $\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\varphi$ を作る式 $\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。
+\item[代入規則] $\dfrac{\vdash \psi(R)}{\vdash \psi(\{x:\chi(x)\})}$
+\item[補足] 部分項の論理で書く。代入規則の前提 $\psi(R)$ は、述語を対象として扱わない $\mathcal U_0$ の言語の式に限る。$R$ は特定の意味を持たない述語である。$P_\varphi$ を作る式 $\varphi(P,a)$ は、$P$ が正にだけ現れる一階算術の式で、$R$ を含まない。
 \item[参照箇所] Buchholtz 他 2016 §4
 \item[注] 値は系30（p.26）。
 
@@ -5133,9 +5133,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 \item[型の演算] $\begin{aligned}&\Re(a)\to\Re(\mathbf{co}(a))\land\forall x\,(x\mathrel{\dot\in}\mathbf{co}(a)\leftrightarrow\neg(x\mathrel{\dot\in}a))\\&\Re(a)\land\Re(b)\to\Re(\mathbf{int}(a,b))\land\forall x\,(x\mathrel{\dot\in}\mathbf{int}(a,b)\leftrightarrow x\mathrel{\dot\in}a\land x\mathrel{\dot\in}b)\\&\Re(a)\to\Re(\mathbf{dom}(a))\land\forall x\,(x\mathrel{\dot\in}\mathbf{dom}(a)\leftrightarrow\exists y\,((x,y)\mathrel{\dot\in}a))\\&\Re(a)\to\Re(\mathbf{inv}(a,f))\land\forall x\,(x\mathrel{\dot\in}\mathbf{inv}(a,f)\leftrightarrow fx\mathrel{\dot\in}a)\end{aligned}$
 \item[直和] $\Re(a)\land\forall x\mathrel{\dot\in}a\,\Re(fx)\to\Re(\mathbf j(a,f))\land\forall x\,\big(x\mathrel{\dot\in}\mathbf j(a,f)\leftrightarrow\exists y,z\,(x=(y,z)\land y\mathrel{\dot\in}a\land z\mathrel{\dot\in}fy)\big)$
 \item[型の帰納法] $0\in X\land\forall x\in N\,(x\in X\to x^\prime\in X)\to\forall x\in N\,(x\in X)$
-\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
+\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x\land\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
 \item[補足] 名前の関係は、この一覧では $\Re(\text{名前},\text{型})$ の順に書く。選択の規則は、後者だけに加える。$\Gamma$ は式の有限集合で、選言として読む。$U,V$ は自然数についての自由な述語である。
-\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。
+\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\mathrel{\dot=}$ は外延だけを比べるので、$ux$ と $\mathbf{ch}\,u$ が名前であることも書いた。
 
 公理は Probst 2005b pp.29–31、規則は p.148。
 
@@ -5156,9 +5156,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 \item[階層を作る項] $\mathbf{hier}(u,b)\simeq\lambda z.\,u\big(\mathbf j(\{c:(c,z)\mathrel{\dot\in}b\},\mathbf{hier}(u,b))\big)$
 \item[略記（演算）] $(u:\Re\to\Re):\!\iff\forall x\,(\Re(x)\to\Re(ux))$
 \item[自然数に沿う反復の規則 $(\mathsf{it}_N)$] $\dfrac{\Gamma,\ (u:\Re\to\Re)}{\Gamma,\ \mathrm{Hier}^u(\mathbf{hier}(u,\mathbf{nat}_<),\mathbf{nat}_<)}$
-\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
+\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x\land\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
 \item[補足] $\mathrm{Lin}_0(\prec)$ は、$\prec$ が最小の元を持つ線形順序であることを表す。$\{c:c\prec a\}$ などの集まりは、その型の名前を表す略記である。$\mathbf{hier}$ は新しい定数ではなく、再帰定理で作る閉項である。$\mathbf{nat}_<$ は、型 $\{(m,n):m<n\}$ の名前である。選択の規則は、後者だけに加える。$\Gamma$ は式の有限集合で、選言として読む。
-\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。
+\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\mathrel{\dot=}$ は外延だけを比べるので、$ux$ と $\mathbf{ch}\,u$ が名前であることも書いた。
 
 規則は Probst 2005b p.148、階層の定義は pp.140–141、$\mathbf{hier}$ は補題III.3.1（p.143）。
 
@@ -5179,9 +5179,9 @@ $\mathsf{UTN}$ に、どの型についても、その名前を少なくとも�
 \item[階層を作る項] $\mathbf{hier}(u,b)\simeq\lambda z.\,u\big(\mathbf j(\{c:(c,z)\mathrel{\dot\in}b\},\mathbf{hier}(u,b))\big)$
 \item[略記（演算）] $(u:\Re\to\Re):\!\iff\forall x\,(\Re(x)\to\Re(ux))$
 \item[整列に沿う反復 $(\mathsf{it})$] $(u:\Re\to\Re)\land\mathrm{Wo}(b)\land\exists x\,(x\in\mathrm{Field}(b))\to\mathrm{Hier}^u(\mathbf{hier}(u,b),b)$
-\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land ux\mathrel{\dot=}x\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
+\item[選択の規則 $(\mathsf{ch})$] $\dfrac{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x)}{\Gamma,\ \exists x\,(\Re(x)\land\Re(ux)\land ux\mathrel{\dot=}x\land\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}x)}$
 \item[補足] $\mathrm{Lin}_0(\prec)$ は、$\prec$ が最小の元を持つ線形順序であることを表す。$\{c:c\prec a\}$ などの集まりは、その型の名前を表す略記である。$\mathbf{hier}$ は新しい定数ではなく、再帰定理で作る閉項である。$\mathrm{Wo}(b)$ は、$b$ が整列順序の名前であることを表す。$\mathrm{Lin}_0$ が最小の元を求めるので、$b$ は空でない順序に限る。選択の規則は、後者だけに加える。$\Gamma$ は式の有限集合で、選言として読む。
-\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。
+\item[注] 選択の規則は、Probst 2005b p.148 では、結論が $\Re(\mathbf{ch}\,u)\land\mathbf{ch}\,u\mathrel{\dot=}u(\mathbf{ch}\,u)$ と書かれている。この一覧では、同じ外延の名前でも $u$ の値の外延が変わる場合を考えて、$\mathbf{ch}\,u$ が、ある不動点と同じ外延を持つ、という形で書いた。$\mathrel{\dot=}$ は外延だけを比べるので、$ux$ と $\mathbf{ch}\,u$ が名前であることも書いた。
 
 公理は Probst 2005b p.149、階層の定義は pp.140–141。
 
