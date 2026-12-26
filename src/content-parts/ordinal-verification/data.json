@@ -116,14 +116,54 @@
      "author": "Lev Gordeev",
      "title": "Strong WQO Tree Theorems（Well-Quasi Orders in Computation, Logic, Language and Reasoning、2020）",
      "url": "https://doi.org/10.1007/978-3-030-30229-0_4",
-     "place": "補題21（pp.121–122）",
+     "place": "定理20 の証明（p.120）、補題21（pp.121–122）",
      "text": [
-      "後続の段で使う評価 $\\omega^{\\omega^{\\delta}+\\omega}+3<\\omega^{\\omega^{\\delta+1}}$ は、$\\delta=0$ のとき $\\omega^{\\omega}+3<\\omega^{\\omega}$ となり、成り立たない。",
-      "極限の段では、積の最後の因子に $\\{\\tau\\}_\\sigma(i+2)$ が現れるのに、続く上界には $\\{\\tau\\}_\\sigma(i+1)$ が使われていて、添字が合わない。"
+      "定理20 の証明の極限の段は、$g_3(m)\\le_{\\mathrm C}g_3(n)$ から $g_2(m)\\le_{\\mathrm C}g_2(n)$ を導く。書かれている理由は、$g_3(m)$ に現れる $\\tau$ 未満のラベルだけを扱っている。$\\tau$ 以上のラベルがあると、この含意は一般には成り立たない。例を下に示す。",
+      "補題21 の後続の段で使う評価 $\\omega^{\\omega^{\\delta}+\\omega}+3<\\omega^{\\omega^{\\delta+1}}$ は、$\\delta=0$ のとき $\\omega^{\\omega}+3<\\omega^{\\omega}$ となり、成り立たない。作用素を一回使うだけなので、$\\omega^{\\omega^{\\delta}}+4$ で足りる。",
+      "補題21 の極限の段では、積の最後の因子に $\\{\\tau\\}_\\sigma(i+2)$ が現れるのに、続く上界には $\\{\\tau\\}_\\sigma(i+1)$ が使われていて、添字が合わない。"
      ],
-     "effect": "印刷された評価についての指摘である。評価を改めれば補題が成り立つかどうかは、確かめていない。",
+     "effect": "定理20 については、証明の一つの段についての指摘である。定理が成り立たないという意味ではない。この段を補う方法は見つけていない。補題21 は、評価を改めれば成り立つと見る。ただし、使われている列が定まることは、定理20 による。",
      "version": "刊行版",
-     "refs": []
+     "refs": [],
+     "proof": {
+      "label": "含意が成り立たない例",
+      "text": [
+       "$\\sigma=0$、$\\tau=\\omega$、$\\nu=\\omega+1$ とする。$g_2(m)$ を、根 $r$ と葉 $a$ を、ラベル $\\omega$ の一本の辺でつないだ木とする。印はなく、$g_3(m)=g_2(m)$ である。",
+       "$g_2(n)$ を、根 $r^{\\prime}$、節 $y$、葉 $a^{\\prime}$ がこの順に並ぶ木とする。$y$ に入る辺のラベルは $5$、$a^{\\prime}$ に入る辺のラベルは $\\omega$ で、$y$ に印がある。$g_3(n)$ は、$y$ の印を外したもので、ラベルは変わらない。",
+       "$r\\mapsto y$、$a\\mapsto a^{\\prime}$ は、定義6（p.111）の三つの条件を満たし、$g_3(m)\\le_{\\mathrm C}g_3(n)$ となる。",
+       "$g_2(m)\\le_{\\mathrm C}g_2(n)$ は成り立たない。$r\\mapsto r^{\\prime}$ なら条件2から、$r\\mapsto y$ なら $y$ の印と条件3から、$\\omega\\le5$ が必要になる。",
+       "この二つの木が、証明で作られる列に実際に現れることまでは示していない。"
+      ]
+     }
+    },
+    {
+     "id": "cook-rathjen-2016-axiom",
+     "author": "Jacob Cook & Michael Rathjen",
+     "title": "Ordinal analysis of intuitionistic power and exponentiation Kripke Platek set theory（2016）",
+     "url": "https://arxiv.org/abs/1603.03358v1",
+     "place": "定義4.3 の公理 (E11)（p.55）、定理4.25（pp.83–84）",
+     "text": [
+      "公理 (E11) は、$t\\in\\mathbb E_\\beta$、$\\bar p\\in\\mathbb E_{\\bar\\alpha}$ のとき、$[x\\in t\\mid F(x,\\bar p)]$ が $\\gamma\\ge\\max(\\beta,\\bar\\alpha)$ の段 $\\mathbb E_\\gamma$ に入るとする。これは一般には成り立たない。例を下に示す。定理4.25 の証明は、この公理を明らかに健全なものとして扱っている。",
+      "$F$ が指数の量化子を含むときは、段を一つ上げるだけでは足りない。条件を $\\gamma\\ge\\max(\\beta,\\bar\\alpha)+\\omega$ とし、p.83 の $m$ の定義の $+1$ を $+\\omega$ に改めればよい。"
+     ],
+     "proof": {
+      "label": "公理が成り立たない例と、直し方",
+      "text": [
+       "$E_\\omega$ は遺伝的有限集合の全体で、$E_{\\omega+1}$ と $E_{\\omega+2}$ は可算である。$E_\\omega$ と $2$ は $E_{\\omega+1}$ に入るので、$E_{\\omega+3}$ には全ての $f\\colon E_\\omega\\to2$ が入る。",
+       "$E_{\\omega+3}$ の元のうち関数でないものは、$E_{\\omega+2}$ の上で定義できる集合なので、可算個しかない。$\\varnothing\\in A\\subseteq E_\\omega$ となる $A$ は関数ではなく、非可算個ある。そこで、$E_{\\omega+3}$ に入らないものを一つ取る。",
+       "$f$ を $A$ の特性関数とする。$\\beta=\\omega+1$、$\\bar\\alpha=\\gamma=\\omega+3$ とすると、(E11) の前提 $E_\\omega\\in E_{\\omega+1}$ と $f\\in E_{\\omega+3}$ は真である。ところが、$\\{x\\in E_\\omega\\mid(x,1)\\in f\\}=A$ は $E_{\\omega+3}$ に入らない。",
+       "改めた条件で足りることは、次のように分かる。$\\mu=\\max(\\beta,\\bar\\alpha)$ とし、$F$ の指数の量化子の入れ子の深さを $k$ とする。$E_\\mu$ の元の間の関数は全て $E_{\\mu+2}$ に入るので、$F$ の量化子が動く範囲は $E_{\\mu+2k}$ に収まる。よって、分出で得る集合は $E_{\\mu+2k}$ の上で定義でき、$E_{\\mu+2k+1}$ に入る。",
+       "(E11) を直接使うのは、補題4.19 と補題4.23 だけである。導出の高さは、それぞれ $\\alpha+\\omega+7$ と $\\delta+\\omega+4$ になる。どちらも $\\Omega$ より小さく、定理4.24 の上界に収まる。"
+      ]
+     },
+     "effect": "条件を改めれば、定理4.27 の $\\psi_\\Omega(\\varepsilon_{\\Omega+1})$ は変わらない。直し方はこのノートによるもので、著者の訂正ではない。同じ $m$ の定義は Rathjen 2023 の定理4.1(ii) の証明にも使われていて、同じ直しが要る。その証明のうち、導出の形式化などの、原典で概略だけが述べられている部分は、確かめていない。",
+     "version": "公開稿 arXiv:1603.03358v1。頁もこの稿による。刊行版は確かめていない",
+     "refs": [
+      {
+       "label": "Rathjen, Ordinal analysis and the set existence property for intuitionistic set theories（Phil. Trans. R. Soc. A 381、2023）",
+       "url": "https://doi.org/10.1098/rsta.2022.0019"
+      }
+     ]
     },
     {
      "id": "aguilera-2025-theorem-147",
