@@ -43,13 +43,22 @@
         "$\\mathsf{SF}+\\mathsf{Inf}+\\mathsf{Reg}+\\Delta_0\\text{-}\\mathsf{Coll}$ の正則性の前件を直し、$\\mathsf{Basic}$ に外延性を加えたときの説明を直した",
         "$\\mathsf{ATR}_0$、$\\mathsf{WKL}_0$、$\\widehat{\\mathsf{ID}}_\\omega$ など34件で、上界と下界の根拠の文献や箇所を直し、空欄を埋めた",
         "$\\mathsf{KPM}$ の値の尺度を、出典の定義に合わせて書いた",
-        "$\\mathsf{KPm}_0$ などの9か所から、式の対応を確認しているという記述を外した"
+        "$\\mathsf{KPm}_0$ などの9か所から、式の対応を確認しているという記述を外した",
+        "「証明できない最小の順序型」と「証明できる順序型の上限」が一致する理由と、二階算術や集合論の理論での測り方の説明を補った",
+        "$\\operatorname{Aut}(\\Pi^1_1)$、$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BR}$、$\\Sigma^1_2\\text{-}\\mathsf{DCR}$ の規則を、出典のとおりに書いた。値は変わらない",
+        "$\\Sigma^1_1\\text{-}\\mathsf{DC}_0$、$\\Sigma^1_2\\text{-}\\mathsf{DC}_0$、$\\Sigma^1_1\\text{-}\\mathsf{RDC}_0$ が保存拡大になる相手を、帰納法を集合に限った理論に直した。値は変わらない",
+        "$\\Pi^1_1\\text{-}\\mathsf{BI}_0$ と同値な $\\omega$ モデル反映を、$\\Sigma^1_3$ 式についてのものに直した",
+        "$\\mathsf{Ind}(\\Sigma^0_n)$ と $\\mathsf{Ind}(r)$、$\\mathsf{KPu}^0+(\\mathcal U_n)$、$\\mathsf{VT}+(\\mu)+(\\mathsf{QF}\\text{-}\\mathsf{AC})_{0,1}$、$\\mathsf{RCA}_0^{\\mathrm{int}}$ で省いていた公理を、式で書いた",
+        "Kreuzer 2015 の測度の公理、$\\mathsf{SRT}_\\alpha$ の真理の公理、$\\mathsf{VF}_\\alpha$ の公理に、出典の条件を書いた",
+        "$\\mathsf T^S$、$\\mathsf{IKP}$、$\\mathsf{KP}\\omega^0$、$\\mathsf{KP}^0_n$、$\\mathsf{PRS}\\omega+(\\beta)$ など、集合論の理論の公理の細部を直した",
+        "${}^{*}\\mathsf{RCA}_0$ の公理と、size-change termination の二つの条件を式で書いた",
+        "$\\mathsf{KF}_\\alpha$、$\\mathsf{VF}_\\alpha$ などの尺度を、出典の定義に合わせて書いた"
       ],
       "pages": [
         "一覧と関連ページの英語版を加えた",
         "証明の検証に、Rüede 2000 と Probst 2005 の項目を加えた"
       ],
-      "pulls": [45, 46, 47, 48, 49, 50, 51, 52]
+      "pulls": [45, 46, 47, 48, 49, 50, 51, 52, 53]
     },
     {
       "date": "2026-12-25", "count": 371,
@@ -70,6 +79,7 @@
     { "date": "2026-12-22", "count": 159, "pages": ["一覧を公開した"], "pulls": [1] }
   ],
   "versions": [
+    ["2026-12-26T13:27+09:00", "6ebf505c0481b7e976f032a44d249dc592d0b377", "上界と下界の根拠の文献を補い、公理の条件を直した版"],
     ["2026-12-26T12:50+09:00", "9325a21d8de215f03e5fb35ac40edf318954eeba", "選択の規則に名前の条件を書き、注と記号を直した版"],
     ["2026-12-26T12:36+09:00", "18955a5d70a4810d0b753327265c39811af842f6", "選択の規則を含む理論を別の行に分け、公理の条件を直した版"],
     ["2026-12-26T08:50+09:00", "5de2c3b77e7e6aeadc67715880028899ae6541f2", "英語版を加えた版"],
