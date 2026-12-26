@@ -789,11 +789,19 @@
    "wo": "same",
    "upper": {
     "status": "derived",
-    "source": "SimpsonSmith1986"
+    "source": "Simpson2009",
+    "locator": "系IX.2.6",
+    "via": [
+     "r-B01-1"
+    ]
    },
    "lower": {
     "status": "derived",
-    "source": "SimpsonSmith1986"
+    "source": "Simpson2009",
+    "locator": "系IX.2.6",
+    "via": [
+     "r-B01-1"
+    ]
    },
    "definitions": [
     "B02"
@@ -919,6 +927,7 @@
    "upper": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系5.8、系6.7",
     "via": [
      "r-B01-1",
      "r-B02-1"
@@ -927,6 +936,7 @@
    "lower": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系5.8、系6.7",
     "via": [
      "r-B01-1",
      "r-B02-1"
@@ -1080,6 +1090,22 @@
    "basis": "稿",
    "field": "二階算術",
    "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "BuriolaWeiermann2025a",
+    "locator": "定理4.1、命題4.1",
+    "via": [
+     "r-B53-3"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "BuriolaWeiermann2025a",
+    "locator": "定理4.1、命題4.1",
+    "via": [
+     "r-B53-3"
+    ]
+   },
    "definitions": [
     "K03"
    ],
@@ -1135,6 +1161,22 @@
    "basis": "稿",
    "field": "二階算術",
    "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "BuriolaWeiermann2025a",
+    "locator": "定理4.1",
+    "via": [
+     "r-B53-3"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "BuriolaWeiermann2025a",
+    "locator": "定理4.1",
+    "via": [
+     "r-B53-3"
+    ]
+   },
    "definitions": [
     "K03"
    ],
@@ -1218,7 +1260,7 @@
    "upper": {
     "status": "derived",
     "source": "BuriolaWeiermann2025a",
-    "locator": "命題4.1",
+    "locator": "定理4.1",
     "via": [
      "r-B53-3"
     ]
@@ -1226,7 +1268,7 @@
    "lower": {
     "status": "derived",
     "source": "BuriolaWeiermann2025a",
-    "locator": "命題4.1",
+    "locator": "定理4.1",
     "via": [
      "r-B53-3"
     ]
@@ -1530,6 +1572,7 @@
    "upper": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系7.11",
     "via": [
      "r-B03-1"
     ]
@@ -1537,6 +1580,7 @@
    "lower": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系7.11",
     "via": [
      "r-B03-1"
     ]
@@ -1564,7 +1608,7 @@
    "upper": {
     "status": "derived",
     "source": "Strahm1996",
-    "locator": "§4.4.1",
+    "locator": "定理86(1)",
     "via": [
      "r-A04-1"
     ]
@@ -1572,7 +1616,7 @@
    "lower": {
     "status": "derived",
     "source": "Strahm1996",
-    "locator": "§4.4.1",
+    "locator": "定理86(1)",
     "via": [
      "r-A04-1"
     ]
@@ -1768,6 +1812,7 @@
    "upper": {
     "status": "derived",
     "source": "Feferman1985",
+    "locator": "主定理、系(i)（p.99）",
     "via": [
      "r-A18-1"
     ]
@@ -1775,6 +1820,7 @@
    "lower": {
     "status": "derived",
     "source": "Feferman1985",
+    "locator": "主定理、系(i)（p.99）",
     "via": [
      "r-A18-1"
     ]
@@ -1981,6 +2027,16 @@
    "basis": "定理",
    "field": "明示数学",
    "wo": "same",
+   "upper": {
+    "status": "stated",
+    "source": "Probst2005b",
+    "locator": "補題III.3.7"
+   },
+   "lower": {
+    "status": "stated",
+    "source": "Probst2005b",
+    "locator": "補題III.3.7"
+   },
    "definitions": [
     "I42"
    ],
@@ -2122,10 +2178,18 @@
    "field": "二階算術",
    "wo": "same",
    "upper": {
-    "status": "derived"
+    "status": "derived",
+    "locator": "Σ¹₁-AC₀ に含まれること",
+    "via": [
+     "r-B05-1"
+    ]
    },
    "lower": {
-    "status": "derived"
+    "status": "derived",
+    "locator": "ACA₀ を含むこと",
+    "via": [
+     "r-B03-1"
+    ]
    },
    "definitions": [
     "B04"
@@ -2147,10 +2211,19 @@
    "field": "二階算術",
    "wo": "same",
    "upper": {
-    "status": "derived"
+    "status": "derived",
+    "source": "Simpson2009",
+    "locator": "定理IX.4.4",
+    "via": [
+     "r-B03-1"
+    ]
    },
    "lower": {
-    "status": "derived"
+    "status": "derived",
+    "locator": "ACA₀ を含むこと",
+    "via": [
+     "r-B03-1"
+    ]
    },
    "definitions": [
     "B05"
@@ -2422,6 +2495,7 @@
    "upper": {
     "status": "derived",
     "source": "Pelupessy2018",
+    "locator": "定理15",
     "via": [
      "r-B53-3"
     ]
@@ -2429,6 +2503,7 @@
    "lower": {
     "status": "derived",
     "source": "Pelupessy2018",
+    "locator": "定理15",
     "via": [
      "r-B53-3"
     ]
@@ -2455,13 +2530,13 @@
    "wo": "same",
    "upper": {
     "status": "proof",
-    "source": "AfshariRathjen2012",
-    "locator": "定理10、定理21"
+    "source": "Sato2019",
+    "locator": "系9.4(1)"
    },
    "lower": {
     "status": "proof",
-    "source": "AfshariRathjen2012",
-    "locator": "定理20"
+    "source": "Sato2019",
+    "locator": "系9.4(1)"
    },
    "definitions": [
     "B06"
@@ -3177,7 +3252,8 @@
    },
    "lower": {
     "status": "sketch",
-    "source": "Ranzi2015"
+    "source": "Ranzi2015",
+    "locator": "§10.1"
    },
    "definitions": [
     "C43"
@@ -3417,6 +3493,16 @@
    "basis": "定理",
    "field": "明示数学",
    "wo": "same",
+   "upper": {
+    "status": "stated",
+    "source": "Probst2005b",
+    "locator": "補題III.3.8"
+   },
+   "lower": {
+    "status": "stated",
+    "source": "Probst2005b",
+    "locator": "補題III.3.8"
+   },
    "definitions": [
     "I43"
    ],
@@ -3559,7 +3645,7 @@
    "upper": {
     "status": "derived",
     "source": "Probst2006",
-    "locator": "定理5",
+    "locator": "定理10",
     "via": [
      "r-B09-1"
     ]
@@ -3714,6 +3800,7 @@
    "upper": {
     "status": "derived",
     "source": "Feferman1985",
+    "locator": "主定理、系(ii)（p.99）",
     "via": [
      "r-B10-1"
     ]
@@ -3721,6 +3808,7 @@
    "lower": {
     "status": "derived",
     "source": "Feferman1985",
+    "locator": "主定理、系(ii)（p.99）",
     "via": [
      "r-B10-1"
     ]
@@ -3956,6 +4044,7 @@
    "upper": {
     "status": "derived",
     "source": "Strahm1996",
+    "locator": "定理86(3)",
     "via": [
      "r-C01-1"
     ]
@@ -3963,6 +4052,7 @@
    "lower": {
     "status": "derived",
     "source": "Strahm1996",
+    "locator": "定理86(3)",
     "via": [
      "r-C01-1"
     ]
@@ -4203,7 +4293,7 @@
    "upper": {
     "status": "proof",
     "source": "Strahm2000b",
-    "locator": "系15"
+    "locator": "定理14(2)"
    },
    "lower": {
     "status": "stated",
@@ -4313,8 +4403,8 @@
    "wo": "same",
    "upper": {
     "status": "proof",
-    "source": "AvigadSommer1999",
-    "locator": "7.6"
+    "source": "PakhomovWalsh2023",
+    "locator": "系7.2(3)"
    },
    "lower": {
     "status": "derived",
@@ -4455,6 +4545,7 @@
    "upper": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系8.10",
     "via": [
      "r-B11-1"
     ]
@@ -4462,6 +4553,7 @@
    "lower": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系8.10",
     "via": [
      "r-B11-1"
     ]
@@ -4487,7 +4579,7 @@
    "upper": {
     "status": "derived",
     "source": "Towsner2014",
-    "locator": "定理3.13",
+    "locator": "定理3.17(1)",
     "via": [
      "r-B11-1"
     ]
@@ -4495,7 +4587,7 @@
    "lower": {
     "status": "derived",
     "source": "Towsner2014",
-    "locator": "定理3.13",
+    "locator": "定理3.17(1)",
     "via": [
      "r-B11-1"
     ]
@@ -4677,7 +4769,8 @@
    },
    "lower": {
     "status": "sketch",
-    "source": "Ranzi2015"
+    "source": "Ranzi2015",
+    "locator": "§10.2"
    },
    "definitions": [
     "C43"
@@ -4791,12 +4884,12 @@
    "upper": {
     "status": "proof",
     "source": "Ruede2000",
-    "locator": "定理90"
+    "locator": "定理90、系24(a)"
    },
    "lower": {
     "status": "proof",
     "source": "Ruede2000",
-    "locator": "定理90"
+    "locator": "定理90、系24(a)"
    },
    "definitions": [
     "B61",
@@ -4852,7 +4945,7 @@
    "lower": {
     "status": "cited",
     "source": "Probst2005b",
-    "locator": "p.149"
+    "locator": "補題III.3.9"
    },
    "definitions": [
     "I44"
@@ -5005,7 +5098,8 @@
    "woReason": "一致する。Marzetta–Strahm 1998 には尺度の定義がないが、WO の値が分かっている $\\mathsf{ATR}_0$ と同等であることを示している。",
    "upper": {
     "status": "sketch",
-    "source": "MarzettaStrahm1998"
+    "source": "MarzettaStrahm1998",
+    "locator": "定理30"
    },
    "lower": {
     "status": "proof",
@@ -5322,8 +5416,8 @@
    "wo": "same",
    "upper": {
     "status": "proof",
-    "source": "AvigadSommer1999",
-    "locator": "7.7"
+    "source": "PakhomovWalsh2023",
+    "locator": "系7.2(4)"
    },
    "lower": {
     "status": "derived",
@@ -5425,8 +5519,8 @@
    "woReason": "一致する。集合変数を持たない理論での WO の決め方と同じ測り方である。証明できる順序型は始切片について閉じているので、証明できない最小の順序型は、証明できる順序型の上限と一致する。",
    "upper": {
     "status": "proof",
-    "source": "AvigadSommer1999",
-    "locator": "7.4"
+    "source": "JagerEtAl1999",
+    "locator": "定理16、系17"
    },
    "lower": {
     "status": "proof",
@@ -5840,12 +5934,12 @@
    "upper": {
     "status": "proof",
     "source": "Ruede2000",
-    "locator": "定理90"
+    "locator": "定理90、系24(b)"
    },
    "lower": {
     "status": "proof",
     "source": "Ruede2000",
-    "locator": "定理90"
+    "locator": "定理90、系24(b)"
    },
    "definitions": [
     "B62",
@@ -8668,10 +8762,19 @@
    "field": "二階算術",
    "wo": "same",
    "upper": {
-    "status": "derived"
+    "status": "derived",
+    "source": "Simpson2009",
+    "locator": "定理IX.4.9",
+    "via": [
+     "r-B23-1"
+    ]
    },
    "lower": {
-    "status": "derived"
+    "status": "derived",
+    "locator": "Π¹₁-CA₀ を含むこと",
+    "via": [
+     "r-B23-1"
+    ]
    },
    "definitions": [
     "B24"
@@ -8795,6 +8898,7 @@
    "upper": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系9.7",
     "via": [
      "r-B23-1"
     ]
@@ -8802,6 +8906,7 @@
    "lower": {
     "status": "derived",
     "source": "Keisler2006",
+    "locator": "系9.7",
     "via": [
      "r-B23-1"
     ]
@@ -8827,6 +8932,7 @@
    "upper": {
     "status": "derived",
     "source": "Towsner2014",
+    "locator": "定理3.17(2)",
     "via": [
      "r-B23-1"
     ]
@@ -8834,6 +8940,7 @@
    "lower": {
     "status": "derived",
     "source": "Towsner2014",
+    "locator": "定理3.17(2)",
     "via": [
      "r-B23-1"
     ]
@@ -9944,16 +10051,16 @@
    "wo": "same",
    "upper": {
     "status": "derived",
-    "source": "Suzuki2026",
-    "locator": "定理2.11",
+    "source": "Keisler2006",
+    "locator": "定理9.9、定理9.10",
     "via": [
      "r-B48-1"
     ]
    },
    "lower": {
     "status": "derived",
-    "source": "Suzuki2026",
-    "locator": "定理2.11",
+    "source": "Keisler2006",
+    "locator": "定理9.9、定理9.10",
     "via": [
      "r-B48-1"
     ]
@@ -11197,7 +11304,9 @@
    "kind": "exact",
    "basis": "定理",
    "field": "集合論",
-   "wo": "same",
+   "measure": "証明できる文が $L_\\alpha$ で真になる、最小の高さ $\\alpha$。$\\Sigma$ 文を $L_{\\omega_1^{\\mathrm{CK}}}$ に相対化して測った値（Rathjen 1991a p.378）",
+   "wo": "agrees",
+   "woReason": "一致する。同じ箇所に、原始再帰的な整列順序で測った値と同じ順序数になると書かれている。",
    "upper": {
     "status": "proof",
     "source": "Rathjen1991a",
@@ -11386,8 +11495,8 @@
    "wo": "same",
    "upper": {
     "status": "proof",
-    "source": "AvigadSommer1999",
-    "locator": "3.9"
+    "source": "Sato2019",
+    "locator": "系9.4(2)"
    },
    "lower": {
     "status": "proof",
@@ -12897,7 +13006,7 @@
      "content": [
       "$\\mathsf{RCA}_{0}$ 上 $\\Pi^{1}_{1}$ 保存である。$\\mathsf{WO}$ を表す文はこのクラスに入る。",
       "二つの理論の定理全体は一致しない。$\\mathsf{WKL}_0+\\mathsf{RT}^2_2$ は、$\\mathsf{RCA}_0$ の上に $\\tilde\\Pi^0_3$ 保存的である（Patey–Yokoyama 2018）。$\\mathsf{RT}^2_2$ は、二つ組を二色に塗る場合の Ramsey の定理である。$\\mathsf{RT}^2_2$ の順序数も $\\omega^{\\omega}$ である（Patey–Yokoyama 2018 系7.6、p.25）。",
-      "実効的な超限再帰の弱い形は、$\\mathsf{RCA}_0$ 上で $\\mathsf{WKL}$ と同値である（Uftring 2022 系22）。$\\Pi^1_1$ 文についての保存性は Simpson 2009 の §I.13（p.60）に述べられ、Freund–Uftring 2024 の定理2.15（p.8）に証明がある。"
+      "実効的な超限再帰の弱い形は、$\\mathsf{RCA}_0$ 上で $\\mathsf{WKL}$ と同値である（Uftring 2022 系22）。$\\Pi^1_1$ 文についての保存性は Simpson 2009 の §I.13（p.60）に述べられ、Freund–Uftring 2024 の定理2.15（p.8）に証明がある。$\\Pi^1_1$ 文についての保存性は L. Harrington による（Simpson 2009 系IX.2.6）。Simpson–Smith 1986 の系4.7（p.303）は、より弱い体系 $\\mathsf{WKL}_0^{*}$ と $\\mathsf{RCA}_0^{*}$ についての、同じ形の結果である。"
      ]
     }
    ],
@@ -18975,13 +19084,6 @@
       "Jäger–Probst 2004b 定理8（p.9）は、次のことを示している。$\\omega^\\alpha=\\alpha$ で、理論が $\\mathsf{PA}^\\infty$ と $\\alpha$ 同値であるとする。このとき、長さが $\\alpha$ 以上の原始再帰的な整列順序について、整列性の否定を公理に加えても、順序数は変わらない。",
       "例9（pp.10–11）で、$\\mathsf{KPm}_0$ が挙げられている。$\\mathsf{EMA}$ の値は、Strahm 2001 定理40(5)（p.78）にもある。$\\mathsf{KPm}_0$ の上界は、$\\mathsf{EMA}$ の証明を移せると述べられているだけである。"
      ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
-     ]
     }
    ],
    "common": [
@@ -19060,13 +19162,6 @@
      "formula": false,
      "content": [
       "$\\mathsf{EMA}$ に全ての式の帰納法を加えた理論の値は、Strahm 2001 定理40(6)（p.78）にもある。"
-     ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
      ]
     }
    ],
@@ -19166,13 +19261,6 @@
      "content": [
       "両方に全ての式の数学的帰納法を加えると、値は $\\varphi(n+1,\\varepsilon_{0},0)$ になる（定理19）。",
       "Feferman の $T_{0}$ とは別の理論である。"
-     ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
      ]
     }
    ],
@@ -23152,13 +23240,6 @@
      "content": [
       "記法系は $0,+,\\omega^x,\\varphi_x(y)$ で閉じ、標準的な普遍法則を $\\mathsf{EA}^+$ で示せるものとする。"
      ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
-     ]
     }
    ],
    "common": [
@@ -26816,7 +26897,7 @@
      "content": [
       "公理は Rüede 2000 pp.20–21。",
       "値は定理90（p.120）。$\\mathsf{NUT}$ と $\\mathsf{ATR}$ は互いに埋め込める（系9(b)、p.33）。",
-      "順序数の定義は p.17 にある。"
+      "順序数の定義は p.17 にある。$\\mathsf{UFP}_0$ と $\\mathsf{UFP}$ の値は、$\\mathsf{UUT}_0$ と $\\mathsf{UUT}$ に埋め込めることによる（系24、p.46）。"
      ]
     }
    ],
@@ -28761,7 +28842,7 @@
      "formula": false,
      "content": [
       "公理は Strahm 2000b §4.1（pp.8–10）、上界は系15、値は系20（p.18）。",
-      "代入規則を除いた $\\mathsf{PA}^{+}_{\\Omega}$ の値は $\\varphi_{\\varphi_{\\varepsilon_0}(0)}(0)$ と書かれているが、証明はない（p.10）。"
+      "代入規則を除いた $\\mathsf{PA}^{+}_{\\Omega}$ の値は $\\varphi_{\\varphi_{\\varepsilon_0}(0)}(0)$ と書かれていて（p.10）、上界は定理14(2)（p.15）の $n=0$ の場合から出る。下界の証明は書かれていない。"
      ]
     }
    ],
@@ -31551,6 +31632,13 @@
      ]
     },
     {
+     "label": "後続",
+     "formula": true,
+     "content": [
+      "$n^\\prime\\ne0,\\qquad n^\\prime=m^\\prime\\to n=m$"
+     ]
+    },
+    {
      "label": "帰納法",
      "formula": true,
      "content": [
@@ -33475,14 +33563,21 @@
      "label": "型の演算",
      "formula": true,
      "content": [
-      "$\\begin{aligned}&\\Re(a)\\to\\Re(\\mathbf{co}(a))\\land\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{co}(a)\\leftrightarrow\\neg(x\\mathrel{\\dot\\in}a))\\\\&\\Re(a)\\land\\Re(b)\\to\\Re(\\mathbf{int}(a,b))\\land\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{int}(a,b)\\leftrightarrow x\\mathrel{\\dot\\in}a\\land x\\mathrel{\\dot\\in}b)\\\\&\\Re(a)\\to\\Re(\\mathbf{dom}(a))\\land\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{dom}(a)\\leftrightarrow\\exists y\\,((x,y)\\mathrel{\\dot\\in}a))\\\\&\\Re(a)\\to\\Re(\\mathbf{inv}(a,f))\\land\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{inv}(a,f)\\leftrightarrow fx\\mathrel{\\dot\\in}a)\\end{aligned}$"
+      "$\\begin{aligned}&\\big(\\Re(a)\\leftrightarrow\\Re(\\mathbf{co}(a))\\big)\\land\\big(\\Re(a)\\to\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{co}(a)\\leftrightarrow\\neg(x\\mathrel{\\dot\\in}a))\\big)\\\\&\\big(\\Re(a)\\land\\Re(b)\\leftrightarrow\\Re(\\mathbf{int}(a,b))\\big)\\land\\big(\\Re(a)\\land\\Re(b)\\to\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{int}(a,b)\\leftrightarrow x\\mathrel{\\dot\\in}a\\land x\\mathrel{\\dot\\in}b)\\big)\\\\&\\big(\\Re(a)\\leftrightarrow\\Re(\\mathbf{dom}(a))\\big)\\land\\big(\\Re(a)\\to\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{dom}(a)\\leftrightarrow\\exists y\\,((x,y)\\mathrel{\\dot\\in}a))\\big)\\\\&\\big(\\Re(a)\\leftrightarrow\\Re(\\mathbf{inv}(a,f))\\big)\\land\\big(\\Re(a)\\to\\forall x\\,(x\\mathrel{\\dot\\in}\\mathbf{inv}(a,f)\\leftrightarrow fx\\mathrel{\\dot\\in}a)\\big)\\end{aligned}$"
      ]
     },
     {
      "label": "直和",
      "formula": true,
      "content": [
-      "$\\Re(a)\\land\\forall x\\mathrel{\\dot\\in}a\\,\\Re(fx)\\to\\Re(\\mathbf j(a,f))\\land\\forall x\\,\\big(x\\mathrel{\\dot\\in}\\mathbf j(a,f)\\leftrightarrow\\exists y,z\\,(x=(y,z)\\land y\\mathrel{\\dot\\in}a\\land z\\mathrel{\\dot\\in}fy)\\big)$"
+      "$\\begin{aligned}&\\Re(a)\\land\\forall x\\mathrel{\\dot\\in}a\\,\\Re(fx)\\leftrightarrow\\Re(\\mathbf j(a,f))\\\\&\\Re(a)\\land\\forall x\\mathrel{\\dot\\in}a\\,\\Re(fx)\\to\\forall x\\,\\big(x\\mathrel{\\dot\\in}\\mathbf j(a,f)\\leftrightarrow\\exists y,z\\,(x=(y,z)\\land y\\mathrel{\\dot\\in}a\\land z\\mathrel{\\dot\\in}fy)\\big)\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "生成子の一意性",
+     "formula": true,
+     "content": [
+      "$r_0\\ne r_1,\\qquad\\forall x\\,(sx\\ne t),\\qquad\\forall x,y\\,(sx=ty\\to s=t\\land x=y)$"
      ]
     },
     {
@@ -33552,7 +33647,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathsf U(s)$ は、$s$ を名前とする型が宇宙であることを表す。全ての式の帰納法は、$\\mathsf{IND}$ の付いた理論だけに加える。$\\mathsf{EU}+2\\text{-}\\mathsf{Uni}$ は $\\mathsf{KPi}_{0}+\\Pi_{3}\\text{-}\\mathsf{Ref}$ にある。"
+      "型の演算と直和の公理は、演算した結果が名前なら、元も名前であるという向きも含む。生成子の一意性の公理の $r_0,r_1$ は異なる生成子を、$s,t$ は任意の生成子を表す。$\\mathsf U(s)$ は、$s$ を名前とする型が宇宙であることを表す。全ての式の帰納法は、$\\mathsf{IND}$ の付いた理論だけに加える。$\\mathsf{EU}+2\\text{-}\\mathsf{Uni}$ は $\\mathsf{KPi}_{0}+\\Pi_{3}\\text{-}\\mathsf{Ref}$ にある。"
      ]
     },
     {
@@ -35217,7 +35312,7 @@
    "name": "$\\mathsf{Basic}$ ／ $\\mathsf{Basic}+\\mathsf{Ext}$ ／ $\\mathsf{Basic}+\\Delta_0\\text{-}\\mathsf{Sep}$ ／ $\\mathsf{Basic}+\\Delta_0\\text{-}\\mathsf{Sep}+\\mathsf{Ext}$ ／ $\\mathsf{Basic}+\\Pi^{\\mathrm{pow}}_1\\text{-}\\mathsf{Red}$",
    "field": "集合論と強い反映",
    "text": [
-    "外延性の公理を外した弱い集合論 $\\mathsf{Basic}$ と、それに外延性、分出、還元を加えた理論である。外延性を加えると、どの場合も強くなる。"
+    "外延性の公理を外した弱い集合論 $\\mathsf{Basic}$ と、それに外延性、分出、還元を加えた理論である。外延性を加えると、$\\mathsf{Basic}$ と $\\mathsf{Basic}+\\Delta_0\\text{-}\\mathsf{Sep}$ は強くなるが、$\\mathsf{Basic}+\\Pi^{\\mathrm{pow}}_1\\text{-}\\mathsf{Red}$ の値は変わらない。"
    ],
    "items": [
     {
@@ -35294,7 +35389,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\Sigma^{\\mathrm{fin}+}_1$ 式は、有界な量化のうち、有限集合や $\\omega$ の元にあたる範囲のものだけを使う正の式に、存在量化を付けた形の式である。$\\Pi^{\\mathrm{pow}}_1$ 式は、集合の部分集合の上を動く全称量化 $\\forall x\\subset y$ を先頭に一つ持つ式である。$\\mathrm{WOd}(x)$ は、$x$ がある順序数からの全射を持つこと、$\\mathrm{WF}(x,r)$ は $r$ が $x$ の上で整礎なこと、$\\mathrm{Surj}(f,x,z)$ は $f$ が $x$ から $z$ の上への関数であること、$\\mathrm{TrClps}(f,x,r,y)$ は $f$ が $(x,r)$ を推移的な集合 $y$ の上に崩壊させることを表す。$x^{*}$ は $x$ の元の有限列の全体、$\\mathrm{TC}(x)$ は推移閉包である。この他に、$x^{*}$ と $\\mathrm{TC}(x)$ を定める公理、関数の合成の公理、弱い従属選択の公理がある（Sato 2009 定義4.6）。その式は、ここには書いていない。"
+      "$\\Sigma^{\\mathrm{fin}+}_1$ 式は、原子式から、連言、選言、有界な存在量化 $\\exists y\\in t$ と、$t\\in\\omega$ を条件に付けた有界な全称量化 $t\\in\\omega\\land\\forall y\\in t$ で作る式である。有界でない存在量化は使えない。$\\Pi^{\\mathrm{pow}}_1$ 式は、集合の部分集合の上を動く全称量化 $\\forall x\\subset y$ を先頭に一つ持つ式である。$\\mathrm{WOd}(x)$ は、$x$ がある順序数からの全射を持つこと、$\\mathrm{WF}(x,r)$ は $r$ が $x$ の上で整礎なこと、$\\mathrm{Surj}(f,x,z)$ は $f$ が $x$ から $z$ の上への関数であること、$\\mathrm{TrClps}(f,x,r,y)$ は $f$ が $(x,r)$ を推移的な集合 $y$ の上に崩壊させることを表す。$x^{*}$ は $x$ の元の有限列の全体、$\\mathrm{TC}(x)$ は推移閉包である。この他に、$x^{*}$ と $\\mathrm{TC}(x)$ を定める公理、関数の合成の公理、弱い従属選択の公理がある（Sato 2009 定義4.6）。その式は、ここには書いていない。"
      ]
     },
     {
@@ -35445,7 +35540,7 @@
      "label": "正則性 $(\\mathsf{Reg})$",
      "formula": true,
      "content": [
-      "$x\\ne\\varnothing\\to(\\exists y\\in x)\\,\\neg(\\exists z\\in x)\\,(z\\in y)$"
+      "$\\exists y\\,(y\\in x)\\to(\\exists y\\in x)\\,\\neg(\\exists z\\in x)\\,(z\\in y)$"
      ]
     },
     {
@@ -35459,7 +35554,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\Sigma^{\\mathrm{pow}}_1$ 式は、集合の部分集合の上を動く存在量化 $\\exists x\\subset y$ を先頭に一つ持つ式である。$\\mathrm{Tran}(y)$ は $y$ が推移的なこと、$\\mathrm{WF}(x,r)$ は $r$ が $x$ の上で整礎なこと、$\\mathrm{Surj}(f,x,z)$ は $f$ が $x$ から $z$ の上への関数であること、$\\mathrm{TrClps}(f,x,r,y)$ は $f$ が $(x,r)$ を推移的な集合 $y$ の上に崩壊させることを表す。$\\mathsf{Inf}$ は、自然数の全体にあたる集合があるという公理である。"
+      "$\\Sigma^{\\mathrm{pow}}_1$ 式は、集合の部分集合の上を動く存在量化 $\\exists x\\subset y$ を先頭に一つ持つ式である。$\\mathrm{Tran}(y)$ は $y$ が推移的なこと、$\\mathrm{WF}(x,r)$ は $r$ が $x$ の上で整礎なこと、$\\mathrm{Surj}(f,x,z)$ は $f$ が $x$ から $z$ の上への関数であること、$\\mathrm{TrClps}(f,x,r,y)$ は $f$ が $(x,r)$ を推移的な集合 $y$ の上に崩壊させることを表す。$\\mathsf{Inf}$ は、自然数の全体にあたる集合があるという公理である。外延性がないので、元を持たない集合が $\\varnothing$ と等しいとは限らない。"
      ]
     },
     {
@@ -35931,7 +36026,7 @@
      "label": "補足",
      "formula": false,
      "content": [
-      "$\\mathsf F^{+}$ は、$N$ が正に現れる式の全体、$\\Sigma^{+}$ は、そのうち、全称量化の範囲を制限した式の全体である。$\\mathsf{TON}$ の公理は $\\mathsf{TON}+\\mathsf{Set}\\text{-}\\mathsf{IND}$ の項目にある。"
+      "$\\mathsf F^{+}$ は、$N(t)$、$t{\\downarrow}$、$s=t$ がどれも正に現れ、量化が $N$ の上だけを動く式の全体である。$\\Sigma^{+}$ は、そのうち、$\\forall x\\in N$ が正の位置に、$\\exists x\\in N$ が負の位置に現れない式の全体である。$\\mathsf{TON}$ の公理は $\\mathsf{TON}+\\mathsf{Set}\\text{-}\\mathsf{IND}$ の項目にある。"
      ]
     },
     {
@@ -35946,7 +36041,7 @@
      "formula": false,
      "content": [
       "順序数は、$N$ の部分である自由な述語 $U$ についての超限帰納法で測る。そのために、$U$ の特性関数 $\\mathbf c_U$ を仮定する（Strahm 1996 p.67）。",
-      "帰納法の形は Strahm 1996 §2 にある。",
+      "帰納法の形は Strahm 1996 §2.1（pp.22–23）、式の範囲は定義18（p.23）にある。",
       "結果は系109 と定理110（pp.82–83）で、関数の外延性の公理を加えても同じである。どれも、$\\mathsf{PA}^{\\mathrm r}_{\\Omega}+\\Sigma^{\\Omega}\\text{-}\\mathsf{IND}$ の理論や $(\\Pi^0_1\\text{-}\\mathsf{CA})_{<\\omega^\\omega}$ と証明論的に同等である。",
       "集合の帰納法や、全ての式の帰納法を加えた理論は $\\mathsf{TON}(\\mu)+\\mathsf{Set}\\text{-}\\mathsf{IND}$ にあり、同じ定理は、その値がそれぞれ $\\varepsilon_0$、$\\varphi_{\\varepsilon_0}(0)$ であることも述べている。"
      ]
@@ -38281,13 +38376,6 @@
      "content": [
       "Rathjen 2010（公開稿） 定義3.1、3.3、4.1、6.2。比較可能性は $\\mathrm{Fld}_R$ の上で考え、再帰と選択の $i$ は全ての自然数を動く。ここでは、それより前の段の集合の和を使う。添字が必要な場合は、各切片の要素に段の番号を符号化して入れておく。"
      ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
-     ]
     }
    ]
   },
@@ -40052,13 +40140,6 @@
      "content": [
       "Jäger–Strahm 2001 §2 pp.2–4、Jäger–Strahm 2002 §4.1 pp.15–17。古典一階論理を使う。$N$ は集合を表す定数、$\\mathrm S,\\mathrm{Ad}$ は単項述語である。$h,R$ は、算術の言語の全ての原始再帰的な関数と関係であり、$\\mathcal K_Q$ の場合は $R$ に自由述語 $Q$ も含める。算術の基本公理と原始再帰の定義等式は、「数の基本公理と定義等式」にある。関係は特性関数で表せる。$\\vec p$ は、他の自由変数を全て並べたものであり、反映先は新しい変数とする。相対化では、非有界な量化だけを制限する。$\\Delta_0$ は、この拡大した言語の有界な式の全体である。I–III を合わせて $K_b$ と書き、IV と V は、それぞれの定義で選んだものを課す。"
      ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
-     ]
     }
    ]
   },
@@ -40206,13 +40287,6 @@
      "content": [
       "$\\mathsf T\\text{-}\\mathsf{IND}$ は $(\\mathsf T\\text{-}\\mathsf I_N)$、$\\mathsf{IND}$ は $(\\mathsf L\\text{-}\\mathsf I_N)$ と書かれている。"
      ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
-     ]
     }
    ]
   },
@@ -40310,13 +40384,6 @@
      "formula": false,
      "content": [
       "$\\mathcal E_Q$ の閉性には $C_Q$ を、その他には $C_0$ を使う。最後の二つの公理を合わせて $M_i$ と書く。Jäger–Strahm 2001 定義4 と Strahm 2002 §2.1 では $M_1$ を使う。"
-     ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
      ]
     }
    ]
@@ -40418,13 +40485,6 @@
      "formula": false,
      "content": [
       "Jäger–Strahm 2001 §§2–3、Strahm 2002 §§2.1、4.1。集合論の側に集合帰納法はなく、明示数学の側に帰納的生成はない。"
-     ]
-    },
-    {
-     "label": "式の書き方",
-     "formula": false,
-     "content": [
-      "文献の原文とは書き方の違う式があり、対応を確認しているところです。"
      ]
     }
    ]
