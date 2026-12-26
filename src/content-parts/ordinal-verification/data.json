@@ -36,6 +36,63 @@
      ]
     },
     {
+     "id": "ruede-2000",
+     "author": "Christian Rüede",
+     "title": "Metapredicative subsystems of analysis（学位論文、Universität Bern、2000）",
+     "url": "https://home.inf.unibe.ch/ltg/publications/2000/rue00.pdf",
+     "place": "§1.1.4 の公理 (5.3)（p.21）、補題79（p.109）",
+     "text": [
+      "$\\mathsf{MUT}$ の極小な宇宙の公理は、$(\\psi(X)\\leftrightarrow\\varphi(X))\\land\\exists D\\,(\\varphi(D)\\land\\mathsf U(D))$ を前件に持つ（$\\varphi\\in\\mathrm{rel}\\text{-}\\Sigma^1_1(\\mathsf U)$、$\\psi\\in\\mathrm{rel}\\text{-}\\Pi^1_1(\\mathsf U)$）。$X$ が自由なままなので、同値が一つの $X$ で成り立てば前件が満たされる。$\\psi$ を常に真な式とすると、どの $\\mathrm{rel}\\text{-}\\Sigma^1_1(\\mathsf U)$ 式についても極小な宇宙があることになる。以下、これを強い形と呼ぶ。",
+      "p.23 には、$\\mathrm{rel}\\text{-}\\Delta^1_1(\\mathsf U)$ 式について極小な宇宙を取れると書かれているので、意図された前件は $\\forall X\\,(\\psi(X)\\leftrightarrow\\varphi(X))$ と考えられる。補題79 の証明は、一つの $E$ についての同値を、全ての射影 $(E)_k$ に使う。$\\forall X$ を付ければ、この証明は通る。"
+     ],
+     "proof": {
+      "label": "強い形でも値が変わらないことの証明",
+      "text": [
+       "$\\mathsf{MUT}_0$ の場合。$\\Pi^1_1$ 文 $\\sigma$ が $\\mathsf{ATR}_0$ で証明できないとする。$\\mathsf{ATR}_0$ では、どの集合にも、それを含む $\\Sigma^1_1\\text{-}\\mathsf{AC}$ の可算な $\\omega$ モデルがある。コンパクト性により、$\\mathsf{ATR}_0$ の可算モデル $M$ と、非標準の長さ $a$ の列 $(D_i)_{i<a}$ で、各 $D_i$ が $\\Sigma^1_1\\text{-}\\mathsf{AC}$ のモデルで $\\bigoplus_{j<i}D_j$ を含み、$D_0$ が $\\neg\\sigma$ の証人を含むものが取れる。",
+       "標準的な $n$ について $D_n$ に入る集合だけを集め、$\\mathsf U(X)$ を、ある標準的な $j$ で $X=D_j$ となることとする。閉包、極限、線形性は列の条件から出る。選択では、証人が $D_i$ に現れる最小の $i$ を考える。値は標準的で、有界でなければ $M$ の集合として標準的な数の全体が定まり、集合についての帰納法に反する。従って、一つの $D_i$ が全ての証人を含む。",
+       "強い形は次のように確かめる。$\\varphi(D)$ を $\\exists Z\\,\\chi(Z,D)$ とし、$\\exists Z\\mathrel{\\dot\\in}D_i\\,\\chi(Z,D_m)$ となる最小の $m$ を $f(i)$ とする。$f$ は増加しないので、標準的な $i$ のどこかから先で一定になり、その値 $m$ で $D_m$ が極小になる。$\\sigma$ はこのモデルで偽なので、強い形の $\\mathsf{MUT}_0$ は、$\\Pi^1_1$ 文について $\\mathsf{ATR}_0$ の保存拡大である。",
+       "$\\mathsf{MUT}$ の場合。$\\mathrm{rel}\\text{-}\\Pi^1_0(\\mathsf U)$ 式についての極小性から、強い形を導く。$\\varphi(D_0)$ となる宇宙 $D_0$ とその証人を含む宇宙 $E$ を固定する。$E\\mathrel{\\dot\\in}G$ となる宇宙 $G$ に対し、$A_G=\\{k:\\mathsf U((E)_k)\\land\\exists Z\\mathrel{\\dot\\in}G\\,\\chi(Z,(E)_k)\\}$ と置き、$(E)_k$（$k\\in A_G$）のうち極小なものの最小の番号を $m_G$ とする。$G\\mathrel{\\dot\\in}G^\\prime$ なら $A_G\\subseteq A_{G^\\prime}$ である。",
+       "ある $G$ から先で $(E)_{m_G}$ がもっと小さくならないなら、線形性により $(E)_{m_G}$ が求める宇宙である。どの $G$ にも、$G\\mathrel{\\dot\\in}G^\\prime$ かつ $(E)_{m_{G^\\prime}}\\mathrel{\\dot\\in}(E)_{m_G}$ となる $G^\\prime$ があるなら、極小な $G^\\prime$ を順に取る。これは $\\doteq$ を除いて一つに決まる。長さ $n$ の列の存在を、全ての式の数学的帰納法で示し、選択の公理でまとめると、$(E)_{k_{n+1}}\\mathrel{\\dot\\in}(E)_{k_n}$ となる番号の列 $(k_n)$ が集合として得られる。式 $\\exists n\\,(X=(E)_{k_n})$ に極小性を使うと矛盾する。",
+       "従って、強い形の $\\mathsf{MUT}$ は $\\mathrm{rel}\\text{-}\\Pi^1_0(\\mathsf U)$ 式についての極小性だけを持つ理論に含まれ、定理86 と定理90 の上界がそのまま使える。"
+      ]
+     },
+     "effect": "どちらの形でも、$\\mathsf{MUT}_0$ の値は $\\Gamma_0$、$\\mathsf{MUT}$ の値は $\\varphi(1,\\varepsilon_0,0)$ である。証明はこのノートによるもので、著者の訂正ではない。手計算で確かめたもので、証明支援系では検証していない。定理86 と定理90 は、独立に確かめていない。",
+     "version": "学位論文の公開稿",
+     "refs": []
+    },
+    {
+     "id": "probst-2005",
+     "author": "Dieter Probst",
+     "title": "Pseudo-Hierarchies in Admissible Set Theory without Foundation and Explicit Mathematics（学位論文、Universität Bern、2005）",
+     "url": "https://home.inf.unibe.ch/ltg/publications/2005/pro05b.pdf",
+     "place": "補題III.3.9（p.149）",
+     "text": [
+      "補題III.3.9 の一つ目の等式 $|\\mathsf{EETJ}_0+(\\mathsf{it})|=\\Gamma_0$ は、他の文献の引用で述べられている。ここでは、引用によらない上界の証明を書く。誤りの指摘ではない。",
+      "一覧の定義の画面と同じく、反復に使う順序の台は空でないとする。"
+     ],
+     "proof": {
+      "label": "可算モデルによる上界の証明",
+      "text": [
+       "$M=(N,\\mathcal S)$ を $\\mathsf{ATR}_0$ の可算モデルとする。個体を $N$、型の全体を $\\mathcal S$ とし、適用を部分再帰関数の適用として、$M$ を $\\mathsf{EETJ}_0+(\\mathsf{it})$ のモデルに広げる。$\\mathbf{co}(a)$ や $\\mathbf j(a,f)$ は、作り方と材料の符号とする。$\\mathbf j(a,f)$ の材料は、$a$ と、$a$ の各元 $z$ についての $fz$ である。材料を持たない符号（原子）も無限に用意する。",
+       "名前とその型を表す集合 $R\\in\\mathcal S$ で、型の演算について閉じ、$R$ の名前の材料が全て $R$ の名前であり、原子を有限個だけ使うものを考える。また、$R$ と交わらない集合 $F\\in\\mathcal S$ で、$F$ の元を名前にできない理由が $F$ の中にあるものを、禁止集合と呼ぶ。例えば $\\mathbf j(a,f)\\in F$ なら、$a\\in F$ であるか、$a$ が $R$ の名前で、ある $z\\mathrel{\\dot\\in}a$ の $fz$ が未定義か $F$ の元である。$F$ が含む原子も有限個とする。",
+       "禁止。$y\\notin R$ なら、$R$ を変えずに $y$ を禁止集合に加えられる。$R$ は閉じているので、$y$ が型の演算の形なら、$R$ に入らないか未定義の材料がある。番号が最小のものを順にたどった道を、$F$ に足せばよい。道は算術的に定まり、原子は高々一つである。",
+       "拡大。$A\\in\\mathcal S$ と、使っていない原子 $e$ に対し、$e$ を $A$ の名前とし、$R$ を含み、$F$ と交わらない $R^\\prime$ がある。名前であること、属すること、属さないことを同時に定める作用素は、算術的で正になる。$\\mathsf{ATR}_0$ でその不動点を取る（Avigad 1996）。材料を有限回たどって着く名前の全てで、属することと属さないことのちょうど一方が成り立つ名前だけを残すと、$R^\\prime$ になる。$F$ と交わらないので、型の演算についても閉じている。",
+       "$M$ の外で、可算回の段により、$R_0\\subseteq R_1\\subseteq\\cdots$ と禁止集合の列を作る。$\\mathcal S$ の全ての元に名前を付ける。各 $u$ について、$R_s$ の名前 $x$ で $ux$ が定義されて $R_s$ に入らないものがあれば、その一つを禁止する。各 $a\\in R_s$ と $f$ について、$fz$（$z\\mathrel{\\dot\\in}a$）が $R_s$ に入らないときも同じようにする。どの組も無限回扱う。$R_\\infty=\\bigcup_sR_s$ を名前の全体とする。",
+       "禁止したものは最後まで名前にならない。従って、全ての $z\\mathrel{\\dot\\in}a$ で $fz\\in R_\\infty$ なら、ある段で全ての $fz$ が $R_s$ に入り、$\\mathbf j(a,f)\\in R_s$ となる。型の全体は $\\mathcal S$ なので、型の帰納法も成り立つ。",
+       "反復を確かめる。$u$ が名前を名前に移し、$b$ が整列順序の名前であるとする。$b\\in R_s$ で、$u$ が $R_s$ の名前を $R_s$ の名前に移す段 $s$ がある。$Z=\\{\\alpha\\in\\mathrm{Field}(b):\\mathbf{hier}(u,b)(\\alpha)\\in R_s\\}$ は $\\mathcal S$ の元、つまり型で、$b$ について進行的である。$b$ は整列順序なので、$Z$ は $b$ の台と一致する。",
+       "従って、二階算術の文で $\\mathsf{EETJ}_0+(\\mathsf{it})$ から出るものは、$\\mathsf{ATR}_0$ から出る。逆に、算術的な式の定める演算を反復すると、$\\mathsf{ATR}_0$ の公理が出る。"
+      ]
+     },
+     "effect": "$\\mathsf{EETJ}_0+(\\mathsf{it})$ の値が $\\Gamma_0$ であることを、$\\mathsf{ATR}_0$ の値と Avigad 1996 の定理から導ける。証明はこのノートによるもので、同論文の証明ではない。手計算で確かめたもので、証明支援系では検証していない。",
+     "version": "学位論文の公開稿",
+     "refs": [
+      {
+       "label": "Avigad, On the relationship between $\\mathsf{ATR}_0$ and $\\widehat{\\mathsf{ID}}_{<\\omega}$（J. Symbolic Logic 61、1996）",
+       "url": "https://www.andrew.cmu.edu/user/avigad/Papers/atridn.pdf"
+      }
+     ]
+    },
+    {
      "id": "rathjen-2005",
      "author": "Michael Rathjen",
      "title": "Replacement versus collection and related topics in constructive Zermelo–Fraenkel set theory（Ann. Pure Appl. Logic 136、2005）",
