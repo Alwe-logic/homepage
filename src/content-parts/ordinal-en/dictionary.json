@@ -460,7 +460,7 @@
 "{1} や {2} と同じ値である。": "Has the same value as {1} and {2}.",
 "順序数は引用である": "The ordinal is cited",
 "下界は Jäger 1983 の定理2.7 で証明されている。": "The lower bound is proved in Theorem 2.7 of Jäger 1983.",
-"上界は、{1} への埋め込みと Jäger–Pohlers 1983 による。": "The upper bound is by an embedding into {1} and Jäger–Pohlers 1983.",
+"上界は、{1} への埋め込みによる（Jäger–Pohlers 1983 定理3.1.2、定理3.2.3）。": "The upper bound is by an embedding into {1} (Jäger–Pohlers 1983, Theorems 3.1.2 and 3.2.3).",
 "{1} は到達不能基数に対応する記号": "{1} is the symbol corresponding to an inaccessible cardinal",
 "{1} 文を {2} に相対化して測った値（Arai 2012 定義1）": "Value measured by {1} sentences relativized to {2} (Arai 2012, Definition 1)",
 "{1} を含み、許容集合の存在を証明できる理論では、{2} 文を {3} に相対化して測った値が WO の値と一致する（Rathjen 1991a p.378）。": "For theories that contain {1} and prove the existence of an admissible set, the value measured by {2} sentences relativized to {3} agrees with the WO value (Rathjen 1991a, p.378).",
@@ -4209,7 +4209,7 @@
 "無限公理は置かない。": "There is no axiom of infinity.",
 "宇宙が順序に従って並ぶという性質を、基礎の公理に置く。": "The basic axioms include that universes are arranged in order.",
 "自然数の順序も整礎な型なので、全ての式の数学的帰納法は、超限帰納法から導かれる。": "The order of the natural numbers is also a well-founded type, so induction on the natural numbers for all formulas follows from transfinite induction.",
-"KPi への埋め込み": "Embedding into KPi",
+"定理3.1.2、定理3.2.3": "Theorems 3.1.2 and 3.2.3",
 "T₀ を含むこと": "contains T₀",
 "主定理": "Main theorem",
 "定理29.7 から": "from Theorem 29.7",
@@ -5138,6 +5138,10 @@
 "値は、Schütte 1952 でも Schütte 1960 でも「最初の臨界 {1} 数」と書かれている。": "Both Schütte 1952 and Schütte 1960 write the value as “the first critical {1}-number”.",
 "同書の定理は、標準的な整列順序と、それに計算できる対応がある整列順序についてのものである。": "The theorem there concerns the standard well-ordering and the well-orderings related to it by a computable correspondence.",
 "計算できる対応がある他の整列順序に移しても、限界は変わらない（定理23.12、p.222）。": "The limit stays the same for any other well-ordering related to the standard one by a computable correspondence (Theorem 23.12, p.222).",
+"Schütte 1960 を典拠に加えた版": "Version with Schütte 1960 added as a source",
+"{1} [Rathjen] と、{2} など Setzer の型理論の定義を原典と照合し終え、確認中であるという断り書きを外した。": "Finished comparing the definitions of {1} [Rathjen] and of Setzer’s type theories such as {2} with the original sources, and removed the note saying that the comparison was in progress.",
+"公理と値は変わらない": "The axioms and values do not change",
+"{1} の上界の典拠に、Jäger–Pohlers 1983 の定理の番号を書いた。": "Added the theorem numbers in Jäger–Pohlers 1983 to the source for the upper bound of {1}.",
 "証明の検証に Cook–Rathjen 2016 と Gordeev 2020 の指摘を加えた版": "Version with remarks on Cook–Rathjen 2016 and Gordeev 2020 added to the remarks on proofs"
 },
 "formulas": {
