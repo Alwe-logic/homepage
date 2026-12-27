@@ -1,4 +1,4 @@
-% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-26 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
+% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-27 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
 % CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。
 % LuaLaTeX で組む: lualatex, bibtex, lualatex, lualatex（proof-theoretic-ordinals.bib を同じ場所に置く）
 \documentclass[a4paper,10pt]{ltjsarticle}
@@ -8,7 +8,7 @@
 \setlength{\emergencystretch}{3em}
 \title{証明論的順序数の一覧：理論の定義}
 \author{市川航士郎}
-\date{2026-12-26}
+\date{2026-12-27}
 \begin{document}
 \maketitle
 \noindent 値は文献に書かれているもので、証明は検証していません。出典: \url{https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/}（CC BY 4.0）
@@ -71,7 +71,7 @@ $X$ を含む全ての一階の式に数学的帰納法を認める。
 \item[基礎] $Q_{\rm PR}$
 \item[数学的帰納法] $\psi(0)\land\forall n\,(\psi(n)\to \psi(n+1))\to\forall n\,\psi(n)$
 \item[帰納法に使える式] $\psi(n,\vec u)\in \mathrm{Fm}(\mathcal L_{\rm PR}(X))$
-\item[文献での書き方] Schütte 1977 では、$\mathsf{PA}(X)$ は $\mathrm{EN}$ と書かれている。
+\item[文献での書き方] Schütte 1977 では、$\mathsf{PA}(X)$ は $\mathrm{EN}$ と書かれている。Schütte 1960（§15、pp.142–147）では $\Psi$ と書かれている。$\Psi$ は、計算できる関数と述語の記号を何でも許し、検証できる量化子なしの式を全て公理とする。
 \item[注] 一つの証明で使う式の複雑さは有限なので、値は \hyperref[def:A03]{$I\Sigma_{n}(X)$} の値の上限になる。
 
 一階の言語なので $\forall X$ という量化は書けない。
@@ -80,12 +80,14 @@ Pohlers 2009 定理7.4.4（p.122）にも、同じ値がある。
 
 Schütte 1977 では、自由な述語変数を持つ純粋数論の値として、定理23.3（p.211）で証明されている。
 
+Schütte 1960 では、下界は定理22.4（p.211）、上界は定理23.9（p.219）で証明されている。計算できる対応がある他の整列順序に移しても、限界は変わらない（定理23.12、p.222）。
+
 帰納法の代わりに $\omega$ 規則を使い、証明の長さを、それより短い証明で整列性を示せた順序数だけに限ると、到達できる長さの限界は $\varphi_2(0)$ になる（Feferman 1964 p.19）。証明はそこには書かれていないが、Schütte 1977 の定理23.6（p.214）にある（\hyperref[def:K67]{$\mathrm{EN}^{*}$}）。
 
-$\alpha$ までの超限帰納法を加えた理論の限界は、$\alpha$ の次の $\varepsilon$ 数である（Schütte 1951 §6、pp.387–389）。
+$\alpha$ までの超限帰納法を加えた理論の限界は、$\alpha$ の次の $\varepsilon$ 数である（Schütte 1951 §6、pp.387–389、Schütte 1960 定理23.9、p.219）。
 \item[共通の公理と記法] \hyperref[def:ax-2]{一階算術と原始再帰関数}、\hyperref[def:ax-3]{数の基本公理と定義等式}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}
 \end{description}
-出典: \cite{Beckmann1996,Pohlers2009,Schutte1977,Feferman1964,Schutte1951}
+出典: \cite{Beckmann1996,Pohlers2009,Schutte1977,Feferman1964,Schutte1951,Schutte1960}
 
 \phantomsection\subsection*{$\mathsf{PRA}$}\label{def:A06}
 通常の一階の原始再帰算術。原始再帰関数の記号と、量化子を含まない式の数学的帰納法を持つ。
@@ -150,9 +152,11 @@ Friedman–Sheard 1995 定理2.27（p.29）では、切断のない証明で超�
 \item[図式の範囲] $\alpha=\Omega,\quad \varphi\in\mathrm{Fm}(\mathcal L_1(U))$
 \item[補足] Arai 2020a 定義4.1 の標準的なイプシロン整列順序を $\prec$ と書く。$\Omega$ は固定した基点である。どちらの版も、$U$ を含む全ての一階の式に数学的帰納法を認める。$\mathsf{HA}$ では直観主義論理を使う。
 \item[注] $\mathsf{PA}$ の値は Arai 2020a 定理4.3 による。$\mathsf{HA}$ では、定理4.1(1) から全ての真の始切片に沿う超限帰納法が得られ、$\mathsf{HA}$ の上界は $\mathsf{PA}$ の上界から従う。ここでの $\Omega$ は、可算な記法の中の元である。
+
+$\mathsf{PA}$ の版の値は、数論に $\alpha$ までの超限帰納法を加えた体系の限界として、Schütte 1960 定理23.9（p.219）でも証明されている。同書の定理は、標準的な整列順序と、それに計算できる対応がある整列順序についてのものである。
 \item[共通の公理と記法] \hyperref[def:ax-2]{一階算術と原始再帰関数}、\hyperref[def:ax-3]{数の基本公理と定義等式}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}
 \end{description}
-出典: \cite{Arai2020a}
+出典: \cite{Arai2020a,Schutte1960}
 
 \phantomsection\subsection*{$\mathsf{Res}\text{-}\mathsf{HA}^{\omega}+\mathsf{AC}+\mathsf{MP}+(\mu)$ ／ $\mathsf{HA}^{\omega}+\mathsf{AC}+\mathsf{MP}+(\mu)$ ／ $\mathsf{HA}^{\omega}+\mathsf{AC}+\mathsf{MP}+(\mu)+(\text{Bar-Rule})$ ／ $\mathsf{PA}^{\omega}+\mathsf{QF}\text{-}\mathsf{AC}+(\mu)+(\text{Bar-Rule})$}\label{def:A18}
 直観主義の有限型の算術に、選択公理、Markov の原理と、関数の零点を選ぶ作用素を加えた理論である。
@@ -927,10 +931,10 @@ Strahm 2000b 定理22（p.20）は、$\mathsf{AutPRON}(\mu)$、$(\Pi^0_1\text{-}
 
 値は Rathjen 1991b 定理3.5（p.729）にもある。$\mathsf{ACA}^{+}_0$ と同じ $\Pi^1_1$ 文を証明するが、$\Sigma^1_1$ 文については、より弱い。
 
-\hyperref[def:K69]{$\mathsf{RA}_{<\omega}$} の値の証明は、Schütte 1952 にある。
+\hyperref[def:K69]{$\mathsf{RA}_{<\omega}$} の値の証明は、Schütte 1952 と、Schütte 1960 の定理29.9（p.273）にある。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}、\hyperref[def:ax-7]{整列・超限帰納法・バー帰納法}、\hyperref[def:ax-8]{選択・従属選択・超限再帰}
 \end{description}
-出典: \cite{Heissenbuttel2001,Strahm2000b,Rathjen1991b,Schutte1952}
+出典: \cite{Heissenbuttel2001,Strahm2000b,Rathjen1991b,Schutte1952,Schutte1960}
 
 \phantomsection\subsection*{$\Pi^1_{k+1}\text{-}\mathsf{BI}_0$ ／ $\mathsf{ACA}_0+\Pi^1_{k+3}\text{-}\omega\mathsf{RFN}(\mathsf{ACA}_0)$、$k\ge1$}\label{def:B33}
 $\mathsf{ACA}_0$ に、$\Pi^1_{k+1}$ 式についてのバー帰納法、または $\Pi^1_{k+2}$ 式の $\mathsf{ACA}_0$ の $\omega$ モデルへの反映を加える。
@@ -2516,18 +2520,20 @@ $\mathrm{RA}^{*}$ については、整列順序の取り方を変えても上�
 \item[式の段] $\mathrm{rk}(\psi)=\max\big(\{k:X^{k}\text{ が }\psi\text{ に自由に現れる}\}\cup\{k+1:X^{k}\text{ が }\psi\text{ に束縛されて現れる}\}\big)$
 \item[全ての式の数学的帰納法] $\varphi(0)\land\forall n\,(\varphi(n)\to \varphi(n+1))\to\forall n\,\varphi(n)$
 \item[補足] 束縛された変数 $X^k$ を使って定義した集合の段は、$k+1$ 以上になる。集合変数が現れない式は、どの $k$ についても $\psi$ に使える。
-\item[文献での書き方] Schütte 1952 では、体系を「分岐解析」（verzweigte Analysis）と呼ぶ。$\mathsf{RA}_{<\omega}$ という名前は Strahm 2000b による。
-\item[参照箇所] Schütte 1952 §3、§4（pp.128–134）、Strahm 2000b 定理22（p.20）
-\item[注] 体系は Schütte 1952 pp.124–126 にある。値は「最初の臨界 $\varepsilon$ 数」と書かれている。臨界 $\varepsilon$ 数は、$\varepsilon_\eta=\eta$ となる順序数 $\eta$ のことである。
+\item[文献での書き方] Schütte 1952 では、体系を「分岐解析」（verzweigte Analysis）と呼ぶ。Schütte 1960（§28.1、pp.254–257）では $\Gamma$ と書き、引数が二つ以上の述語変数も使う。$\mathsf{RA}_{<\omega}$ という名前は Strahm 2000b による。
+\item[参照箇所] Schütte 1952 §3、§4（pp.128–134）、Schütte 1960 §28、§29（pp.254–273）、Strahm 2000b 定理22（p.20）
+\item[注] 体系は Schütte 1952 pp.124–126 にある。値は、Schütte 1952 でも Schütte 1960 でも「最初の臨界 $\varepsilon$ 数」と書かれている。臨界 $\varepsilon$ 数は、$\varepsilon_\eta=\eta$ となる順序数 $\eta$ のことである。
 
-カット除去（p.131）と下界（Satz C、p.133）は、$\omega$ 規則を使う体系で証明されている。有限の証明の体系についての結果は、その帰結として pp.133–134 に書かれている。
+Schütte 1952 では、カット除去（p.131）と下界（Satz C、p.133）は、$\omega$ 規則を使う体系で証明されている。有限の証明の体系についての結果は、その帰結として pp.133–134 に書かれている。
 
-$\alpha$ までの超限帰納法を加えると、限界は $\alpha$ の次の臨界 $\varepsilon$ 数になる。
+Schütte 1960 では、有限の証明の体系 $\Gamma$ についての定理として、下界（定理29.6、p.272）と上界（定理29.9、p.273）が証明されている。上界の証明は、$\Gamma$ の証明を、$\omega$ 規則を使う体系の、長さが $\varphi_2(0)$ 未満のカットのない証明に直す（定理28.16、p.266）。
+
+$\alpha$ までの超限帰納法を加えると、限界は $\alpha$ の次の臨界 $\varepsilon$ 数になる（Schütte 1960 定理29.10、p.273。証明は、定理29.6、定理29.9 と同様として省かれている）。
 
 \hyperref[def:B32]{$\mathsf{ACA}_{0}+\mathsf{BR}$} と証明論的に同等であることが、Strahm 2000b 定理22 に、証明の概略とともに書かれている。
 \item[共通の公理と記法] \hyperref[def:ax-4]{二階算術の二ソートと基本部}、\hyperref[def:ax-5]{式の階層とパラメータ}、\hyperref[def:ax-6]{数学的帰納法と内包}
 \end{description}
-出典: \cite{Schutte1952,Strahm2000b}
+出典: \cite{Schutte1952,Schutte1960,Strahm2000b}
 
 \phantomsection\subsection*{$\mathrm{PA}_{\omega}$ [Schütte]}\label{def:K70}
 集合の量化を含む式を作った後で、その中の自由な集合変数を量化しない、という制限を付けた式（弱い式）だけを使う二階算術である。$\Pi^1_1$ 式と、それを入れ子にした式が弱い式になる。
