@@ -1,4 +1,4 @@
-% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-27 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
+% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2027-01-02 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
 % CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。
 % LuaLaTeX で組む: lualatex, bibtex, lualatex, lualatex（proof-theoretic-ordinals.bib を同じ場所に置く）
 \documentclass[a4paper,10pt]{ltjsarticle}
@@ -8,7 +8,7 @@
 \setlength{\emergencystretch}{3em}
 \title{証明論的順序数の一覧：理論の定義}
 \author{市川航士郎}
-\date{2026-12-27}
+\date{2027-01-02}
 \begin{document}
 \maketitle
 \noindent 値は文献に書かれているもので、証明は検証していません。出典: \url{https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/}（CC BY 4.0）
@@ -3258,6 +3258,40 @@ Ranzi 2015 p.8 の表は、対応する型の理論 $\mathsf{FIT}_0$、$\mathsf{
 \end{description}
 出典: \cite{Strahm1996}
 
+\phantomsection\subsection*{$\mathsf{FID}(\mathcal K)$ ／ $\mathsf{FID}^w(\mathcal K)$ ／ $\mathsf{FID}^r(\mathcal K)$ [Jäger] ／ $[\Pi^0_1,\Pi^0_1]\text{-Fix}$ [Arai]}\label{def:C50}
+単調とは限らない算術的な作用素で、集合を段階ごとに広げていく帰納的定義の理論である。段階は、順序数の変数で表す。$\mathcal K$ は、使える作用素の式の範囲である。
+
+\begin{description}
+\item[言語] $\mathcal L_1$ に、順序数の変数 $\alpha,\beta,\ldots$、順序数の関係 $<$、各 $\varphi\in\mathcal K$ の段階を表す関係 $P_\varphi^{\alpha}(x)$ を加えたもの
+\item[基礎] $\mathsf{PA}$ の公理のうち、数学的帰納法を除いたもの
+\item[略記] $P_\varphi^{<\alpha}(x):=\exists\beta<\alpha\,P_\varphi^{\beta}(x),\qquad P_\varphi^{\infty}(x):=\exists\alpha\,P_\varphi^{\alpha}(x)$
+\item[順序数の線形性] $\alpha\not<\alpha,\qquad\alpha<\beta\land\beta<\gamma\to\alpha<\gamma,\qquad\alpha<\beta\lor\alpha=\beta\lor\beta<\alpha$
+\item[段階] $P_\varphi^{\alpha}(x)\leftrightarrow P_\varphi^{<\alpha}(x)\lor\varphi(P_\varphi^{<\alpha},x)\quad(\varphi\in\mathcal K)$
+\item[閉包] $\varphi(P_\varphi^{\infty},x)\to P_\varphi^{\infty}(x)\quad(\varphi\in\mathcal K)$
+\item[数学的帰納法] $\psi(0)\land\forall n\,(\psi(n)\to\psi(n+1))\to\forall n\,\psi(n)$
+\item[順序数の帰納法] $\forall\alpha\,(\forall\beta<\alpha\,\psi(\beta)\to\psi(\alpha))\to\forall\alpha\,\psi(\alpha)$
+\item[帰納法に使う式の範囲] $\begin{aligned}&\mathsf{FID}:\ \text{どちらも全ての式}\\&\mathsf{FID}^w:\ \text{数学的帰納法は全ての式、順序数の帰納法は }\Delta^{\mathsf O}_0\text{ の式}\\&\mathsf{FID}^r:\ \text{どちらも }\Delta^{\mathsf O}_0\text{ の式}\end{aligned}$
+\item[作用素の組み合わせ $[\mathcal K_1,\mathcal K_2]$] $\begin{aligned}&\varphi(X,x):=\big(\psi(X,x)\land\neg\forall y\,(\psi(X,y)\to X(y))\big)\lor\big(\chi(X,x)\land\forall y\,(\psi(X,y)\to X(y))\big)\\&(\psi\in\mathcal K_1,\ \chi\in\mathcal K_2)\end{aligned}$
+\item[補足] $\mathcal K$ の式 $\varphi(X,x)$ は、算術の言語に集合 $X$ を加えた式で、$x$ の他に自由変数を持たない。$\mathrm{POS}$ は $X$ が正にだけ現れる式、$\mathrm{QF}$ は量化のない式、$\Pi^0_0$ は有界な量化だけを持つ式の全体である。$[\mathcal K_1,\mathcal K_2]$ の作用素は、まず $\psi$ で集合を広げ、$\psi$ について閉じたときにだけ $\chi$ を使う。$\Delta^{\mathsf O}_0$ の式は、有界でない順序数の量化を含まない式である。
+\item[文献での書き方] Arai 2018b の $[\Pi^0_1,\Pi^0_1]\text{-Fix}$ は、段階を $n\in\Gamma^{\alpha}\leftrightarrow\exists\beta<\alpha\,(n\in\Gamma(\Gamma^{\beta}))$、閉包を $\Gamma(\Gamma^{\infty})\subseteq\Gamma^{\infty}$ と書き、全ての式についての超限帰納法を持つ。$\Gamma^{\alpha}$ は、上の $P_\varphi^{<\alpha}$ にあたる。
+\item[参照箇所] Jäger 2001 §2、§3（公開稿 pp.2–5）、Probst 1999 系2.2.8（p.29）、Arai 2018b §5.5（p.38）、Arai 2004 定理1.3（p.831）
+\item[注] 集合変数を持たない理論なので、整列性の代わりに、到達可能部分を段階ごとに作る帰納的定義に、順序の全ての元が入ることを使って値を測った。$\mathsf{FID}^r(\Pi^0_1)$ の他の値は、文献にそのままの形では書かれていない。文献にある理論の比較から、この一覧で導いた。
+
+$\mathsf{FID}([\mathrm{POS},\mathrm{QF}])$、$\mathsf{FID}([\mathrm{POS},\Pi^0_0])$、$\mathsf{FID}([\Pi^0_1,\mathrm{QF}])$、$\mathsf{FID}([\Pi^0_1,\Pi^0_0])$ は、どれも \hyperref[def:D04]{$\mathsf{KPi}$}、\hyperref[def:I04]{$\mathsf T_0$}、$\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BI}$ と証明論的に同等である（Jäger 2001 定理15、p.19）。
+
+$\mathsf{FID}^w$ の四つの理論のうち、$[\Pi^0_1,\mathrm{QF}]$ と $[\Pi^0_1,\Pi^0_0]$ のものの上界では、$\mathsf{KPi}^r+\mathsf{IND}$ に $\Pi_2$ 反映を加えても強さが変わらないことを使う。このことは Jäger 2001 p.13 に証明なしで書かれていて、条件を満たす証人を $L$ の中で最小に取ることを $\omega$ 回繰り返すと、$\Pi_2$ 反映が出ることから確かめた。
+
+$\mathsf{FID}(\Pi^0_1)$ の下界は、到達可能部分を定める作用素が $\Pi^0_1$ 式で書けるので、\hyperref[def:C18]{$\mathsf{ID}_1$} と同じ整列性の証明ができることによる。上界は、順序数についての $\Pi_2$ 反映を \hyperref[def:E03]{$\mathsf{KP}\omega$} で証明できるので、Jäger 2001 の補題6、補題7 と同じ方法で $\mathsf{KP}\omega$ の中に解釈できることによる。
+
+$\mathsf{FID}([\mathrm{POS},\Pi^0_1])$ と $\mathsf{FID}([\Pi^0_1,\Pi^0_1])$ は、\hyperref[def:E08]{$\mathsf{KPM}$} で解釈できる（Jäger 2001 定理13、定理14、p.18）。$\mathsf{FID}([\Pi^0_1,\Pi^0_1])$ と $[\Pi^0_1,\Pi^0_1]\text{-Fix}$ は、段階の書き方を替えると互いに解釈できるので、下界は Arai 2018b による。
+
+Jäger 2001 p.18 には、$\mathsf{FID}([\mathrm{POS},\Pi^0_1])$ の上界もちょうどの強さであると、証明なしで書かれている。$\mathsf{FID}([\mathrm{POS},\Pi^0_1])$ は、Mahlo の公理を加えた明示数学 $\mathsf T_0(\mathsf M)$ を解釈できる。$\mathsf T_0(\mathsf M)$ が $\mathsf{KPM}$ と同じ強さであることは、Jäger 2005 の定理9 にあるが、その根拠には未公刊の結果が含まれている。Tupailo 2003 の下界も、$\mathsf{KPM}$ にあたる構成的集合論の強さを仮定している（p.167）。そのため、この一覧では上界だけを載せた。
+
+$\mathsf{FID}^r([\Pi^0_1,\mathrm{QF}])$ は、$\mathsf{KPi}^r$ に $\Pi_2$ 反映を加えた理論で解釈できる。この理論は $\mathsf{KPi}^r$ より少し強いとされ（Jäger 2001 p.13）、値は載せていない。$\mathsf{FID}^r([\mathrm{POS},\Pi^0_0])$ と $\mathsf{FID}^r([\Pi^0_1,\Pi^0_0])$ の正確な強さは、後の論文に譲ると書かれている（p.18）。
+\item[共通の公理と記法] \hyperref[def:ax-24]{一階の段階述語と履歴}、\hyperref[def:ax-2]{一階算術と原始再帰関数}、\hyperref[def:ax-6]{数学的帰納法と内包}
+\end{description}
+出典: \cite{Jager2001,Studer1997,Probst1999,Arai2018b,Arai2004,Jager2005,Tupailo2003}
+
 \section{許容集合・明示数学}
 
 \phantomsection\subsection*{$\mathsf{KPl}_{0}$ ／ $\mathsf{KPi}_{0}$ [Bärtschi–Jäger 2020]}\label{def:D02}
@@ -3939,7 +3973,7 @@ Rathjen 1996 定理4.1（p.65）により、\hyperref[def:B70]{$\mathsf{MSA}$} �
 
 使われる順序数の上限は $\psi_{\Omega}(\varepsilon_{M+1})$ である。
 
-非単調な帰納的定義の理論 $[\Pi^0_1,\Pi^0_1]\text{-Fix}$ とは、自然数の上の同じ $\Pi^1_1$ 文を証明するとされる（Arai 2018b §5.5、p.38）。
+非単調な帰納的定義の理論 \hyperref[def:C50]{$[\Pi^0_1,\Pi^0_1]\text{-Fix}$} とは、自然数の上の同じ $\Pi^1_1$ 文を証明するとされる（Arai 2018b §5.5、p.38）。
 \end{description}
 出典: \cite{Rathjen1991a,Rathjen1994,Buchholz1993,Schutte1994,Arai2005,Arai2003,Arai2018b,Rathjen1996,Blankertz1997}
 
@@ -4988,10 +5022,16 @@ Jäger 1983 は、値を $\bar\theta^0(\bar\theta^1\varepsilon_{I+1}0)0$ と書�
 
 Sato 2015 では、$\Sigma^1_2\text{-}\mathsf{AC}+\mathsf{BI}$ が $\mathsf T_0$ の中で直接に解釈されている。$\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BI}$、$\mathsf{KPi}$ と順序数が一致することは、Jäger–Pohlers 1983 の定理3.2.3（p.27）にある。
 
+$\mathsf T_0^r$ が $\mathsf{KPi}^r$、$\Delta^1_2\text{-}\mathsf{CA}_0$ と証明論的に同等であることは、Jäger–Strahm 2005 の定理4（公開稿 p.13）にある。
+
+$\mathsf T_0^w$ が $\mathsf{KPi}^r+\mathsf{IND}$、$\Delta^1_2\text{-}\mathsf{CA}$ と証明論的に同等であることは、Jäger–Studer 2002 p.19 に、よく知られた結果として、証明なしで書かれている。上界は、$\mathsf T_0^w$ を \hyperref[def:C50]{$\mathsf{FID}^w([\mathrm{POS},\mathrm{QF}])$} で解釈できること（Studer 1997 定理29）からも出る。下界は、全ての式の数学的帰納法で $\varepsilon_0$ 未満の各順序数までの超限帰納法を証明し、再帰定理と直和で、帰納的生成による $\Pi^1_1$ 内包をその長さだけ反復できることから確かめた。
+
+どちらの理論も、文献に順序数の値は書かれていない。一覧の値は、同じ強さの理論の値である。
+
 一様でない単調帰納的定義の公理 $(\mathsf{MID}^{-})$ を加えた理論の強さは、1995年の時点で未解決とされる（Glaß 1995 p.105）。
 \item[共通の公理と記法] \hyperref[def:ax-56]{部分項の論理と適用（厳密性と量化規則）}、\hyperref[def:ax-57]{適用と自然数（部分適用の八つの公理）}、\hyperref[def:ax-60]{EETJ の型存在公理（Jäger–Studer 2002、Jäger–Strahm 2001、Strahm 2002 の違い）}、\hyperref[def:ax-62]{Jäger–Studer 2002 の帰納的生成と、生成子についての追加公理}、\hyperref[def:ax-44]{一階論理と部分項の論理}
 \end{description}
-出典: \cite{JagerStuder2002,Jager2001,Jager1983,JagerPohlers1983,Sato2015,Glass1995}
+出典: \cite{JagerStuder2002,Jager2001,Jager1983,JagerPohlers1983,Sato2015,Glass1995,JagerStrahm2005,Studer1997}
 
 \phantomsection\subsection*{$\mathcal U_1(\mathsf{NFA})$ ／ $\mathcal U(\mathsf{NFA})$}\label{def:I28}
 $\mathsf{NFA}$ から、認めるべき演算と述語を取り出した理論（unfolding）である。
