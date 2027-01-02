@@ -1,4 +1,4 @@
-% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-27 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
+% Ichikawa Koshiro, 「証明論的順序数の一覧」, 2027-01-02 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0
 % CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。
 % LuaLaTeX で組む: lualatex, bibtex, lualatex, lualatex（proof-theoretic-ordinals.bib を同じ場所に置く）
 \documentclass[a4paper,10pt]{ltjsarticle}
@@ -8,7 +8,7 @@
 \setlength{\emergencystretch}{3em}
 \title{証明論的順序数の一覧}
 \author{市川航士郎}
-\date{2026-12-27}
+\date{2027-01-02}
 \begin{document}
 \maketitle
 \noindent 値は文献に書かれているもので、証明は検証していません。出典: \url{https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/}（CC BY 4.0）
@@ -110,6 +110,7 @@ $\mathsf{ID}_{1}^{\#}$ & $\varphi_{\omega}(0)$ & 定理 & \cite{Arai2018a,JagerS
 $\mathsf{EETJ}_0+(\mathsf{it}_N)$ & $\varphi_{\omega}(0)$ & 定理 & \cite{Probst2005b} \\
 $\mathsf{EETJ}_0+(\mathsf{it}_N)+(\mathsf{ch})$ & $\varphi_{\omega}(0)$ & 導出 & \cite{Probst2005b} \\
 $\mathsf{EETJ}+(\mathsf{dc})+\mathsf T\text{-}\mathsf{IND}$ & $\varphi_{\omega}(0)$ & 定理 & \cite{Probst1999} \\
+$\mathsf{FID}^r(\Pi^0_1)$ & $\varphi_{\omega}(0)$ & 定理 & \cite{Probst1999} \\
 $\mathsf{BON}(\mu)+\mathsf N\text{-}\mathsf{IND}$、$+\mathsf O\text{-}\mathsf{IND}$、$+\mathsf F^{+}\text{-}\mathsf{IND}$ & $\varphi_{\omega}(0)$ & 定理 & \cite{JagerStrahm1996} \\
 $\mathsf{PA}^{\mathrm r}_{\Omega}+\Sigma^{\Omega}\text{-}\mathsf{IND}$ & $\varphi_{\omega}(0)$ & 定理 & \cite{JagerStrahm1996} \\
 $P\text{-}\mathsf{ID}$、$\mathsf{ID}_1^{*}{\upharpoonright}$ [Probst] & $\varphi_{\omega}(0)$ & 定理 & \cite{Probst2006,Arai2018a} \\
@@ -258,6 +259,7 @@ $\mathsf{RCA}_{0}+(\Pi^{1}_{1}\text{-}\mathsf{CA})^{-}$ & $\mathsf{BH}$ & 定理
 $\mathsf{ACA}_{0}+(\Pi^{1}_{1}\text{-}\mathsf{CA})^{-}$ & $\mathsf{BH}$ & 定理 & \cite{VanderMeerenEtAl2017,Pohlers1998,Freund2022,Pohlers2009} \\
 $(\Pi^0_1\text{-}\mathsf{FXP})_0$ & $\mathsf{BH}$ & 定理 & \cite{Pohlers2009,Pohlers2008} \\
 $\mathsf{Ind}(\Sigma^0_2)$ & $\mathsf{BH}$ & 導出 & \cite{Mollerfeld2002,Pohlers2009} \\
+$\mathsf{FID}(\Pi^0_1)$ & $\mathsf{BH}$ & 導出 & \cite{Jager2001} \\
 $\mathsf{KP}\omega$ & $\mathsf{BH}$ & 定理 & \cite{Jager2022,Arai2023a} \\
 $\mathsf{KP}\omega$ & $\mathsf{BH}$ & 定理 & \cite{Arai2012,Takaki2002} \\
 $\mathsf{KP}\omega$ & $\mathsf{BH}$ & 定理 & \cite{RathjenSieg2018AppendixD,Jager2022,VanderMeerenEtAl2017,Pohlers1998,Pohlers2009} \\
@@ -298,6 +300,8 @@ $\mathsf{SF}+\mathsf{Inf}+\mathsf{Reg}+\Delta_0\text{-}\mathsf{Coll}$ & $\psi_{\
 ${}^{*}\Pi^1_1\text{-}\mathsf{CA}_0+\mathsf{FOT}$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{Keisler2006} \\
 $\Pi^1_1\text{-}\mathsf{CA}_0+\exists\mathfrak U$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{Towsner2014} \\
 $\mathsf{KPl}^r$、$\mathsf{KPi}^r$、$\mathsf{KP}\beta^r$ [Jäger] & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 定理 & \cite{Jager1986} \\
+$\mathsf T_0^r$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{JagerStrahm2005} \\
+$\mathsf{FID}^r([\mathrm{POS},\mathrm{QF}])$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{Jager2001,Studer1997} \\
 $\mathsf{Ind}(2)$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{Mollerfeld2002,Jager1986} \\
 $\mathsf{ACA}_{0}+\{P_{n}\mid n\in \omega \}$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{SuzukiYokoyama2025,AguileraEtAl2026,AguileraPakhomov2023,RathjenSieg2018} \\
 $\mathsf{ACA}_{0}+\{\exists \mathsf{HJ}^{n}(\varnothing)\mid n\in \omega \}$ & $\psi_{\Omega_{1}}(\Omega_{\omega})$ & 導出 & \cite{AguileraEtAl2026,RathjenSieg2018} \\
@@ -344,6 +348,8 @@ $\Delta^1_2\text{-}\mathsf{CA}$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ 
 $(\Pi^1_2\text{-}\mathsf{SA})$ [Buchholz–Schütte] & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 定理 & \cite{BuchholzSchutte1988} \\
 $\mathsf{PA}^{\omega}+(\mu)+(\mu_1)+\mathsf{QF}\text{-}\mathsf{AC}$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{AvigadFeferman1998} \\
 $\mathsf{KPi}^r+\mathsf{IND}$、$\mathsf{KP}\beta^r+\mathsf{IND}$ [Jäger] & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 定理 & \cite{Jager1986} \\
+$\mathsf T_0^w$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{JagerStuder2002,Studer1997} \\
+$\mathsf{FID}^w([\mathrm{POS},\mathrm{QF}])$、$\mathsf{FID}^w([\mathrm{POS},\Pi^0_0])$、$\mathsf{FID}^w([\Pi^0_1,\mathrm{QF}])$、$\mathsf{FID}^w([\Pi^0_1,\Pi^0_0])$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{Jager2001,Studer1997} \\
 $\mathsf{KPA}+\mathsf{IND}$ [Rathjen] & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{Rathjen2001b} \\
 $(\Pi^1_1\text{-}\mathsf{CA})_{<\varepsilon_0}$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{Friedman1970,Feferman1970} \\
 $\mathsf{ID}_{<\varepsilon_0}$ & $\psi_{\Omega_{1}}(\Omega_{\varepsilon_{0}})$ & 導出 & \cite{Feferman1970} \\
@@ -371,10 +377,13 @@ $\mathsf{OST}^{-}+(\mathbb B)$ & $\psi_{\Omega_{1}}(\varepsilon_{I+1})$ & 導出
 $\mathsf{KPi}$ & $\psi_{\Omega_{1}}(\varepsilon_{I+1})$ & 定理 & \cite{JagerPohlers1983,Pohlers1998,Arai2000,BartschiJager2020,Jager1983} \\
 $\mathsf{KP}\beta$ [Jäger] & $\psi_{\Omega_{1}}(\varepsilon_{I+1})$ & 定理 & \cite{Jager1986} \\
 $\mathsf T_0$ & $\psi_{\Omega_{1}}(\varepsilon_{I+1})$ & 定理 & \cite{Jager1983,JagerPohlers1983} \\
+$\mathsf{FID}([\mathrm{POS},\mathrm{QF}])$、$\mathsf{FID}([\mathrm{POS},\Pi^0_0])$、$\mathsf{FID}([\Pi^0_1,\mathrm{QF}])$、$\mathsf{FID}([\Pi^0_1,\Pi^0_0])$ & $\psi_{\Omega_{1}}(\varepsilon_{I+1})$ & 導出 & \cite{Jager2001} \\
 $\mathsf{KPi}$ [Arai] & $\psi_{\Omega}(\varepsilon_{I+1})$ & 定理 & \cite{Arai2012,Feferman2010} \\
 $\mathsf{ML}^{J}$、$\mathsf{ML[TD]}$ とその外延版 [Setzer] & $\psi_{\Omega_{1}}(\Omega_{I+\omega})$ & 定理 & \cite{Setzer1998,Setzer2020} \\
+$\mathsf{FID}([\mathrm{POS},\Pi^0_1])$ & $\leq\psi_{\chi00}(\psi_{\chi\varepsilon_{M+1}0}(0))$（上界） & 片側 & \cite{Jager2001} \\
 $\mathsf{OST}^{-}+\mathsf{AD}+(\mathbb M)$、$\mathsf{WEST}+\mathsf{AD}+(\mathbb M)$ & $\psi_{\chi00}(\psi_{\chi\varepsilon_{M+1}0}(0))$ & 導出 & \cite{SatoZumbrunnen2015,Rathjen1991a,Rathjen1994} \\
 $\mathsf{KPM}$ & $\psi_{\chi00}(\psi_{\chi\varepsilon_{M+1}0}(0))$ & 定理 & \cite{Rathjen1991a,Rathjen1994} \\
+$\mathsf{FID}([\Pi^0_1,\Pi^0_1])$、$[\Pi^0_1,\Pi^0_1]\text{-Fix}$ [Arai] & $\psi_{\chi00}(\psi_{\chi\varepsilon_{M+1}0}(0))$ & 導出 & \cite{Jager2001,Arai2018b,Arai2004} \\
 $\mathsf{MSA}=\Delta^1_2\text{-}\mathsf{CA}+\mathsf{BI}+(\mathsf M)$ & $\psi_{\chi00}(\psi_{\chi\varepsilon_{M+1}0}(0))$ & 導出 & \cite{Rathjen1996,Rathjen1991a,Rathjen1994} \\
 \end{longtable}
 

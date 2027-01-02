@@ -1,14 +1,14 @@
 {
  "title": "証明論的順序数の一覧",
  "author": "市川航士郎（Ichikawa Koshiro）",
- "version": "2026-12-27",
+ "version": "2027-01-02",
  "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/",
  "license": {
   "id": "CC-BY-4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
   "scope": "CC BY 4.0 の対象は、この一覧のために書いた文章（注、定義の説明など）と、データの選択、配列、整理です。引用した文献そのものと、その題名などの書誌、数学的な事実は対象に含みません。"
  },
- "attribution": "Ichikawa Koshiro, 「証明論的順序数の一覧」, 2026-12-27 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0",
+ "attribution": "Ichikawa Koshiro, 「証明論的順序数の一覧」, 2027-01-02 版, https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/, CC BY 4.0",
  "notice": "値は文献に書かれているもので、証明は検証していません。",
  "ordinals": [
   {
@@ -3568,6 +3568,37 @@
    "sources": [
     "Probst1999"
    ]
+  },
+  {
+   "id": "r-C50-1",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-1",
+   "theory": "$\\mathsf{FID}^r(\\Pi^0_1)$",
+   "value": "$\\varphi_{\\omega}(0)$",
+   "ordinal": "phi-omega0",
+   "kind": "exact",
+   "basis": "定理",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "sketch",
+    "source": "Probst1999",
+    "locator": "系2.2.8（p.29）"
+   },
+   "lower": {
+    "status": "derived",
+    "source": "Probst1999",
+    "locator": "命題2.2.7",
+    "via": [
+     "r-I45-1"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Probst1999"
+   ],
+   "note": "Probst 1999 の系2.2.8（p.29）。上界は、標準的な方法で示せると書かれているだけで、証明は省かれている"
   },
   {
    "id": "r-I34-1",
@@ -7719,6 +7750,39 @@
    "note": "$\\mathsf{ID}_1$ と二階算術の同じ文を証明すること（Möllerfeld 2002 定理8.13）から導いた"
   },
   {
+   "id": "r-C50-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-2",
+   "theory": "$\\mathsf{FID}(\\Pi^0_1)$",
+   "value": "$\\mathsf{BH}$",
+   "ordinal": "bh",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "補題6、補題7 と同じ方法（定義の注）",
+    "via": [
+     "r-E03-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "到達可能部分の作用素が Π⁰₁ 式で書けること（定義の注）",
+    "via": [
+     "r-C18-1"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001"
+   ],
+   "note": "$\\mathsf{ID}_1$ の下界と、$\\mathsf{KP}\\omega$ の上界から導いた"
+  },
+  {
    "id": "r-E01-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-E01-1",
    "theory": "$\\mathsf{KP}\\omega$",
@@ -8992,6 +9056,75 @@
     "Jager1986"
    ],
    "note": "順に $\\Pi^1_1\\text{-}\\mathsf{CA}_0$、$\\Delta^1_2\\text{-}\\mathsf{CA}_0$、$\\Delta^1_2\\text{-}\\mathsf{CA}_0$ と同じ強さである。相互の解釈は証明され、順序数は引用である"
+  },
+  {
+   "id": "r-I04-3",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I04-3",
+   "theory": "$\\mathsf T_0^r$",
+   "value": "$\\psi_{\\Omega_{1}}(\\Omega_{\\omega})$",
+   "ordinal": "psi-omega1-omega-omega",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "JagerStrahm2005",
+    "locator": "定理4",
+    "via": [
+     "r-D23-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "JagerStrahm2005",
+    "locator": "定理4",
+    "via": [
+     "r-D23-1"
+    ]
+   },
+   "definitions": [
+    "I04"
+   ],
+   "sources": [
+    "JagerStrahm2005"
+   ],
+   "note": "$\\mathsf{KPi}^r$、$\\Delta^1_2\\text{-}\\mathsf{CA}_0$ と証明論的に同等であること（Jäger–Strahm 2005 定理4）から導いた"
+  },
+  {
+   "id": "r-C50-3",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-3",
+   "theory": "$\\mathsf{FID}^r([\\mathrm{POS},\\mathrm{QF}])$",
+   "value": "$\\psi_{\\Omega_{1}}(\\Omega_{\\omega})$",
+   "ordinal": "psi-omega1-omega-omega",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理11",
+    "via": [
+     "r-D23-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "Studer1997",
+    "locator": "定理30",
+    "via": [
+     "r-I04-3"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001",
+    "Studer1997"
+   ],
+   "note": "$\\mathsf T_0^r$ を解釈でき（Studer 1997 定理30）、$\\mathsf{KPi}^r$ で解釈できる（Jäger 2001 定理11）ことから導いた"
   },
   {
    "id": "r-C39-2",
@@ -10399,6 +10532,75 @@
    "note": "$\\Delta^1_2\\text{-}\\mathsf{CA}$ と同じ強さである。相互の解釈は証明され、順序数は引用である"
   },
   {
+   "id": "r-I04-2",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-I04-2",
+   "theory": "$\\mathsf T_0^w$",
+   "value": "$\\psi_{\\Omega_{1}}(\\Omega_{\\varepsilon_{0}})$",
+   "ordinal": "psi-omega1-omega-epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "明示数学",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Studer1997",
+    "locator": "定理29",
+    "via": [
+     "r-C50-4"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "locator": "定義の注",
+    "via": [
+     "r-B28-1"
+    ]
+   },
+   "definitions": [
+    "I04"
+   ],
+   "sources": [
+    "JagerStuder2002",
+    "Studer1997"
+   ],
+   "note": "$\\mathsf{KPi}^r+\\mathsf{IND}$、$\\Delta^1_2\\text{-}\\mathsf{CA}$ と同じ強さであることから導いた。強さは、よく知られた結果として、証明なしで書かれている（Jäger–Studer 2002 p.19）"
+  },
+  {
+   "id": "r-C50-4",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-4",
+   "theory": "$\\mathsf{FID}^w([\\mathrm{POS},\\mathrm{QF}])$、$\\mathsf{FID}^w([\\mathrm{POS},\\Pi^0_0])$、$\\mathsf{FID}^w([\\Pi^0_1,\\mathrm{QF}])$、$\\mathsf{FID}^w([\\Pi^0_1,\\Pi^0_0])$",
+   "value": "$\\psi_{\\Omega_{1}}(\\Omega_{\\varepsilon_{0}})$",
+   "ordinal": "psi-omega1-omega-epsilon0",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理11、定理12",
+    "via": [
+     "r-D24-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "Studer1997",
+    "locator": "定理29",
+    "via": [
+     "r-I04-2"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001",
+    "Studer1997"
+   ],
+   "note": "$\\mathsf T_0^w$ を解釈でき（Studer 1997 定理29）、$\\mathsf{KPi}^r+\\mathsf{IND}$ と同じ強さの理論で解釈できる（Jäger 2001 定理11、定理12）ことから導いた"
+  },
+  {
    "id": "r-K51-2",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-K51-2",
    "theory": "$\\mathsf{KPA}+\\mathsf{IND}$ [Rathjen]",
@@ -11201,6 +11403,40 @@
    "note": "$I$ は最小の弱到達不能基数である"
   },
   {
+   "id": "r-C50-5",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-5",
+   "theory": "$\\mathsf{FID}([\\mathrm{POS},\\mathrm{QF}])$、$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_0])$、$\\mathsf{FID}([\\Pi^0_1,\\mathrm{QF}])$、$\\mathsf{FID}([\\Pi^0_1,\\Pi^0_0])$",
+   "value": "$\\psi_{\\Omega_{1}}(\\varepsilon_{I+1})$",
+   "ordinal": "psi-omega1-epsiloni-plus-1",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理15",
+    "via": [
+     "r-D04-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理15",
+    "via": [
+     "r-D04-1"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001"
+   ],
+   "note": "$\\mathsf{KPi}$、$\\mathsf T_0$ と証明論的に同等であること（Jäger 2001 定理15、p.19）から導いた"
+  },
+  {
    "id": "r-E06-1",
    "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-E06-1",
    "theory": "$\\mathsf{KPi}$ [Arai]",
@@ -11261,6 +11497,32 @@
     "Setzer2020"
    ],
    "note": "W 型と一つの宇宙を持つ Martin-Löf 型理論。$I$ は最小の弱到達不能基数である"
+  },
+  {
+   "id": "r-C50-7",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-7",
+   "theory": "$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_1])$",
+   "value": "$\\leq\\psi_{\\chi00}(\\psi_{\\chi\\varepsilon_{M+1}0}(0))$",
+   "ordinal": "psi-chi00-psi-chiepsilonm-plus-100",
+   "kind": "upper",
+   "basis": "片側",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理13",
+    "via": [
+     "r-E08-1"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001"
+   ],
+   "note": "上界は、$\\mathsf{KPM}$ で解釈できること（Jäger 2001 定理13、p.18）による。同じ頁に、等号も成り立つと書かれているが、下界の証明は確認できていない"
   },
   {
    "id": "r-K33-2",
@@ -11327,6 +11589,42 @@
     "Rathjen1991a",
     "Rathjen1994"
    ]
+  },
+  {
+   "id": "r-C50-6",
+   "url": "https://alwe-logic.github.io/homepage/notes/proof-theoretic-ordinals/#r-C50-6",
+   "theory": "$\\mathsf{FID}([\\Pi^0_1,\\Pi^0_1])$、$[\\Pi^0_1,\\Pi^0_1]\\text{-Fix}$ [Arai]",
+   "value": "$\\psi_{\\chi00}(\\psi_{\\chi\\varepsilon_{M+1}0}(0))$",
+   "ordinal": "psi-chi00-psi-chiepsilonm-plus-100",
+   "kind": "exact",
+   "basis": "導出",
+   "field": "帰納的定義と不動点",
+   "wo": "same",
+   "upper": {
+    "status": "derived",
+    "source": "Jager2001",
+    "locator": "定理14",
+    "via": [
+     "r-E08-1"
+    ]
+   },
+   "lower": {
+    "status": "derived",
+    "source": "Arai2018b",
+    "locator": "§5.5",
+    "via": [
+     "r-E08-1"
+    ]
+   },
+   "definitions": [
+    "C50"
+   ],
+   "sources": [
+    "Jager2001",
+    "Arai2018b",
+    "Arai2004"
+   ],
+   "note": "$\\mathsf{KPM}$ と、自然数の上の同じ $\\Pi^1_1$ 文を証明すること（Arai 2018b §5.5、p.38）から導いた"
   },
   {
    "id": "r-B70-1",
@@ -12236,17 +12534,6 @@
    "reason": "Jäger–Strahm 2005 に値が書かれているが、証明は未公刊のノートを引いている",
    "definitions": [
     "K12"
-   ]
-  },
-  {
-   "ids": [
-    "r-I04-2",
-    "r-I04-3"
-   ],
-   "theory": "$\\mathsf T_0^w$、$\\mathsf T_0^r$",
-   "reason": "この二つの理論の値を書いた文献は、確認していない",
-   "definitions": [
-    "I04"
    ]
   },
   {
@@ -20073,7 +20360,8 @@
    ],
    "links": [
     "D11",
-    "B70"
+    "B70",
+    "C50"
    ]
   },
   {
@@ -22770,6 +23058,9 @@
       "制限のない体系では、どちらも全ての式に認める。$\\mathsf T_0$ の値は Jäger 1983 定理2.7（p.76）と p.77 の注による。同じ注で、$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BI}$ と $\\mathsf{KPi}$ も同じ順序数を持つとされる。",
       "Jäger 1983 は、値を $\\bar\\theta^0(\\bar\\theta^1\\varepsilon_{I+1}0)0$ と書いている。一覧の値は、同じ論文がこれと等しいとする $\\mathsf{KPi}$ の値を、Rathjen–Sieg 2018 の記法で書いた。",
       "Sato 2015 では、$\\Sigma^1_2\\text{-}\\mathsf{AC}+\\mathsf{BI}$ が $\\mathsf T_0$ の中で直接に解釈されている。$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BI}$、$\\mathsf{KPi}$ と順序数が一致することは、Jäger–Pohlers 1983 の定理3.2.3（p.27）にある。",
+      "$\\mathsf T_0^r$ が $\\mathsf{KPi}^r$、$\\Delta^1_2\\text{-}\\mathsf{CA}_0$ と証明論的に同等であることは、Jäger–Strahm 2005 の定理4（公開稿 p.13）にある。",
+      "$\\mathsf T_0^w$ が $\\mathsf{KPi}^r+\\mathsf{IND}$、$\\Delta^1_2\\text{-}\\mathsf{CA}$ と証明論的に同等であることは、Jäger–Studer 2002 p.19 に、よく知られた結果として、証明なしで書かれている。上界は、$\\mathsf T_0^w$ を $\\mathsf{FID}^w([\\mathrm{POS},\\mathrm{QF}])$ で解釈できること（Studer 1997 定理29）からも出る。下界は、全ての式の数学的帰納法で $\\varepsilon_0$ 未満の各順序数までの超限帰納法を証明し、再帰定理と直和で、帰納的生成による $\\Pi^1_1$ 内包をその長さだけ反復できることから確かめた。",
+      "どちらの理論も、文献に順序数の値は書かれていない。一覧の値は、同じ強さの理論の値である。",
       "一様でない単調帰納的定義の公理 $(\\mathsf{MID}^{-})$ を加えた理論の強さは、1995年の時点で未解決とされる（Glaß 1995 p.105）。"
      ]
     }
@@ -22787,7 +23078,12 @@
     "Jager1983",
     "JagerPohlers1983",
     "Sato2015",
-    "Glass1995"
+    "Glass1995",
+    "JagerStrahm2005",
+    "Studer1997"
+   ],
+   "links": [
+    "C50"
    ]
   },
   {
@@ -36108,6 +36404,141 @@
    ]
   },
   {
+   "id": "C50",
+   "name": "$\\mathsf{FID}(\\mathcal K)$ ／ $\\mathsf{FID}^w(\\mathcal K)$ ／ $\\mathsf{FID}^r(\\mathcal K)$ [Jäger] ／ $[\\Pi^0_1,\\Pi^0_1]\\text{-Fix}$ [Arai]",
+   "field": "帰納的定義と不動点",
+   "text": [
+    "単調とは限らない算術的な作用素で、集合を段階ごとに広げていく帰納的定義の理論である。段階は、順序数の変数で表す。$\\mathcal K$ は、使える作用素の式の範囲である。"
+   ],
+   "items": [
+    {
+     "label": "言語",
+     "formula": false,
+     "content": [
+      "$\\mathcal L_1$ に、順序数の変数 $\\alpha,\\beta,\\ldots$、順序数の関係 $<$、各 $\\varphi\\in\\mathcal K$ の段階を表す関係 $P_\\varphi^{\\alpha}(x)$ を加えたもの"
+     ]
+    },
+    {
+     "label": "基礎",
+     "formula": false,
+     "content": [
+      "$\\mathsf{PA}$ の公理のうち、数学的帰納法を除いたもの"
+     ]
+    },
+    {
+     "label": "略記",
+     "formula": true,
+     "content": [
+      "$P_\\varphi^{<\\alpha}(x):=\\exists\\beta<\\alpha\\,P_\\varphi^{\\beta}(x),\\qquad P_\\varphi^{\\infty}(x):=\\exists\\alpha\\,P_\\varphi^{\\alpha}(x)$"
+     ]
+    },
+    {
+     "label": "順序数の線形性",
+     "formula": true,
+     "content": [
+      "$\\alpha\\not<\\alpha,\\qquad\\alpha<\\beta\\land\\beta<\\gamma\\to\\alpha<\\gamma,\\qquad\\alpha<\\beta\\lor\\alpha=\\beta\\lor\\beta<\\alpha$"
+     ]
+    },
+    {
+     "label": "段階",
+     "formula": true,
+     "content": [
+      "$P_\\varphi^{\\alpha}(x)\\leftrightarrow P_\\varphi^{<\\alpha}(x)\\lor\\varphi(P_\\varphi^{<\\alpha},x)\\quad(\\varphi\\in\\mathcal K)$"
+     ]
+    },
+    {
+     "label": "閉包",
+     "formula": true,
+     "content": [
+      "$\\varphi(P_\\varphi^{\\infty},x)\\to P_\\varphi^{\\infty}(x)\\quad(\\varphi\\in\\mathcal K)$"
+     ]
+    },
+    {
+     "label": "数学的帰納法",
+     "formula": true,
+     "content": [
+      "$\\psi(0)\\land\\forall n\\,(\\psi(n)\\to\\psi(n+1))\\to\\forall n\\,\\psi(n)$"
+     ]
+    },
+    {
+     "label": "順序数の帰納法",
+     "formula": true,
+     "content": [
+      "$\\forall\\alpha\\,(\\forall\\beta<\\alpha\\,\\psi(\\beta)\\to\\psi(\\alpha))\\to\\forall\\alpha\\,\\psi(\\alpha)$"
+     ]
+    },
+    {
+     "label": "帰納法に使う式の範囲",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\mathsf{FID}:\\ \\text{どちらも全ての式}\\\\&\\mathsf{FID}^w:\\ \\text{数学的帰納法は全ての式、順序数の帰納法は }\\Delta^{\\mathsf O}_0\\text{ の式}\\\\&\\mathsf{FID}^r:\\ \\text{どちらも }\\Delta^{\\mathsf O}_0\\text{ の式}\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "作用素の組み合わせ $[\\mathcal K_1,\\mathcal K_2]$",
+     "formula": true,
+     "content": [
+      "$\\begin{aligned}&\\varphi(X,x):=\\big(\\psi(X,x)\\land\\neg\\forall y\\,(\\psi(X,y)\\to X(y))\\big)\\lor\\big(\\chi(X,x)\\land\\forall y\\,(\\psi(X,y)\\to X(y))\\big)\\\\&(\\psi\\in\\mathcal K_1,\\ \\chi\\in\\mathcal K_2)\\end{aligned}$"
+     ]
+    },
+    {
+     "label": "補足",
+     "formula": false,
+     "content": [
+      "$\\mathcal K$ の式 $\\varphi(X,x)$ は、算術の言語に集合 $X$ を加えた式で、$x$ の他に自由変数を持たない。$\\mathrm{POS}$ は $X$ が正にだけ現れる式、$\\mathrm{QF}$ は量化のない式、$\\Pi^0_0$ は有界な量化だけを持つ式の全体である。$[\\mathcal K_1,\\mathcal K_2]$ の作用素は、まず $\\psi$ で集合を広げ、$\\psi$ について閉じたときにだけ $\\chi$ を使う。$\\Delta^{\\mathsf O}_0$ の式は、有界でない順序数の量化を含まない式である。"
+     ]
+    },
+    {
+     "label": "文献での書き方",
+     "formula": false,
+     "content": [
+      "Arai 2018b の $[\\Pi^0_1,\\Pi^0_1]\\text{-Fix}$ は、段階を $n\\in\\Gamma^{\\alpha}\\leftrightarrow\\exists\\beta<\\alpha\\,(n\\in\\Gamma(\\Gamma^{\\beta}))$、閉包を $\\Gamma(\\Gamma^{\\infty})\\subseteq\\Gamma^{\\infty}$ と書き、全ての式についての超限帰納法を持つ。$\\Gamma^{\\alpha}$ は、上の $P_\\varphi^{<\\alpha}$ にあたる。"
+     ]
+    },
+    {
+     "label": "参照箇所",
+     "formula": false,
+     "content": [
+      "Jäger 2001 §2、§3（公開稿 pp.2–5）、Probst 1999 系2.2.8（p.29）、Arai 2018b §5.5（p.38）、Arai 2004 定理1.3（p.831）"
+     ]
+    },
+    {
+     "label": "注",
+     "formula": false,
+     "content": [
+      "集合変数を持たない理論なので、整列性の代わりに、到達可能部分を段階ごとに作る帰納的定義に、順序の全ての元が入ることを使って値を測った。$\\mathsf{FID}^r(\\Pi^0_1)$ の他の値は、文献にそのままの形では書かれていない。文献にある理論の比較から、この一覧で導いた。",
+      "$\\mathsf{FID}([\\mathrm{POS},\\mathrm{QF}])$、$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_0])$、$\\mathsf{FID}([\\Pi^0_1,\\mathrm{QF}])$、$\\mathsf{FID}([\\Pi^0_1,\\Pi^0_0])$ は、どれも $\\mathsf{KPi}$、$\\mathsf T_0$、$\\Delta^1_2\\text{-}\\mathsf{CA}+\\mathsf{BI}$ と証明論的に同等である（Jäger 2001 定理15、p.19）。",
+      "$\\mathsf{FID}^w$ の四つの理論のうち、$[\\Pi^0_1,\\mathrm{QF}]$ と $[\\Pi^0_1,\\Pi^0_0]$ のものの上界では、$\\mathsf{KPi}^r+\\mathsf{IND}$ に $\\Pi_2$ 反映を加えても強さが変わらないことを使う。このことは Jäger 2001 p.13 に証明なしで書かれていて、条件を満たす証人を $L$ の中で最小に取ることを $\\omega$ 回繰り返すと、$\\Pi_2$ 反映が出ることから確かめた。",
+      "$\\mathsf{FID}(\\Pi^0_1)$ の下界は、到達可能部分を定める作用素が $\\Pi^0_1$ 式で書けるので、$\\mathsf{ID}_1$ と同じ整列性の証明ができることによる。上界は、順序数についての $\\Pi_2$ 反映を $\\mathsf{KP}\\omega$ で証明できるので、Jäger 2001 の補題6、補題7 と同じ方法で $\\mathsf{KP}\\omega$ の中に解釈できることによる。",
+      "$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_1])$ と $\\mathsf{FID}([\\Pi^0_1,\\Pi^0_1])$ は、$\\mathsf{KPM}$ で解釈できる（Jäger 2001 定理13、定理14、p.18）。$\\mathsf{FID}([\\Pi^0_1,\\Pi^0_1])$ と $[\\Pi^0_1,\\Pi^0_1]\\text{-Fix}$ は、段階の書き方を替えると互いに解釈できるので、下界は Arai 2018b による。",
+      "Jäger 2001 p.18 には、$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_1])$ の上界もちょうどの強さであると、証明なしで書かれている。$\\mathsf{FID}([\\mathrm{POS},\\Pi^0_1])$ は、Mahlo の公理を加えた明示数学 $\\mathsf T_0(\\mathsf M)$ を解釈できる。$\\mathsf T_0(\\mathsf M)$ が $\\mathsf{KPM}$ と同じ強さであることは、Jäger 2005 の定理9 にあるが、その根拠には未公刊の結果が含まれている。Tupailo 2003 の下界も、$\\mathsf{KPM}$ にあたる構成的集合論の強さを仮定している（p.167）。そのため、この一覧では上界だけを載せた。",
+      "$\\mathsf{FID}^r([\\Pi^0_1,\\mathrm{QF}])$ は、$\\mathsf{KPi}^r$ に $\\Pi_2$ 反映を加えた理論で解釈できる。この理論は $\\mathsf{KPi}^r$ より少し強いとされ（Jäger 2001 p.13）、値は載せていない。$\\mathsf{FID}^r([\\mathrm{POS},\\Pi^0_0])$ と $\\mathsf{FID}^r([\\Pi^0_1,\\Pi^0_0])$ の正確な強さは、後の論文に譲ると書かれている（p.18）。"
+     ]
+    }
+   ],
+   "common": [
+    "ax-24",
+    "ax-2",
+    "ax-6"
+   ],
+   "sources": [
+    "Jager2001",
+    "Studer1997",
+    "Probst1999",
+    "Arai2018b",
+    "Arai2004",
+    "Jager2005",
+    "Tupailo2003"
+   ],
+   "links": [
+    "D04",
+    "I04",
+    "C18",
+    "E03",
+    "E08"
+   ]
+  },
+  {
    "id": "I92",
    "name": "$\\mathsf{TON}(\\mu)+\\mathsf O\\text{-}\\mathsf{IND}$ ／ $\\mathsf{TON}(\\mu)+\\mathsf N\\text{-}\\mathsf{IND}$ ／ $\\mathsf{TON}(\\mu)+\\Sigma^{+}\\text{-}\\mathsf{IND}$ ／ $\\mathsf{TON}(\\mu)+\\mathsf F^{+}\\text{-}\\mathsf{IND}$",
    "field": "明示数学",
@@ -41656,6 +42087,19 @@
    "url": "https://www.sciencedirect.com/science/article/pii/S0168007203000204"
   },
   {
+   "key": "Arai2004",
+   "label": "Arai 2004",
+   "authors": [
+    "Toshiyasu Arai"
+   ],
+   "title": "Wellfoundedness proofs by means of non-monotonic inductive definitions I: $\\Pi^0_2$-operators",
+   "type": "journal",
+   "container": "The Journal of Symbolic Logic",
+   "year": 2004,
+   "doi": "10.2178/jsl/1096901770",
+   "url": "https://doi.org/10.2178/jsl/1096901770"
+  },
+  {
    "key": "Arai2005",
    "label": "新井 2005",
    "authors": [
@@ -43073,6 +43517,19 @@
    "year": 2001,
    "doi": "10.2307/2695093",
    "url": "https://home.inf.unibe.ch/ltg/publications/2001/jae01.pdf"
+  },
+  {
+   "key": "Jager2005",
+   "label": "Jäger 2005",
+   "authors": [
+    "Gerhard Jäger"
+   ],
+   "title": "Metapredicative and explicit Mahlo: a proof-theoretic perspective",
+   "type": "chapter",
+   "container": "Logic Colloquium 2000",
+   "pages": "272–293",
+   "year": 2005,
+   "url": "https://home.inf.unibe.ch/ltg/publications/2005/jae05.pdf"
   },
   {
    "key": "Jager2007",
@@ -45242,6 +45699,19 @@
    "year": 2001,
    "doi": "10.2307/2694980",
    "url": "https://home.inf.unibe.ch/ltg/publications/2001/tup01.pdf"
+  },
+  {
+   "key": "Tupailo2003",
+   "label": "Tupailo 2003",
+   "authors": [
+    "Sergei Tupailo"
+   ],
+   "title": "Realization of constructive set theory into explicit mathematics: a lower bound for impredicative Mahlo universe",
+   "type": "journal",
+   "container": "Annals of Pure and Applied Logic",
+   "year": 2003,
+   "doi": "10.1016/S0168-0072(02)00065-9",
+   "url": "https://doi.org/10.1016/S0168-0072(02)00065-9"
   },
   {
    "key": "Uftring2022",
